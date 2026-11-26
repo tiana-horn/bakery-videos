@@ -1,0 +1,44 @@
+# Downloads real Pexels photos for a content/photos-*.json file and puts them in a GitHub Release.
+# Nothing is posted from here. Needs the PEXELS_API_KEY repository secret.
+name: Fetch photos
+
+on:
+  push:
+    paths: ["content/photos-*.json"]
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Pick the file
+        id: pick
+        run: |
+          FILE=$(git diff --name-only HEAD~1 HEAD -- 'content/photos-*.json' | tail -1)
+          test -f "$FILE" || { echo "No photos file found"; exit 1; }
+          echo "file=$FILE" >> "$GITHUB_OUTPUT"
+          echo "batch=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['batch_id'])" "$FILE")" >> "$GITHUB_OUTPUT"
+      - name: Download photos
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: python3 pipeline/fetch_photos.py "${{ steps.pick.outputs.file }}"
+      - name: Save the used-photo list
+        run: |
+          git config user.name "video-pipeline"
+          git config user.email "actions@users.noreply.github.com"
+          if [ -f photos/used_clips.json ]; then git add photos/used_clips.json; fi
+          git commit -m "Fetch photos ${{ steps.pick.outputs.batch }}" || echo "nothing to commit"
+          git push
+      - name: Publish the photos
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          B="${{ steps.pick.outputs.batch }}"
+          gh release delete "$B" --yes 2>/dev/null || true
+          gh release create "$B" photos/"$B"/* --title "$B (photos for review)" --notes "Real Pexels photos with photographer credits in credits.json."

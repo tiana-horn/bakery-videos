@@ -1,0 +1,6 @@
+output/
+samples/
+clips/*.mp4
+__pycache__/
+photos/**/*.jpg
+queue/*_preview.json

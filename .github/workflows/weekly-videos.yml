@@ -1,0 +1,69 @@
+# Renders a week's videos from Pexels stock clips and puts them in a GitHub Release
+# marked "pending approval". Nothing is posted from here.
+#
+# Runs when a new content/week-*.json file is pushed, or by hand from the Actions tab.
+# Needs one repository secret: PEXELS_API_KEY (Settings > Secrets and variables > Actions).
+name: Weekly videos
+
+on:
+  push:
+    paths: ["content/week-*.json"]
+  workflow_dispatch:
+    inputs:
+      content:
+        description: "Content file to render, e.g. content/week-2026-11-30.json"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Install ffmpeg and Pillow
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python3 -m pip install --quiet pillow
+
+      - name: Pick the content file
+        id: pick
+        run: |
+          if [ -n "${{ github.event.inputs.content }}" ]; then
+            FILE="${{ github.event.inputs.content }}"
+          else
+            FILE=$(git diff --name-only HEAD~1 HEAD -- 'content/week-*.json' | tail -1)
+          fi
+          test -f "$FILE" || { echo "No content file found"; exit 1; }
+          echo "file=$FILE" >> "$GITHUB_OUTPUT"
+          echo "batch=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['batch_id'])" "$FILE")" >> "$GITHUB_OUTPUT"
+
+      - name: Render videos
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: python3 pipeline/make_videos.py "${{ steps.pick.outputs.file }}"
+
+      - name: Save the approval queue and used-clip list
+        run: |
+          git config user.name "video-pipeline"
+          git config user.email "actions@users.noreply.github.com"
+          git add queue/
+          if [ -f clips/used_clips.json ]; then git add clips/used_clips.json; fi
+          git commit -m "Render ${{ steps.pick.outputs.batch }} (pending approval)" || echo "nothing to commit"
+          git push
+
+      - name: Publish the batch for review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          B="${{ steps.pick.outputs.batch }}"
+          gh release delete "$B" --yes 2>/dev/null || true
+          gh release create "$B" output/"$B"/*.mp4 output/"$B"/*.jpg output/"$B"/*.txt \
+            --title "$B (pending approval)" \
+            --notes "Rendered from Pexels stock clips. Pending approval: nothing has been scheduled or posted."
