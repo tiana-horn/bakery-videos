@@ -1,0 +1,391 @@
+{
+  "batch_id": "week-2026-11-30",
+  "approval": "weekly_batch",
+  "notes": "14 Reels for Mon Nov 30 to Sun Dec 6, 2 a day (1 value + 1 product), plain white text. Posts to Instagram, TikTok and Pinterest. Carousels are made separately. Product links checked on Gumroad 2026-11-26.",
+  "posts": [
+    {
+      "id": "w1-01-first-box",
+      "kind": "value",
+      "mode": "list",
+      "clip_query": "pouring flour into bowl",
+      "seconds": 7,
+      "on_screen": "6 things to sort out\nbefore you sell your\nfirst cookie box",
+      "caption": "Save this before you open orders:\n\n1. Check your state's cottage food law. What you can sell and how you label it is different in every state.\n2. Decide pickup or delivery, and the days you'll do it.\n3. Cost every recipe so you know your real cost per cookie.\n4. Set an order cap so a busy week doesn't burn you out.\n5. Take pre-orders with a deadline, so you only bake what's sold.\n6. Make your labels: name, ingredients and any allergens.\n\nThe Home Bakery Launch Kit walks you through all six. Link in bio.",
+      "tiktok_caption": "Before your first cookie box: check your state's law, set pickup days, cost recipes, cap orders, take pre-orders, label.",
+      "hashtags": [
+        "homebakery",
+        "cottagefood",
+        "sidehustle",
+        "cookiebusiness",
+        "homebaker"
+      ],
+      "tiktok_hashtags": [
+        "homebakery",
+        "sidehustle"
+      ],
+      "product": "Home Bakery Launch Kit",
+      "product_url": "https://homebakerystudio.gumroad.com/l/home-bakery-launch-kit",
+      "pinterest_board": "Home Bakery Business Tips",
+      "pinterest_title": "6 things to sort out before you sell your first cookie box",
+      "slot": "2026-11-30T09:00",
+      "suggested_day": "Mon Nov 30"
+    },
+    {
+      "id": "w1-02-bundle-deal",
+      "kind": "promo",
+      "mode": "line",
+      "clip_query": "piping frosting on cookies",
+      "seconds": 7,
+      "on_screen": "holiday cookie boxes,\npriced and planned\nin two evenings",
+      "caption": "Evening one, you price your boxes. Evening two, you fill in your menu and order form and open pre-orders.\n\nThe Holiday Cookie Business Bundle has the Canva menu and order form, the Cookie & Cake Pricing Calculator and a step-by-step Game Plan. Link in bio.",
+      "tiktok_caption": "Price and plan your holiday cookie boxes in two evenings. Bundle at the link in bio",
+      "hashtags": [
+        "holidaycookies",
+        "cookieboxes",
+        "homebakery",
+        "christmascookies",
+        "sidehustle"
+      ],
+      "tiktok_hashtags": [
+        "holidaycookies",
+        "cookieboxes",
+        "sidehustle"
+      ],
+      "product": "Holiday Cookie Business Bundle",
+      "product_url": "https://homebakerystudio.gumroad.com/l/holiday-cookie-business-bundle",
+      "pinterest_board": "Holiday Cookie Boxes",
+      "slot": "2026-11-30T19:30",
+      "suggested_day": "Mon Nov 30"
+    },
+    {
+      "id": "w1-03-hidden-costs",
+      "kind": "value",
+      "mode": "list",
+      "clip_query": "cracking egg into bowl",
+      "seconds": 7,
+      "on_screen": "5 hidden costs\nhome bakers forget\nto price in",
+      "caption": "If these aren't in your price, they come out of your pocket:\n\n1. Packaging: boxes, bags, liners, stickers, ribbon.\n2. Card and app fees on every order.\n3. Oven time and electricity for long bake days.\n4. Test batches and the cookies that break.\n5. Your own time, from shopping to cleanup.\n\nThe free Cookie Pricing Cheat Sheet has a checklist so none of them slip through. Link in bio.",
+      "tiktok_caption": "5 costs to price in: packaging, card fees, oven time, test batches and your time. Free cheat sheet in bio",
+      "hashtags": [
+        "cookiepricing",
+        "homebakery",
+        "bakingbusiness",
+        "sidehustle",
+        "cookiebusiness"
+      ],
+      "tiktok_hashtags": [
+        "cookiepricing",
+        "homebakery"
+      ],
+      "product": "Free Cookie Pricing Cheat Sheet",
+      "product_url": "https://homebakerystudio.gumroad.com/l/free-cookie-pricing-cheat-sheet",
+      "pinterest_board": "Cookie Pricing & Profit",
+      "slot": "2026-12-01T09:00",
+      "suggested_day": "Tue Dec 01"
+    },
+    {
+      "id": "w1-04-calculator",
+      "kind": "promo",
+      "mode": "line",
+      "clip_query": "measuring sugar on kitchen scale",
+      "seconds": 7,
+      "on_screen": "your cookie prices,\nworked out for you",
+      "caption": "Type in your recipe, your packaging and your time, and the Cookie & Cake Pricing Calculator suggests prices for singles, half dozens, dozens and party boxes. It's a Google Sheet, so it works on your phone too. Link in bio.",
+      "tiktok_caption": "Let the sheet do the cookie math. Pricing Calculator at the link in bio",
+      "hashtags": [
+        "cookiepricing",
+        "homebakery",
+        "bakingbusiness",
+        "sidehustle",
+        "homebaker"
+      ],
+      "tiktok_hashtags": [
+        "cookiepricing",
+        "homebakery",
+        "sidehustle"
+      ],
+      "product": "Cookie & Cake Pricing Calculator",
+      "product_url": "https://homebakerystudio.gumroad.com/l/cookie-cake-pricing-calculator",
+      "pinterest_board": "Cookie Pricing & Profit",
+      "slot": "2026-12-01T19:30",
+      "suggested_day": "Tue Dec 01"
+    },
+    {
+      "id": "w1-05-order-form",
+      "kind": "value",
+      "mode": "list",
+      "clip_query": "rolling cookie dough with rolling pin",
+      "seconds": 7,
+      "on_screen": "7 things every holiday\norder form needs",
+      "caption": "Fewer messages, fewer mix-ups:\n\n1. Name and the best way to reach them.\n2. Pickup or delivery date and time window.\n3. Box size.\n4. Flavors, or which box from your menu.\n5. An allergen note.\n6. How and when they pay.\n7. Your order deadline, in bold.\n\nThe Holiday Cookie Box Kit has a ready-made order form you can edit in free Canva. Link in bio.",
+      "tiktok_caption": "Order form must-haves: contact, pickup time, box size, flavors, allergens, payment, deadline. Kit in bio",
+      "hashtags": [
+        "holidaycookies",
+        "cookieorders",
+        "homebakery",
+        "cookiebusiness",
+        "sidehustle"
+      ],
+      "tiktok_hashtags": [
+        "holidaycookies",
+        "homebakery"
+      ],
+      "product": "Holiday Cookie Box Kit",
+      "product_url": "https://homebakerystudio.gumroad.com/l/holiday-cookie-box-kit",
+      "pinterest_board": "Bakery Menu & Order Form Ideas",
+      "pinterest_title": "7 things every holiday cookie order form needs",
+      "slot": "2026-12-02T09:00",
+      "suggested_day": "Wed Dec 02"
+    },
+    {
+      "id": "w1-06-notion",
+      "kind": "promo",
+      "mode": "line",
+      "clip_query": "writing in notebook on kitchen table",
+      "seconds": 7,
+      "on_screen": "every order, bake day\nand cookie drop\nin one place",
+      "caption": "No more screenshots of DMs and sticky notes on the fridge. Bakery HQ is a Notion kit with an order tracker, menu costing, a bake planner and a cookie drop tracker. Link in bio.",
+      "tiktok_caption": "Orders, bake days and cookie drops in one Notion kit. Bakery HQ at the link in bio",
+      "hashtags": [
+        "homebakery",
+        "notiontemplate",
+        "bakingbusiness",
+        "smallbusiness",
+        "sidehustle"
+      ],
+      "tiktok_hashtags": [
+        "homebakery",
+        "notion",
+        "sidehustle"
+      ],
+      "product": "Bakery HQ Notion Kit",
+      "product_url": "https://homebakerystudio.gumroad.com/l/bakery-notion-kit",
+      "pinterest_board": "Bakery Organization & Planning",
+      "slot": "2026-12-02T19:30",
+      "suggested_day": "Wed Dec 02"
+    },
+    {
+      "id": "w1-07-not-salesy",
+      "kind": "value",
+      "mode": "list",
+      "clip_query": "whisking batter in bowl",
+      "seconds": 7,
+      "on_screen": "4 ways to sell cookies\nwithout feeling salesy",
+      "caption": "Selling can just be sharing:\n\n1. Show your bake day. People love the process.\n2. Post your menu early so friends can plan.\n3. Open pre-orders with a clear deadline.\n4. Ask happy customers if you can share their photo.\n\nThe Home Bakery Launch Kit comes with 60 ready-made captions for exactly this. Link in bio.",
+      "tiktok_caption": "Sell without being salesy: show bake day, post the menu early, set a pre-order deadline, share happy customers",
+      "hashtags": [
+        "homebakery",
+        "sidehustle",
+        "smallbusinesstips",
+        "cookiebusiness",
+        "homebaker"
+      ],
+      "tiktok_hashtags": [
+        "homebakery",
+        "sidehustle"
+      ],
+      "product": "Home Bakery Launch Kit",
+      "product_url": "https://homebakerystudio.gumroad.com/l/home-bakery-launch-kit",
+      "pinterest_board": "Home Bakery Business Tips",
+      "pinterest_title": "4 ways to sell cookies without feeling salesy",
+      "slot": "2026-12-03T09:00",
+      "suggested_day": "Thu Dec 03"
+    },
+    {
+      "id": "w1-08-holiday-menu",
+      "kind": "promo",
+      "mode": "line",
+      "clip_query": "cookies on cooling rack",
+      "seconds": 7,
+      "on_screen": "your holiday menu\nand order form,\nready to fill in",
+      "caption": "Pick your boxes, add your prices and share it. The Holiday Cookie Box Kit has an editable Canva menu, a printable order form, a menu sized for social and a pricing guide. Link in bio.",
+      "tiktok_caption": "Holiday cookie menu and order form, ready to fill in. Kit at the link in bio",
+      "hashtags": [
+        "holidaycookies",
+        "bakerymenu",
+        "homebakery",
+        "cookieboxes",
+        "christmascookies"
+      ],
+      "tiktok_hashtags": [
+        "holidaycookies",
+        "homebakery",
+        "cookieboxes"
+      ],
+      "product": "Holiday Cookie Box Kit",
+      "product_url": "https://homebakerystudio.gumroad.com/l/holiday-cookie-box-kit",
+      "pinterest_board": "Bakery Menu & Order Form Ideas",
+      "slot": "2026-12-03T19:30",
+      "suggested_day": "Thu Dec 03"
+    },
+    {
+      "id": "w1-09-markup",
+      "kind": "value",
+      "mode": "line",
+      "clip_query": "kneading dough on floured counter",
+      "seconds": 7,
+      "on_screen": "a 30% markup\nis not a 30% profit",
+      "caption": "Say a box costs you $10 to make. Add 30% and you sell it for $13. Your profit is $3, which is only 23% of the price, and that's before card fees.\n\nPrice from the profit you want, not the markup. The free Cookie Pricing Cheat Sheet shows you how. Link in bio.",
+      "tiktok_caption": "A $10 box sold at $13 is a 23% profit, not 30%. Free pricing cheat sheet at the link in bio",
+      "hashtags": [
+        "cookiepricing",
+        "bakingbusiness",
+        "homebakery",
+        "pricingtips",
+        "sidehustle"
+      ],
+      "tiktok_hashtags": [
+        "cookiepricing",
+        "homebakery"
+      ],
+      "product": "Free Cookie Pricing Cheat Sheet",
+      "product_url": "https://homebakerystudio.gumroad.com/l/free-cookie-pricing-cheat-sheet",
+      "pinterest_board": "Cookie Pricing & Profit",
+      "slot": "2026-12-04T09:00",
+      "suggested_day": "Fri Dec 04"
+    },
+    {
+      "id": "w1-10-launch-kit",
+      "kind": "promo",
+      "mode": "line",
+      "clip_query": "packing cookies into box",
+      "seconds": 7,
+      "on_screen": "everything you need\nto start a home bakery,\nin one kit",
+      "caption": "A cottage food guide for all 50 states, a business plan, a pricing guide, a pre-order planner, labels and 60 captions. The Home Bakery Launch Kit takes you from hobby to first orders. Link in bio.",
+      "tiktok_caption": "Start a home bakery with one kit: laws, plan, pricing, pre-orders, labels, captions. Link in bio",
+      "hashtags": [
+        "homebakery",
+        "cottagefood",
+        "sidehustle",
+        "bakingbusiness",
+        "smallbusiness"
+      ],
+      "tiktok_hashtags": [
+        "homebakery",
+        "cottagefood",
+        "sidehustle"
+      ],
+      "product": "Home Bakery Launch Kit",
+      "product_url": "https://homebakerystudio.gumroad.com/l/home-bakery-launch-kit",
+      "pinterest_board": "Home Bakery Business Tips",
+      "slot": "2026-12-04T19:30",
+      "suggested_day": "Fri Dec 04"
+    },
+    {
+      "id": "w1-11-calm-season",
+      "kind": "value",
+      "mode": "list",
+      "clip_query": "sifting flour into bowl",
+      "seconds": 7,
+      "on_screen": "5 steps to a calm\nholiday cookie season",
+      "caption": "Busy doesn't have to mean frazzled:\n\n1. Cap your orders before you open them.\n2. Set pickup windows, not all-day pickups.\n3. Make and freeze dough ahead.\n4. Decorate in batches, one color at a time.\n5. Send a pickup reminder the day before.\n\nThe Holiday Cookie Business Bundle has a Game Plan with an order-cap method and a pickup-day checklist. Link in bio.",
+      "tiktok_caption": "Calm cookie season: cap orders, set pickup windows, freeze dough ahead, decorate in batches, send reminders",
+      "hashtags": [
+        "holidaycookies",
+        "homebakery",
+        "cookiedecorating",
+        "christmascookies",
+        "sidehustle"
+      ],
+      "tiktok_hashtags": [
+        "holidaycookies",
+        "homebakery"
+      ],
+      "product": "Holiday Cookie Business Bundle",
+      "product_url": "https://homebakerystudio.gumroad.com/l/holiday-cookie-business-bundle",
+      "pinterest_board": "Holiday Cookie Boxes",
+      "pinterest_title": "5 steps to a calm holiday cookie season",
+      "slot": "2026-12-05T09:00",
+      "suggested_day": "Sat Dec 05"
+    },
+    {
+      "id": "w1-12-receipt-math",
+      "kind": "promo",
+      "mode": "line",
+      "clip_query": "dusting powdered sugar on cookies",
+      "seconds": 7,
+      "on_screen": "stop doing cookie math\non the back of a receipt",
+      "caption": "The Cookie & Cake Pricing Calculator costs your recipes, counts your time and packaging, and builds a price ladder from singles to party trays. Google Sheets or Excel. Link in bio.",
+      "tiktok_caption": "Stop doing cookie math on receipts. Pricing Calculator at the link in bio",
+      "hashtags": [
+        "cookiepricing",
+        "homebakery",
+        "bakingbusiness",
+        "homebaker",
+        "sidehustle"
+      ],
+      "tiktok_hashtags": [
+        "cookiepricing",
+        "homebakery",
+        "sidehustle"
+      ],
+      "product": "Cookie & Cake Pricing Calculator",
+      "product_url": "https://homebakerystudio.gumroad.com/l/cookie-cake-pricing-calculator",
+      "pinterest_board": "Cookie Pricing & Profit",
+      "slot": "2026-12-05T19:30",
+      "suggested_day": "Sat Dec 05"
+    },
+    {
+      "id": "w1-13-box-names",
+      "kind": "value",
+      "mode": "list",
+      "clip_query": "decorating christmas cookies with icing",
+      "seconds": 7,
+      "on_screen": "6 cookie box names\nthat sell themselves",
+      "caption": "A good name tells people what's inside and who it's for:\n\n1. The Classic Dozen\n2. Cocoa Lovers Box\n3. Holiday Sampler\n4. Party Tray\n5. Mini Treat Box\n6. The Gift Box\n\nThe Holiday Cookie Box Kit has a copy bank with box names, flavor blurbs and order policies. Link in bio.",
+      "tiktok_caption": "Box names that sell: Classic Dozen, Cocoa Lovers, Holiday Sampler, Party Tray, Mini Treat, Gift Box",
+      "hashtags": [
+        "cookieboxes",
+        "holidaycookies",
+        "homebakery",
+        "bakerymenu",
+        "cookiebusiness"
+      ],
+      "tiktok_hashtags": [
+        "cookieboxes",
+        "homebakery"
+      ],
+      "product": "Holiday Cookie Box Kit",
+      "product_url": "https://homebakerystudio.gumroad.com/l/holiday-cookie-box-kit",
+      "pinterest_board": "Bakery Menu & Order Form Ideas",
+      "pinterest_title": "6 cookie box names that sell themselves",
+      "slot": "2026-12-06T09:00",
+      "suggested_day": "Sun Dec 06"
+    },
+    {
+      "id": "w1-14-bake-week",
+      "kind": "promo",
+      "mode": "line",
+      "clip_query": "coffee and planner on kitchen counter",
+      "seconds": 7,
+      "on_screen": "plan your whole\nbake week\nfrom one page",
+      "caption": "See every order, what to bake on which day and what you still need to buy. Bakery HQ is a Notion kit made for home bakers. Link in bio.",
+      "tiktok_caption": "Plan your whole bake week from one page. Bakery HQ Notion Kit at the link in bio",
+      "hashtags": [
+        "homebakery",
+        "notiontemplate",
+        "bakingbusiness",
+        "sidehustle",
+        "homebaker"
+      ],
+      "tiktok_hashtags": [
+        "homebakery",
+        "notion",
+        "sidehustle"
+      ],
+      "product": "Bakery HQ Notion Kit",
+      "product_url": "https://homebakerystudio.gumroad.com/l/bakery-notion-kit",
+      "pinterest_board": "Bakery Organization & Planning",
+      "slot": "2026-12-06T19:30",
+      "suggested_day": "Sun Dec 06"
+    }
+  ],
+  "schedule": {
+    "start": "2026-11-30",
+    "times_et": [
+      "09:00",
+      "19:30"
+    ],
+    "per_day": 2
+  }
+}
