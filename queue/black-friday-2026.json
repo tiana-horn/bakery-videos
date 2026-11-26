@@ -1,6 +1,6 @@
 {
   "batch_id": "black-friday-2026",
-  "created": "2026-11-26T10:28:34",
+  "created": "2026-11-26T12:51:05",
   "approval": "per_post",
   "posts": [
     {
@@ -67,19 +67,27 @@
         "instagram",
         "tiktok"
       ],
-      "instagram_caption": "Holiday cookie boxes are the easiest way to sell what you already love to bake. Here's how to get ready this weekend:\n\nEvening 1: Price your boxes. Cost each recipe, then build a price ladder for a half dozen, a dozen and a party box.\nEvening 2: Make it look good. Fill in a menu and an order form, set your pickup days and cap your orders so the season stays fun.\n\nThe Holiday Cookie Business Bundle has everything for both evenings: an editable Canva menu and order form, the Cookie & Cake Pricing Calculator and a step-by-step Game Plan.\n\nIt's on a Black Friday deal through Monday. Details at the link in bio.\n\n🎥 Video: SHVETS production on Pexels\n\n#holidaycookies #cookieboxes #homebakery #sidehustle #christmascookies",
+      "instagram_caption": "Holiday cookie boxes are the easiest way to sell what you already love to bake. Here's how to get ready this weekend:\n\nEvening 1: Price your boxes. Cost each recipe, then build a price ladder for a half dozen, a dozen and a party box.\nEvening 2: Make it look good. Fill in a menu and an order form, set your pickup days and cap your orders so the season stays fun.\n\nThe Holiday Cookie Business Bundle has everything for both evenings: an editable Canva menu and order form, the Cookie & Cake Pricing Calculator and a step-by-step Game Plan.\n\nIt's on a Black Friday deal through Monday. Details at the link in bio.\n\n🎥 Video: cottonbro studio on Pexels\n\n#holidaycookies #cookieboxes #homebakery #sidehustle #christmascookies",
       "tiktok_caption": "Set up your holiday cookie box menu in two evenings. Bundle at the link in bio #holidaycookies #cookieboxes #sidehustle",
+      "pinterest": {
+        "title": "Cookie box season starts this weekend. Set up your menu in two evenings.",
+        "description": "Set up your holiday cookie box menu in two evenings. Bundle at the link in bio\nVideo: cottonbro studio on Pexels",
+        "link": "https://homebakerystudio.gumroad.com/l/holiday-cookie-business-bundle",
+        "board": "Home Bakery Business Tips",
+        "board_service_id": "264727353035915484"
+      },
       "kind": "promo",
       "product": "Holiday Cookie Business Bundle",
       "product_url": "https://homebakerystudio.gumroad.com/l/holiday-cookie-business-bundle",
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_7525506.mp4",
-        "pexels_id": 7525506,
-        "pexels_page": "https://www.pexels.com/video/a-woman-decorating-cookies-7525506/",
-        "credit_name": "SHVETS production",
-        "credit_url": "https://www.pexels.com/@shvets-production",
-        "duration": 8
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_3992533.mp4",
+        "pexels_id": 3992533,
+        "pexels_page": "https://www.pexels.com/video/food-hands-creative-table-3992533/",
+        "credit_name": "cottonbro studio",
+        "credit_url": "https://www.pexels.com/@cottonbro",
+        "duration": 27,
+        "face_check": "passed"
       },
       "slot": null,
       "suggested_day": "Sun Nov 29"
