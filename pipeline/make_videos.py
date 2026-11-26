@@ -25,7 +25,7 @@ import sys
 import textwrap
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -93,7 +93,45 @@ def pill(draw, cx, y, text, fnt, fill, color, pad_x=34, pad_y=18):
     return h
 
 
+def make_plain_overlay(post, out_png, preview=False):
+    """Plain white text straight on the clip, no box, like the faceless trend.
+
+    mode "list": a list hook ("6 things I did to...") in a serif, upper third; the list lives in the caption.
+    mode "line": one short line in a clean sans, centre; the clip and the line say it all.
+    A soft shadow and a thin dark edge keep white text readable on light footage.
+    """
+    mode = post.get("mode", "list")
+    max_w = int(W * 0.78)
+    probe = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+    if mode == "line":
+        fnt, lines, lh = fit_text(probe, post["on_screen"], "body", 64, 46, max_w, 420, 1.28)
+        center_y = int(H * 0.44)
+    else:
+        fnt, lines, lh = fit_text(probe, post["on_screen"], "serif", 84, 58, max_w, 620, 1.08)
+        center_y = int(H * 0.27)
+    top = max(SAFE_TOP, center_y - (lh * len(lines)) // 2)
+
+    text_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    td, sd = ImageDraw.Draw(text_layer), ImageDraw.Draw(shadow)
+    y = top
+    for ln in lines:
+        x = (W - td.textlength(ln, font=fnt)) / 2
+        sd.text((x + 2, y + 3), ln, font=fnt, fill=(0, 0, 0, 150))
+        td.text((x, y), ln, font=fnt, fill=(255, 255, 255, 255), stroke_width=2, stroke_fill=(40, 30, 25, 140))
+        y += lh
+    img = Image.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(6)), text_layer)
+    if preview:
+        d = ImageDraw.Draw(img)
+        lf = font("body", 28)
+        label = "STYLE PREVIEW  ·  stock clip goes here  ·  not for posting"
+        d.text(((W - d.textlength(label, font=lf)) / 2, H - 300), label, font=lf, fill=(255, 255, 255, 170))
+    img.save(out_png)
+
+
 def make_overlay(post, out_png, preview=False):
+    if post.get("style", BRAND.get("default_style", "plain")) == "plain":
+        return make_plain_overlay(post, out_png, preview)
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     mode = post.get("mode", "long")
@@ -145,7 +183,7 @@ def run(cmd):
 def preview_background(seconds, out_mp4):
     """Moving cocoa/blush/cream gradient used only when no stock clip is available."""
     src = (f"gradients=s={W}x{H}:r={FPS}:d={seconds}:speed=0.008:n=3:"
-           f"c0=0x{C['cocoa'][1:]}:c1=0x{C['blush'][1:]}:c2=0x{C['sage'][1:]},"
+           f"c0=0x{C['cocoa'][1:]}:c1=0xC89B6D:c2=0x{C['cream'][1:]},"
            f"vignette=PI/5,noise=alls=6:allf=t,format=yuv420p")
     run(["ffmpeg", "-y", "-f", "lavfi", "-i", src, "-t", str(seconds), "-c:v", "libx264", "-crf", "20", out_mp4])
 
@@ -180,6 +218,17 @@ def build_captions(post, credit_name=None):
     return ig, tt
 
 
+def build_pinterest(post, credit_name=None):
+    """Title, description, link and board for a Pinterest video pin (links straight to the product)."""
+    title = (post.get("pinterest_title") or post["on_screen"].replace("\n", " "))[:100]
+    desc = post.get("pinterest_description") or post.get("tiktok_caption") or ""
+    if credit_name and BRAND.get("credit_in_caption"):
+        desc = f"{desc}\nVideo: {credit_name} on Pexels"
+    board_name = post.get("pinterest_board", "Home Bakery Business Tips")
+    return {"title": title, "description": desc[:500], "link": post.get("product_url"),
+            "board": board_name, "board_service_id": BRAND["pinterest_boards"].get(board_name)}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("content", help="content JSON file")
@@ -211,7 +260,9 @@ def main():
             credit = post.get("credit_name")
         else:
             from pexels import find_clip
-            info = find_clip(post["clip_query"], ROOT / "clips", min_seconds=seconds)
+            info = find_clip([post["clip_query"], *post.get("clip_backup_queries", [])], ROOT / "clips",
+                             min_seconds=seconds, exclude=post.get("clip_exclude", []),
+                             start=post.get("clip_start", 0.0))
             clip, credit = info["path"], info["credit_name"]
             source = {"type": "pexels", **info}
 
@@ -227,8 +278,8 @@ def main():
         queue.append({
             "id": post["id"], "status": "pending", "preview_only": args.preview,
             "video": mp4, "cover": str(Path(mp4).with_suffix(".jpg")),
-            "channels": post.get("channels", ["instagram", "tiktok"]),
-            "instagram_caption": ig, "tiktok_caption": tt,
+            "channels": post.get("channels", ["instagram", "tiktok", "pinterest"]),
+            "instagram_caption": ig, "tiktok_caption": tt, "pinterest": build_pinterest(post, credit),
             "kind": post.get("kind", "promo"), "product": post.get("product"), "product_url": post.get("product_url"),
             "clip_source": source, "slot": post.get("slot"), "suggested_day": post.get("suggested_day"),
         })
@@ -236,6 +287,12 @@ def main():
 
     shutil.rmtree(tmp, ignore_errors=True)
     qfile = ROOT / "queue" / f"{batch_id}{'_preview' if args.preview else ''}.json"
+    if args.only and qfile.exists():
+        # re-render of single videos: keep the rest of the batch, put the new versions back as pending
+        new_ids = {q["id"] for q in queue}
+        old = json.loads(qfile.read_text())["posts"]
+        fresh = {q["id"]: q for q in queue}
+        queue = [fresh.pop(o["id"]) if o["id"] in new_ids else o for o in old] + list(fresh.values())
     qfile.write_text(json.dumps({"batch_id": batch_id, "created": dt.datetime.now().isoformat(timespec="seconds"),
                                  "approval": spec.get("approval", "per_post"), "posts": queue}, indent=2, ensure_ascii=False))
     print(f"queued {len(queue)} post(s) for approval in {qfile}")

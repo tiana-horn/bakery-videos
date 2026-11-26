@@ -34,7 +34,12 @@
         "sidehustle",
         "cottagefood"
       ],
-      "suggested_day": "Fri Nov 27"
+      "suggested_day": "Fri Nov 27",
+      "style": "card",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ]
     },
     {
       "id": "bf-02-pricing-cheat-sheet",
@@ -68,15 +73,20 @@
         "sidehustle",
         "bakingtok"
       ],
-      "suggested_day": "Sat Nov 28"
+      "suggested_day": "Sat Nov 28",
+      "style": "card",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ]
     },
     {
       "id": "bf-03-holiday-bundle",
       "mode": "hook",
-      "clip_query": "piping frosting on cookies",
+      "clip_query": "piping frosting on cookies hands close up",
       "clip_backup_queries": [
-        "decorating christmas cookies",
-        "icing cookies hands"
+        "icing sugar cookies hands",
+        "decorating christmas cookies close up"
       ],
       "seconds": 7,
       "on_screen": "Cookie box season\nstarts this weekend.\nSet up your menu\nin two evenings.",
@@ -101,7 +111,13 @@
         "cookieboxes",
         "sidehustle"
       ],
-      "suggested_day": "Sun Nov 29"
+      "suggested_day": "Sun Nov 29",
+      "style": "card",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "clip_note": "First render showed a woman's face; swapped 2026-11-26 for a hands-only clip."
     }
   ]
 }

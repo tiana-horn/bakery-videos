@@ -5,8 +5,9 @@ Get one at https://www.pexels.com/api/ (free, sign in with a Pexels account).
 
 Pexels license notes the pipeline follows:
   * clips are always cropped, trimmed and overlaid with text, never re-sold or shared unaltered
-  * people shown in a clip must not look like they endorse a product, so search queries
-    favour "hands" shots (faceless content) and every video still waits for a human approval
+  * the brand is faceless and nobody shown may look like they endorse a product, so searches
+    favour hands-only close-ups, clips with a person in the title or a detected face are skipped
+    (see faces.py), and every video still waits for a human approval
   * credit is appreciated, so the photographer's name is written into each caption
 """
 import json
@@ -45,38 +46,117 @@ def pick_file(video, target_h=1920):
     return good[0] if good else max(portrait, key=lambda f: f["height"])
 
 
-def find_clip(query, cache_dir, min_seconds=6, key=None, allow_reuse=False):
-    """Return dict(path, credit_name, credit_url, pexels_id, duration) for a fresh clip."""
+# Words Pexels puts in a clip's page address (its title). People words mean a face is likely.
+PERSON_WORDS = {"woman", "women", "man", "men", "girl", "girls", "boy", "boys", "person", "people",
+                "lady", "guy", "child", "children", "kid", "kids", "couple", "family", "mother",
+                "father", "daughter", "son", "friends", "smiling", "smile", "portrait", "face",
+                "selfie", "talking", "laughing", "chef", "baker", "female", "male", "teenager"}
+HANDS_WORDS = {"hand", "hands", "close", "closeup", "overhead", "above", "top", "detail", "macro"}
+BLOCKED_FILE = "blocked_clips.json"
+
+
+def _slug_words(video):
+    slug = (video.get("url") or "").rstrip("/").rsplit("/", 1)[-1]
+    return set(slug.lower().split("-"))
+
+
+def _score(video):
+    """Higher is better: hands/close-up titles first, people titles last."""
+    w = _slug_words(video)
+    return 2 * len(w & HANDS_WORDS) - 5 * len(w & PERSON_WORDS)
+
+
+def _thumbs_have_face(video, tmp_dir):
+    import faces
+    pics = [p.get("picture") for p in video.get("video_pictures", []) if p.get("picture")]
+    for i, url in enumerate(pics[:8]):
+        dest = Path(tmp_dir) / f"thumb_{video['id']}_{i}.jpg"
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "bakery-video-pipeline/1.0"})
+            with urllib.request.urlopen(req, timeout=30) as r, open(dest, "wb") as out:
+                out.write(r.read())
+        except Exception:
+            continue
+        if faces.image_has_face(dest):
+            return True
+    return False
+
+
+def find_clip(queries, cache_dir, min_seconds=6, key=None, allow_reuse=False, exclude=(), start=0.0):
+    """Return dict(path, credit_name, credit_url, pexels_id, duration, face_check) for a fresh, faceless clip.
+
+    queries: one search, or a list tried in order (e.g. the post's clip_query then its backups).
+    Each search is also tried with "hands close up" added, and results are ranked so hands-only,
+    close-up footage comes first. Clips whose title names a person are skipped, and when OpenCV is
+    installed every candidate's preview frames, then the part of the clip the video uses, are
+    checked for faces. A clip with a face goes on clips/blocked_clips.json so it is never picked again.
+    """
+    import tempfile
+    import faces
     key = key or os.environ.get("PEXELS_API_KEY")
     if not key:
         raise RuntimeError("PEXELS_API_KEY is not set. Add your free Pexels API key, or put a clip in clips/.")
+    if isinstance(queries, str):
+        queries = [queries]
     cache_dir = Path(cache_dir)
     cache_dir.mkdir(parents=True, exist_ok=True)
     used = _load_used(cache_dir)
-    params = urllib.parse.urlencode({"query": query, "orientation": "portrait", "size": "medium", "per_page": 30})
-    data = _get(f"{API}?{params}", key)
-    for v in data.get("videos", []):
-        if v.get("duration", 0) < min_seconds:
-            continue
-        if not allow_reuse and str(v["id"]) in used:
-            continue
-        f = pick_file(v)
-        dest = cache_dir / f"pexels_{v['id']}.mp4"
-        if not dest.exists():
-            req = urllib.request.Request(f["link"], headers={"User-Agent": "bakery-video-pipeline/1.0"})
-            with urllib.request.urlopen(req, timeout=120) as r, open(dest, "wb") as out:
-                out.write(r.read())
-        used.add(str(v["id"]))
-        _save_used(cache_dir, used)
-        return {
-            "path": str(dest),
-            "pexels_id": v["id"],
-            "pexels_page": v.get("url"),
-            "credit_name": (v.get("user") or {}).get("name", "Pexels"),
-            "credit_url": (v.get("user") or {}).get("url"),
-            "duration": v.get("duration"),
-        }
-    raise RuntimeError(f"No unused portrait clip of {min_seconds}s+ found for '{query}'. Try another query.")
+    bf = cache_dir / BLOCKED_FILE
+    blocked = json.loads(bf.read_text()) if bf.exists() else {}
+    skip = set(blocked) | {str(x) for x in exclude}
+    check = faces.available()
+    if not check:
+        print("warning: OpenCV is not installed, so clips are not checked for faces")
+
+    def block(vid, why):
+        blocked[str(vid)] = why
+        bf.write_text(json.dumps(blocked, indent=1, sort_keys=True))
+
+    seen, candidates = set(), []
+    for q in queries:
+        searches = [q] if "hand" in q.lower() else [f"{q} hands close up", q]
+        for sq in searches:
+            params = urllib.parse.urlencode({"query": sq, "orientation": "portrait", "size": "medium", "per_page": 40})
+            for v in _get(f"{API}?{params}", key).get("videos", []):
+                if v["id"] not in seen:
+                    seen.add(v["id"])
+                    candidates.append(v)
+    candidates.sort(key=_score, reverse=True)   # stable: keeps Pexels' relevance order within a score
+
+    with tempfile.TemporaryDirectory() as tmp:
+        for v in candidates:
+            vid = str(v["id"])
+            if v.get("duration", 0) < max(min_seconds, start + min_seconds):
+                continue
+            if vid in skip or (not allow_reuse and vid in used):
+                continue
+            if _slug_words(v) & PERSON_WORDS:
+                continue
+            if check and _thumbs_have_face(v, tmp):
+                block(vid, "face in preview frames")
+                continue
+            f = pick_file(v)
+            dest = cache_dir / f"pexels_{v['id']}.mp4"
+            if not dest.exists():
+                req = urllib.request.Request(f["link"], headers={"User-Agent": "bakery-video-pipeline/1.0"})
+                with urllib.request.urlopen(req, timeout=120) as r, open(dest, "wb") as out:
+                    out.write(r.read())
+            if check and faces.video_has_face(dest, start=start, seconds=min_seconds):
+                block(vid, "face in the frames used")
+                dest.unlink(missing_ok=True)
+                continue
+            used.add(vid)
+            _save_used(cache_dir, used)
+            return {
+                "path": str(dest),
+                "pexels_id": v["id"],
+                "pexels_page": v.get("url"),
+                "credit_name": (v.get("user") or {}).get("name", "Pexels"),
+                "credit_url": (v.get("user") or {}).get("url"),
+                "duration": v.get("duration"),
+                "face_check": "passed" if check else "not run",
+            }
+    raise RuntimeError(f"No unused faceless portrait clip of {min_seconds}s+ found for {queries}. Try another search.")
 
 
 def find_photo(query, cache_dir, key=None, orientation="portrait", allow_reuse=False):

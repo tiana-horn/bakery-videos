@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Give each post in a week's content file a posting slot: 3 a day by default.
+"""Give each video in a week's content file a posting slot: 2 a day by default (14 a week).
 
 Usage:
   python plan_week.py ../content/week-2026-11-30.json --start 2026-11-30
@@ -8,7 +8,7 @@ Usage:
 It also checks the week has a healthy mix before anything is rendered:
   * no product promoted more than twice in one day
   * the same clip action (e.g. "pouring flour") is not used twice in a row
-  * roughly half "long text" and half "hook + read the caption" videos
+  * a mix of "list" videos (list hook, list in the caption) and "line" videos (short line says it all)
   * at least one value post a day (a tip with no sale), so not every video sells
 Times are US Eastern (the Buffer account's time zone).
 """
@@ -18,7 +18,7 @@ import json
 from collections import Counter
 from pathlib import Path
 
-DEFAULT_TIMES = ["09:00", "13:00", "19:30"]
+DEFAULT_TIMES = ["09:00", "19:30"]   # 2 Reels a day; the daily carousel goes out between them
 
 
 def main():

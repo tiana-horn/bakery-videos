@@ -10,7 +10,8 @@
   "fonts": {
     "headline": "fonts/InterDisplay-SemiBold.otf",
     "bold": "fonts/InterDisplay-Bold.otf",
-    "body": "fonts/Inter-Medium.otf"
+    "body": "fonts/Inter-Medium.otf",
+    "serif": "fonts/LiberationSerif-Regular.ttf"
   },
   "video": {
     "width": 1080,
@@ -21,5 +22,18 @@
   },
   "credit_in_caption": true,
   "max_hashtags": 5,
-  "buffer_free_slots_per_channel": 10
+  "buffer_free_slots_per_channel": 10,
+  "default_style": "plain",
+  "pinterest_boards": {
+    "Bakery Menu & Order Form Ideas": "264727353035915494",
+    "Bakery Organization & Planning": "264727353035915510",
+    "Cookie Pricing & Profit": "264727353035915489",
+    "Holiday Cookie Boxes": "264727353035915500",
+    "Home Bakery Business Tips": "264727353035915484"
+  },
+  "buffer_channels": {
+    "instagram": "6b0808ed8541f09ecbada2f8",
+    "tiktok": "6b0809288541f09ecbada4fe",
+    "pinterest": "6b004522ece6dfde5f3190b4"
+  }
 }

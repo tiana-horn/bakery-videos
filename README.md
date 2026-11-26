@@ -1,15 +1,15 @@
 # Home Bakery Studio: faceless stock video pipeline
 
-Short vertical videos for Instagram Reels and TikTok, made from Pexels stock clips (no AI video),
+Short vertical videos for Instagram Reels, TikTok and Pinterest, made from Pexels stock clips (no AI video),
 in the style that works for you: one ~7 second clip of a simple baking action and one text block.
 
-## The two text modes
-- **long**: the whole message sits on screen in one cream block (good for TikTok, where Buffer
-  limits the caption to 150 characters).
-- **hook**: a short line plus a sage "read the caption ↓" pill. The longer caption does the
-  selling (best on Instagram, captions up to 2,200 characters).
+## The text styles
+Videos use **plain white text with no box behind it** (`"style": "plain"`, the default), in two modes:
+- **list**: a list hook like "6 things to sort out before you sell your first cookie box" in a white
+  serif in the upper third. The list itself lives in the caption, so people read it there.
+- **line**: one short line in white sans, centred. The line plus the clip says it all, so the caption is short.
 
-Both add a blush "Product · link in bio" pill. Colours: cream, blush, cocoa, sage (`pipeline/brand.json`).
+The older cream "card" style (`"style": "card"`, modes `long` and `hook`) still works for any post that sets it.
 
 ## Folders
 - `content/` one file per batch: on-screen text, captions, hashtags, clip search, product link
@@ -17,7 +17,8 @@ Both add a blush "Product · link in bio" pill. Colours: cream, blush, cocoa, sa
 - `clips/` downloaded Pexels clips, plus `used_clips.json` so no clip is reused
 - `output/<batch>/` finished videos: `.mp4`, cover `.jpg`, `_instagram.txt`, `_tiktok.txt`
 - `queue/<batch>.json` the approval list. Every video starts as `pending`
-- `samples/black-friday-2026/` three style previews (brand gradient where the clip will go)
+- `samples/` style previews (a warm gradient where the clip will go)
+- `clips/blocked_clips.json` clips that showed a face, so they are never picked again
 
 ## Setup on GitHub (one time, about 10 minutes)
 The weekly render runs on GitHub's free servers, because they can reach Pexels.
@@ -29,23 +30,26 @@ The weekly render runs on GitHub's free servers, because they can reach Pexels.
 3. Connect GitHub to Claude so the pipeline files and each week's posts can be added for you.
 
 ## How a week works on the free Buffer plan
-1. Each week the 21 posts (text, captions, clip searches) are written into `content/week-YYYY-MM-DD.json`.
-2. Pushing that file starts the **Weekly videos** workflow. It renders all 21 videos and puts them
+1. Each week the 14 videos (text, captions, clip searches) are written into `content/week-YYYY-MM-DD.json`.
+2. Pushing that file starts the **Weekly videos** workflow. It renders all 14 videos and puts them
    in a GitHub Release marked "pending approval".
 3. You get the batch to review, and approve it all at once (or swap single videos).
-4. Buffer's free plan holds 10 scheduled posts per channel, so the approved week goes into
-   Buffer about 3 days at a time, twice a week, each top-up checked with you first.
+4. Buffer's free plan holds 10 scheduled posts per channel. Instagram and TikTok each get 2 Reels and
+   1 carousel a day, so the approved week goes into Buffer about 3 days at a time, each top-up
+   checked with you first. Pinterest gets the same 2 videos a day, with pins cut back so it stays at 10.
+5. To swap one video (say its clip isn't right), run **Weekly videos** by hand with the content file and
+   the video's id in "only". Just that video is re-rendered and replaced in the release.
 
-## Weekly run by hand (21 videos, 3 a day)
-1. Write the week's 21 posts into `content/week-YYYY-MM-DD.json` (same shape as the Black Friday file).
+## Weekly run by hand (14 videos, 2 a day)
+1. Write the week's 14 videos into `content/week-YYYY-MM-DD.json` (same shape as `content/week-2026-11-30.json`).
 2. `python pipeline/plan_week.py content/week-....json --start YYYY-MM-DD` gives each a slot
-   (9:00, 13:00, 19:30 ET by default) and flags repeats.
-3. `PEXELS_API_KEY=... python pipeline/make_videos.py content/week-....json` renders all 21.
+   (9:00 and 19:30 ET by default; the carousel goes out between them) and flags repeats.
+3. `PEXELS_API_KEY=... python pipeline/make_videos.py content/week-....json` renders all 14.
 4. Review the batch, then `python pipeline/approve.py queue/week-....json --all`
    (or `--ids` / `--reject` for single videos).
 5. Only approved videos are scheduled. Nothing in the pipeline posts by itself.
 
-Needs Python 3, Pillow and ffmpeg.
+Needs Python 3, Pillow, ffmpeg and `opencv-python-headless==4.10.0.84` (for the face check).
 
 ## Real photos (for Pinterest)
 Push a `content/photos-NAME.json` file like `{"batch_id": "pins-test", "searches": ["frosted sugar cookies flat lay"]}`.
@@ -54,8 +58,11 @@ in a GitHub Release for review. Same Pexels key, nothing posted.
 
 ## Pexels licence rules built in
 - Clips are always cropped, trimmed and overlaid, never shared or sold as they are.
-- Searches ask for hands-only shots, and every video is approved by a person, so nobody shown
-  in a clip appears to endorse a product. Reject any clip that shows a face.
+- The brand is faceless. The clip picker searches for hands-only close-ups first, skips clips whose
+  Pexels title names a person (woman, man, girl, chef and so on), and checks each clip's preview frames
+  and the 7 seconds it will use for faces (`pipeline/faces.py`). A clip with a face is skipped and
+  added to `clips/blocked_clips.json`. The check can miss a small or turned-away face, so every video
+  is still looked at before approval. Reject any that shows a face.
 - The clip's creator is credited in each caption ("Video: Name on Pexels").
 
 ## Built in from your guides
@@ -67,4 +74,5 @@ in a GitHub Release for review. Same Pexels key, nothing posted.
 - Instagram Reels auto-publish only from a Business or Creator account linked to a Facebook Page.
   Adding music, stickers or collaborators turns it into a reminder you post by hand.
 - TikTok captions through Buffer max out at 150 characters.
+- Pinterest pins need a board, a title and a link; each video carries its product link and board.
 - Buffer needs each video at a public download link, not a file on a computer.

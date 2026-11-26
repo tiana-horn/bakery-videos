@@ -13,6 +13,10 @@ on:
       content:
         description: "Content file to render, e.g. content/week-2026-11-30.json"
         required: true
+      only:
+        description: "Optional: only re-render these video ids, separated by spaces (e.g. bf-03-holiday-bundle)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -26,11 +30,11 @@ jobs:
         with:
           fetch-depth: 2
 
-      - name: Install ffmpeg and Pillow
+      - name: Install ffmpeg, Pillow and OpenCV (OpenCV checks clips for faces)
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg
-          python3 -m pip install --quiet pillow
+          python3 -m pip install --quiet pillow "opencv-python-headless==4.10.0.84"
 
       - name: Pick the content file
         id: pick
@@ -47,14 +51,21 @@ jobs:
       - name: Render videos
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-        run: python3 pipeline/make_videos.py "${{ steps.pick.outputs.file }}"
+          ONLY: ${{ github.event.inputs.only }}
+        run: |
+          if [ -n "$ONLY" ]; then
+            python3 pipeline/make_videos.py "${{ steps.pick.outputs.file }}" --only $ONLY
+          else
+            python3 pipeline/make_videos.py "${{ steps.pick.outputs.file }}"
+          fi
 
-      - name: Save the approval queue and used-clip list
+      - name: Save the approval queue and the used and blocked clip lists
         run: |
           git config user.name "video-pipeline"
           git config user.email "actions@users.noreply.github.com"
           git add queue/
           if [ -f clips/used_clips.json ]; then git add clips/used_clips.json; fi
+          if [ -f clips/blocked_clips.json ]; then git add clips/blocked_clips.json; fi
           git commit -m "Render ${{ steps.pick.outputs.batch }} (pending approval)" || echo "nothing to commit"
           git push
 
@@ -63,6 +74,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           B="${{ steps.pick.outputs.batch }}"
+          if [ -n "${{ github.event.inputs.only }}" ] && gh release view "$B" >/dev/null 2>&1; then
+            # re-render of single videos: replace just those files in the existing release
+            gh release upload "$B" output/"$B"/*.mp4 output/"$B"/*.jpg output/"$B"/*.txt --clobber
+            exit 0
+          fi
           gh release delete "$B" --yes 2>/dev/null || true
           gh release create "$B" output/"$B"/*.mp4 output/"$B"/*.jpg output/"$B"/*.txt \
             --title "$B (pending approval)" \
