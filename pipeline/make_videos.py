@@ -262,7 +262,7 @@ def main():
             from pexels import find_clip
             info = find_clip([post["clip_query"], *post.get("clip_backup_queries", [])], ROOT / "clips",
                              min_seconds=seconds, exclude=post.get("clip_exclude", []),
-                             start=post.get("clip_start", 0.0))
+                             start=post.get("clip_start", 0.0), avoid=post.get("clip_avoid", []))
             clip, credit = info["path"], info["credit_name"]
             source = {"type": "pexels", **info}
 

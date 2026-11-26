@@ -195,7 +195,7 @@
       "id": "w1-08-holiday-menu",
       "kind": "promo",
       "mode": "line",
-      "clip_query": "cookies on cooling rack",
+      "clip_query": "hands placing cookies in gift box",
       "seconds": 7,
       "on_screen": "your holiday menu\nand order form,\nready to fill in",
       "caption": "Pick your boxes, add your prices and share it. The Holiday Cookie Box Kit has an editable Canva menu, a printable order form, a menu sized for social and a pricing guide. Link in bio.",
@@ -216,13 +216,18 @@
       "product_url": "https://homebakerystudio.gumroad.com/l/holiday-cookie-box-kit",
       "pinterest_board": "Bakery Menu & Order Form Ideas",
       "slot": "2026-12-03T19:30",
-      "suggested_day": "Thu Dec 03"
+      "suggested_day": "Thu Dec 03",
+      "clip_backup_queries": [
+        "christmas cookies box close up",
+        "sugar cookies on baking tray"
+      ],
+      "clip_note": "First clip didn't fit the topic; new search 2026-11-26."
     },
     {
       "id": "w1-09-markup",
       "kind": "value",
       "mode": "line",
-      "clip_query": "kneading dough on floured counter",
+      "clip_query": "hands pressing cookie cutter into dough",
       "seconds": 7,
       "on_screen": "a 30% markup\nis not a 30% profit",
       "caption": "Say a box costs you $10 to make. Add 30% and you sell it for $13. Your profit is $3, which is only 23% of the price, and that's before card fees.\n\nPrice from the profit you want, not the markup. The free Cookie Pricing Cheat Sheet shows you how. Link in bio.",
@@ -242,7 +247,12 @@
       "product_url": "https://homebakerystudio.gumroad.com/l/free-cookie-pricing-cheat-sheet",
       "pinterest_board": "Cookie Pricing & Profit",
       "slot": "2026-12-04T09:00",
-      "suggested_day": "Fri Dec 04"
+      "suggested_day": "Fri Dec 04",
+      "clip_backup_queries": [
+        "cutting cookie dough shapes",
+        "cookie cutter dough close up"
+      ],
+      "clip_note": "First clip didn't fit the topic; new search 2026-11-26."
     },
     {
       "id": "w1-10-launch-kit",
@@ -302,7 +312,7 @@
       "id": "w1-12-receipt-math",
       "kind": "promo",
       "mode": "line",
-      "clip_query": "dusting powdered sugar on cookies",
+      "clip_query": "chocolate chip cookies on cooling rack",
       "seconds": 7,
       "on_screen": "stop doing cookie math\non the back of a receipt",
       "caption": "The Cookie & Cake Pricing Calculator costs your recipes, counts your time and packaging, and builds a price ladder from singles to party trays. Google Sheets or Excel. Link in bio.",
@@ -323,7 +333,12 @@
       "product_url": "https://homebakerystudio.gumroad.com/l/cookie-cake-pricing-calculator",
       "pinterest_board": "Cookie Pricing & Profit",
       "slot": "2026-12-05T19:30",
-      "suggested_day": "Sat Dec 05"
+      "suggested_day": "Sat Dec 05",
+      "clip_backup_queries": [
+        "fresh baked cookies tray",
+        "cookies cooling close up"
+      ],
+      "clip_note": "First clip didn't fit the topic; new search 2026-11-26."
     },
     {
       "id": "w1-13-box-names",

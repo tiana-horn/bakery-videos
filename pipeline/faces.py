@@ -64,3 +64,25 @@ def video_has_face(mp4, start=0.0, seconds=7.0, samples=6):
             if out.exists() and image_has_face(out):
                 return True
     return False
+
+
+def frame_is_poor(path, min_brightness=45, min_sharpness=12):
+    """True if a frame is too dark or too blurry to read as a baking clip."""
+    img = cv2.imread(str(path), cv2.IMREAD_GRAYSCALE)
+    if img is None:
+        return False
+    img = cv2.resize(img, (540, int(540 * img.shape[0] / img.shape[1])))
+    return img.mean() < min_brightness or cv2.Laplacian(img, cv2.CV_64F).var() < min_sharpness
+
+
+def video_is_poor(mp4, start=0.0, seconds=7.0, samples=4):
+    """True if most sampled frames in the used part of the clip are dark or blurry."""
+    poor = 0
+    with tempfile.TemporaryDirectory() as tmp:
+        for i in range(samples):
+            t = start + seconds * (i + 0.5) / samples
+            out = Path(tmp) / f"q{i}.jpg"
+            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{t:.2f}", "-i", str(mp4),
+                            "-frames:v", "1", str(out)], check=False)
+            poor += out.exists() and frame_is_poor(out)
+    return poor > samples // 2

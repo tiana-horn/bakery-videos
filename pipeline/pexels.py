@@ -52,6 +52,10 @@ PERSON_WORDS = {"woman", "women", "man", "men", "girl", "girls", "boy", "boys", 
                 "father", "daughter", "son", "friends", "smiling", "smile", "portrait", "face",
                 "selfie", "talking", "laughing", "chef", "baker", "female", "male", "teenager"}
 HANDS_WORDS = {"hand", "hands", "close", "closeup", "overhead", "above", "top", "detail", "macro"}
+# Food that isn't home baking; a clip titled with one of these is skipped (posts can add more with "clip_avoid")
+OFF_TOPIC = {"pasta", "spaghetti", "noodles", "noodle", "pizza", "dumpling", "dumplings", "meat", "steak",
+             "chicken", "fish", "sushi", "salad", "soup", "burger", "vegetables", "lava", "cocktail"}
+STOP = {"a", "an", "the", "on", "in", "into", "of", "with", "and", "for", "to", "up", "close", "hands", "hand"}
 BLOCKED_FILE = "blocked_clips.json"
 
 
@@ -60,10 +64,10 @@ def _slug_words(video):
     return set(slug.lower().split("-"))
 
 
-def _score(video):
-    """Higher is better: hands/close-up titles first, people titles last."""
+def _score(video, topic=frozenset()):
+    """Higher is better: titles that match the search first, then hands/close-up, people last."""
     w = _slug_words(video)
-    return 2 * len(w & HANDS_WORDS) - 5 * len(w & PERSON_WORDS)
+    return 3 * len(w & topic) + 2 * len(w & HANDS_WORDS) - 5 * len(w & PERSON_WORDS)
 
 
 def _thumbs_have_face(video, tmp_dir):
@@ -82,7 +86,7 @@ def _thumbs_have_face(video, tmp_dir):
     return False
 
 
-def find_clip(queries, cache_dir, min_seconds=6, key=None, allow_reuse=False, exclude=(), start=0.0):
+def find_clip(queries, cache_dir, min_seconds=6, key=None, allow_reuse=False, exclude=(), start=0.0, avoid=()):
     """Return dict(path, credit_name, credit_url, pexels_id, duration, face_check) for a fresh, faceless clip.
 
     queries: one search, or a list tried in order (e.g. the post's clip_query then its backups).
@@ -121,7 +125,9 @@ def find_clip(queries, cache_dir, min_seconds=6, key=None, allow_reuse=False, ex
                 if v["id"] not in seen:
                     seen.add(v["id"])
                     candidates.append(v)
-    candidates.sort(key=_score, reverse=True)   # stable: keeps Pexels' relevance order within a score
+    topic = frozenset(x for q in queries for x in q.lower().split() if x not in STOP)
+    avoid_words = OFF_TOPIC | {a.lower() for a in avoid}
+    candidates.sort(key=lambda v: _score(v, topic), reverse=True)   # stable: keeps Pexels' order within a score
 
     with tempfile.TemporaryDirectory() as tmp:
         for v in candidates:
@@ -130,7 +136,7 @@ def find_clip(queries, cache_dir, min_seconds=6, key=None, allow_reuse=False, ex
                 continue
             if vid in skip or (not allow_reuse and vid in used):
                 continue
-            if _slug_words(v) & PERSON_WORDS:
+            if _slug_words(v) & (PERSON_WORDS | avoid_words):
                 continue
             if check and _thumbs_have_face(v, tmp):
                 block(vid, "face in preview frames")
@@ -143,6 +149,10 @@ def find_clip(queries, cache_dir, min_seconds=6, key=None, allow_reuse=False, ex
                     out.write(r.read())
             if check and faces.video_has_face(dest, start=start, seconds=min_seconds):
                 block(vid, "face in the frames used")
+                dest.unlink(missing_ok=True)
+                continue
+            if check and faces.video_is_poor(dest, start=start, seconds=min_seconds):
+                block(vid, "too dark or blurry")
                 dest.unlink(missing_ok=True)
                 continue
             used.add(vid)
