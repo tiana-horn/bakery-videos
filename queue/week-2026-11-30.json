@@ -1,0 +1,511 @@
+{
+  "batch_id": "week-2026-11-30",
+  "created": "2026-11-26T12:59:20",
+  "approval": "weekly_batch",
+  "posts": [
+    {
+      "id": "w1-01-first-box",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-01-first-box.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-01-first-box.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Save this before you open orders:\n\n1. Check your state's cottage food law. What you can sell and how you label it is different in every state.\n2. Decide pickup or delivery, and the days you'll do it.\n3. Cost every recipe so you know your real cost per cookie.\n4. Set an order cap so a busy week doesn't burn you out.\n5. Take pre-orders with a deadline, so you only bake what's sold.\n6. Make your labels: name, ingredients and any allergens.\n\nThe Home Bakery Launch Kit walks you through all six. Link in bio.\n\n🎥 Video: Eva Bronzini on Pexels\n\n#homebakery #cottagefood #sidehustle #cookiebusiness #homebaker",
+      "tiktok_caption": "Before your first cookie box: check your state's law, set pickup days, cost recipes, cap orders, take pre-orders, label. #homebakery #sidehustle",
+      "pinterest": {
+        "title": "6 things to sort out before you sell your first cookie box",
+        "description": "Before your first cookie box: check your state's law, set pickup days, cost recipes, cap orders, take pre-orders, label.\nVideo: Eva Bronzini on Pexels",
+        "link": "https://homebakerystudio.gumroad.com/l/home-bakery-launch-kit",
+        "board": "Home Bakery Business Tips",
+        "board_service_id": "264727353035915484"
+      },
+      "kind": "value",
+      "product": "Home Bakery Launch Kit",
+      "product_url": "https://homebakerystudio.gumroad.com/l/home-bakery-launch-kit",
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_7236545.mp4",
+        "pexels_id": 7236545,
+        "pexels_page": "https://www.pexels.com/video/close-up-view-of-flour-pouring-on-a-mixing-bowl-7236545/",
+        "credit_name": "Eva Bronzini",
+        "credit_url": "https://www.pexels.com/@eva-bronzini",
+        "duration": 26,
+        "face_check": "passed"
+      },
+      "slot": "2026-11-30T09:00",
+      "suggested_day": "Mon Nov 30"
+    },
+    {
+      "id": "w1-02-bundle-deal",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-02-bundle-deal.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-02-bundle-deal.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Evening one, you price your boxes. Evening two, you fill in your menu and order form and open pre-orders.\n\nThe Holiday Cookie Business Bundle has the Canva menu and order form, the Cookie & Cake Pricing Calculator and a step-by-step Game Plan. Link in bio.\n\n🎥 Video: Nicole Michalou on Pexels\n\n#holidaycookies #cookieboxes #homebakery #christmascookies #sidehustle",
+      "tiktok_caption": "Price and plan your holiday cookie boxes in two evenings. Bundle at the link in bio #holidaycookies #cookieboxes #sidehustle",
+      "pinterest": {
+        "title": "holiday cookie boxes, priced and planned in two evenings",
+        "description": "Price and plan your holiday cookie boxes in two evenings. Bundle at the link in bio\nVideo: Nicole Michalou on Pexels",
+        "link": "https://homebakerystudio.gumroad.com/l/holiday-cookie-business-bundle",
+        "board": "Holiday Cookie Boxes",
+        "board_service_id": "264727353035915500"
+      },
+      "kind": "promo",
+      "product": "Holiday Cookie Business Bundle",
+      "product_url": "https://homebakerystudio.gumroad.com/l/holiday-cookie-business-bundle",
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6139585.mp4",
+        "pexels_id": 6139585,
+        "pexels_page": "https://www.pexels.com/video/decorating-a-gingerbread-cookie-6139585/",
+        "credit_name": "Nicole Michalou",
+        "credit_url": "https://www.pexels.com/@nicole-michalou",
+        "duration": 13,
+        "face_check": "passed"
+      },
+      "slot": "2026-11-30T19:30",
+      "suggested_day": "Mon Nov 30"
+    },
+    {
+      "id": "w1-03-hidden-costs",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-03-hidden-costs.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-03-hidden-costs.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "If these aren't in your price, they come out of your pocket:\n\n1. Packaging: boxes, bags, liners, stickers, ribbon.\n2. Card and app fees on every order.\n3. Oven time and electricity for long bake days.\n4. Test batches and the cookies that break.\n5. Your own time, from shopping to cleanup.\n\nThe free Cookie Pricing Cheat Sheet has a checklist so none of them slip through. Link in bio.\n\n🎥 Video: Klaus Nielsen on Pexels\n\n#cookiepricing #homebakery #bakingbusiness #sidehustle #cookiebusiness",
+      "tiktok_caption": "5 costs to price in: packaging, card fees, oven time, test batches and your time. Free cheat sheet in bio #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "5 hidden costs home bakers forget to price in",
+        "description": "5 costs to price in: packaging, card fees, oven time, test batches and your time. Free cheat sheet in bio\nVideo: Klaus Nielsen on Pexels",
+        "link": "https://homebakerystudio.gumroad.com/l/free-cookie-pricing-cheat-sheet",
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": "Free Cookie Pricing Cheat Sheet",
+      "product_url": "https://homebakerystudio.gumroad.com/l/free-cookie-pricing-cheat-sheet",
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6288845.mp4",
+        "pexels_id": 6288845,
+        "pexels_page": "https://www.pexels.com/video/hands-washing-white-eggs-6288845/",
+        "credit_name": "Klaus Nielsen",
+        "credit_url": "https://www.pexels.com/@klaus-nielsen",
+        "duration": 8,
+        "face_check": "passed"
+      },
+      "slot": "2026-12-01T09:00",
+      "suggested_day": "Tue Dec 01"
+    },
+    {
+      "id": "w1-04-calculator",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-04-calculator.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-04-calculator.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Type in your recipe, your packaging and your time, and the Cookie & Cake Pricing Calculator suggests prices for singles, half dozens, dozens and party boxes. It's a Google Sheet, so it works on your phone too. Link in bio.\n\n🎥 Video: Talha Kuğu on Pexels\n\n#cookiepricing #homebakery #bakingbusiness #sidehustle #homebaker",
+      "tiktok_caption": "Let the sheet do the cookie math. Pricing Calculator at the link in bio #cookiepricing #homebakery #sidehustle\n🎥 Video: Talha Kuğu on Pexels",
+      "pinterest": {
+        "title": "your cookie prices, worked out for you",
+        "description": "Let the sheet do the cookie math. Pricing Calculator at the link in bio\nVideo: Talha Kuğu on Pexels",
+        "link": "https://homebakerystudio.gumroad.com/l/cookie-cake-pricing-calculator",
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "promo",
+      "product": "Cookie & Cake Pricing Calculator",
+      "product_url": "https://homebakerystudio.gumroad.com/l/cookie-cake-pricing-calculator",
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_40862279.mp4",
+        "pexels_id": 40862279,
+        "pexels_page": "https://www.pexels.com/video/top-view-of-scale-with-bowl-in-dim-lighting-40862279/",
+        "credit_name": "Talha Kuğu",
+        "credit_url": "https://www.pexels.com/@talha-kugu-2160759144",
+        "duration": 14,
+        "face_check": "passed"
+      },
+      "slot": "2026-12-01T19:30",
+      "suggested_day": "Tue Dec 01"
+    },
+    {
+      "id": "w1-05-order-form",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-05-order-form.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-05-order-form.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Fewer messages, fewer mix-ups:\n\n1. Name and the best way to reach them.\n2. Pickup or delivery date and time window.\n3. Box size.\n4. Flavors, or which box from your menu.\n5. An allergen note.\n6. How and when they pay.\n7. Your order deadline, in bold.\n\nThe Holiday Cookie Box Kit has a ready-made order form you can edit in free Canva. Link in bio.\n\n🎥 Video: ROMAN ODINTSOV on Pexels\n\n#holidaycookies #cookieorders #homebakery #cookiebusiness #sidehustle",
+      "tiktok_caption": "Order form must-haves: contact, pickup time, box size, flavors, allergens, payment, deadline. Kit in bio #holidaycookies #homebakery",
+      "pinterest": {
+        "title": "7 things every holiday cookie order form needs",
+        "description": "Order form must-haves: contact, pickup time, box size, flavors, allergens, payment, deadline. Kit in bio\nVideo: ROMAN ODINTSOV on Pexels",
+        "link": "https://homebakerystudio.gumroad.com/l/holiday-cookie-box-kit",
+        "board": "Bakery Menu & Order Form Ideas",
+        "board_service_id": "264727353035915494"
+      },
+      "kind": "value",
+      "product": "Holiday Cookie Box Kit",
+      "product_url": "https://homebakerystudio.gumroad.com/l/holiday-cookie-box-kit",
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6093201.mp4",
+        "pexels_id": 6093201,
+        "pexels_page": "https://www.pexels.com/video/preparing-traditional-christmas-cookies-6093201/",
+        "credit_name": "ROMAN ODINTSOV",
+        "credit_url": "https://www.pexels.com/@roman-odintsov",
+        "duration": 12,
+        "face_check": "passed"
+      },
+      "slot": "2026-12-02T09:00",
+      "suggested_day": "Wed Dec 02"
+    },
+    {
+      "id": "w1-06-notion",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-06-notion.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-06-notion.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "No more screenshots of DMs and sticky notes on the fridge. Bakery HQ is a Notion kit with an order tracker, menu costing, a bake planner and a cookie drop tracker. Link in bio.\n\n🎥 Video: cottonbro studio on Pexels\n\n#homebakery #notiontemplate #bakingbusiness #smallbusiness #sidehustle",
+      "tiktok_caption": "Orders, bake days and cookie drops in one Notion kit. Bakery HQ at the link in bio #homebakery #notion #sidehustle\n🎥 Video: cottonbro studio on Pexels",
+      "pinterest": {
+        "title": "every order, bake day and cookie drop in one place",
+        "description": "Orders, bake days and cookie drops in one Notion kit. Bakery HQ at the link in bio\nVideo: cottonbro studio on Pexels",
+        "link": "https://homebakerystudio.gumroad.com/l/bakery-notion-kit",
+        "board": "Bakery Organization & Planning",
+        "board_service_id": "264727353035915510"
+      },
+      "kind": "promo",
+      "product": "Bakery HQ Notion Kit",
+      "product_url": "https://homebakerystudio.gumroad.com/l/bakery-notion-kit",
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6626475.mp4",
+        "pexels_id": 6626475,
+        "pexels_page": "https://www.pexels.com/video/hands-in-a-notebook-6626475/",
+        "credit_name": "cottonbro studio",
+        "credit_url": "https://www.pexels.com/@cottonbro",
+        "duration": 11,
+        "face_check": "passed"
+      },
+      "slot": "2026-12-02T19:30",
+      "suggested_day": "Wed Dec 02"
+    },
+    {
+      "id": "w1-07-not-salesy",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-07-not-salesy.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-07-not-salesy.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Selling can just be sharing:\n\n1. Show your bake day. People love the process.\n2. Post your menu early so friends can plan.\n3. Open pre-orders with a clear deadline.\n4. Ask happy customers if you can share their photo.\n\nThe Home Bakery Launch Kit comes with 60 ready-made captions for exactly this. Link in bio.\n\n🎥 Video: Los Muertos Crew on Pexels\n\n#homebakery #sidehustle #smallbusinesstips #cookiebusiness #homebaker",
+      "tiktok_caption": "Sell without being salesy: show bake day, post the menu early, set a pre-order deadline, share happy customers #homebakery #sidehustle",
+      "pinterest": {
+        "title": "4 ways to sell cookies without feeling salesy",
+        "description": "Sell without being salesy: show bake day, post the menu early, set a pre-order deadline, share happy customers\nVideo: Los Muertos Crew on Pexels",
+        "link": "https://homebakerystudio.gumroad.com/l/home-bakery-launch-kit",
+        "board": "Home Bakery Business Tips",
+        "board_service_id": "264727353035915484"
+      },
+      "kind": "value",
+      "product": "Home Bakery Launch Kit",
+      "product_url": "https://homebakerystudio.gumroad.com/l/home-bakery-launch-kit",
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_8477938.mp4",
+        "pexels_id": 8477938,
+        "pexels_page": "https://www.pexels.com/video/close-up-shot-of-a-mixer-mixing-icing-8477938/",
+        "credit_name": "Los Muertos Crew",
+        "credit_url": "https://www.pexels.com/@cristian-rojas",
+        "duration": 20,
+        "face_check": "passed"
+      },
+      "slot": "2026-12-03T09:00",
+      "suggested_day": "Thu Dec 03"
+    },
+    {
+      "id": "w1-08-holiday-menu",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-08-holiday-menu.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-08-holiday-menu.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Pick your boxes, add your prices and share it. The Holiday Cookie Box Kit has an editable Canva menu, a printable order form, a menu sized for social and a pricing guide. Link in bio.\n\n🎥 Video: Sergei Starostin on Pexels\n\n#holidaycookies #bakerymenu #homebakery #cookieboxes #christmascookies",
+      "tiktok_caption": "Holiday cookie menu and order form, ready to fill in. Kit at the link in bio #holidaycookies #homebakery #cookieboxes",
+      "pinterest": {
+        "title": "your holiday menu and order form, ready to fill in",
+        "description": "Holiday cookie menu and order form, ready to fill in. Kit at the link in bio\nVideo: Sergei Starostin on Pexels",
+        "link": "https://homebakerystudio.gumroad.com/l/holiday-cookie-box-kit",
+        "board": "Bakery Menu & Order Form Ideas",
+        "board_service_id": "264727353035915494"
+      },
+      "kind": "promo",
+      "product": "Holiday Cookie Box Kit",
+      "product_url": "https://homebakerystudio.gumroad.com/l/holiday-cookie-box-kit",
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_30197457.mp4",
+        "pexels_id": 30197457,
+        "pexels_page": "https://www.pexels.com/video/hand-holding-glass-with-ice-cube-close-up-30197457/",
+        "credit_name": "Sergei Starostin",
+        "credit_url": "https://www.pexels.com/@sejio402",
+        "duration": 20,
+        "face_check": "passed"
+      },
+      "slot": "2026-12-03T19:30",
+      "suggested_day": "Thu Dec 03"
+    },
+    {
+      "id": "w1-09-markup",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-09-markup.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-09-markup.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Say a box costs you $10 to make. Add 30% and you sell it for $13. Your profit is $3, which is only 23% of the price, and that's before card fees.\n\nPrice from the profit you want, not the markup. The free Cookie Pricing Cheat Sheet shows you how. Link in bio.\n\n🎥 Video: Antonius Ferret on Pexels\n\n#cookiepricing #bakingbusiness #homebakery #pricingtips #sidehustle",
+      "tiktok_caption": "A $10 box sold at $13 is a 23% profit, not 30%. Free pricing cheat sheet at the link in bio #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "a 30% markup is not a 30% profit",
+        "description": "A $10 box sold at $13 is a 23% profit, not 30%. Free pricing cheat sheet at the link in bio\nVideo: Antonius Ferret on Pexels",
+        "link": "https://homebakerystudio.gumroad.com/l/free-cookie-pricing-cheat-sheet",
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": "Free Cookie Pricing Cheat Sheet",
+      "product_url": "https://homebakerystudio.gumroad.com/l/free-cookie-pricing-cheat-sheet",
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6216390.mp4",
+        "pexels_id": 6216390,
+        "pexels_page": "https://www.pexels.com/video/tossing-noodles-on-a-kneading-table-6216390/",
+        "credit_name": "Antonius Ferret",
+        "credit_url": "https://www.pexels.com/@antonius-ferret",
+        "duration": 10,
+        "face_check": "passed"
+      },
+      "slot": "2026-12-04T09:00",
+      "suggested_day": "Fri Dec 04"
+    },
+    {
+      "id": "w1-10-launch-kit",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-10-launch-kit.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-10-launch-kit.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "A cottage food guide for all 50 states, a business plan, a pricing guide, a pre-order planner, labels and 60 captions. The Home Bakery Launch Kit takes you from hobby to first orders. Link in bio.\n\n🎥 Video: Airam Dato-on on Pexels\n\n#homebakery #cottagefood #sidehustle #bakingbusiness #smallbusiness",
+      "tiktok_caption": "Start a home bakery with one kit: laws, plan, pricing, pre-orders, labels, captions. Link in bio #homebakery #cottagefood #sidehustle",
+      "pinterest": {
+        "title": "everything you need to start a home bakery, in one kit",
+        "description": "Start a home bakery with one kit: laws, plan, pricing, pre-orders, labels, captions. Link in bio\nVideo: Airam Dato-on on Pexels",
+        "link": "https://homebakerystudio.gumroad.com/l/home-bakery-launch-kit",
+        "board": "Home Bakery Business Tips",
+        "board_service_id": "264727353035915484"
+      },
+      "kind": "promo",
+      "product": "Home Bakery Launch Kit",
+      "product_url": "https://homebakerystudio.gumroad.com/l/home-bakery-launch-kit",
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_40047465.mp4",
+        "pexels_id": 40047465,
+        "pexels_page": "https://www.pexels.com/video/unpacking-onigiri-rice-ball-from-paper-bag-40047465/",
+        "credit_name": "Airam Dato-on",
+        "credit_url": "https://www.pexels.com/@airamdphoto",
+        "duration": 8,
+        "face_check": "passed"
+      },
+      "slot": "2026-12-04T19:30",
+      "suggested_day": "Fri Dec 04"
+    },
+    {
+      "id": "w1-11-calm-season",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-11-calm-season.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-11-calm-season.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Busy doesn't have to mean frazzled:\n\n1. Cap your orders before you open them.\n2. Set pickup windows, not all-day pickups.\n3. Make and freeze dough ahead.\n4. Decorate in batches, one color at a time.\n5. Send a pickup reminder the day before.\n\nThe Holiday Cookie Business Bundle has a Game Plan with an order-cap method and a pickup-day checklist. Link in bio.\n\n🎥 Video: ROMAN ODINTSOV on Pexels\n\n#holidaycookies #homebakery #cookiedecorating #christmascookies #sidehustle",
+      "tiktok_caption": "Calm cookie season: cap orders, set pickup windows, freeze dough ahead, decorate in batches, send reminders #holidaycookies #homebakery",
+      "pinterest": {
+        "title": "5 steps to a calm holiday cookie season",
+        "description": "Calm cookie season: cap orders, set pickup windows, freeze dough ahead, decorate in batches, send reminders\nVideo: ROMAN ODINTSOV on Pexels",
+        "link": "https://homebakerystudio.gumroad.com/l/holiday-cookie-business-bundle",
+        "board": "Holiday Cookie Boxes",
+        "board_service_id": "264727353035915500"
+      },
+      "kind": "value",
+      "product": "Holiday Cookie Business Bundle",
+      "product_url": "https://homebakerystudio.gumroad.com/l/holiday-cookie-business-bundle",
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5952088.mp4",
+        "pexels_id": 5952088,
+        "pexels_page": "https://www.pexels.com/video/sifting-flour-in-glass-bowl-5952088/",
+        "credit_name": "ROMAN ODINTSOV",
+        "credit_url": "https://www.pexels.com/@roman-odintsov",
+        "duration": 12,
+        "face_check": "passed"
+      },
+      "slot": "2026-12-05T09:00",
+      "suggested_day": "Sat Dec 05"
+    },
+    {
+      "id": "w1-12-receipt-math",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-12-receipt-math.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-12-receipt-math.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "The Cookie & Cake Pricing Calculator costs your recipes, counts your time and packaging, and builds a price ladder from singles to party trays. Google Sheets or Excel. Link in bio.\n\n🎥 Video: mehmetography on Pexels\n\n#cookiepricing #homebakery #bakingbusiness #homebaker #sidehustle",
+      "tiktok_caption": "Stop doing cookie math on receipts. Pricing Calculator at the link in bio #cookiepricing #homebakery #sidehustle\n🎥 Video: mehmetography on Pexels",
+      "pinterest": {
+        "title": "stop doing cookie math on the back of a receipt",
+        "description": "Stop doing cookie math on receipts. Pricing Calculator at the link in bio\nVideo: mehmetography on Pexels",
+        "link": "https://homebakerystudio.gumroad.com/l/cookie-cake-pricing-calculator",
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "promo",
+      "product": "Cookie & Cake Pricing Calculator",
+      "product_url": "https://homebakerystudio.gumroad.com/l/cookie-cake-pricing-calculator",
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_35027193.mp4",
+        "pexels_id": 35027193,
+        "pexels_page": "https://www.pexels.com/video/decadent-chocolate-souffle-on-wooden-board-35027193/",
+        "credit_name": "mehmetography",
+        "credit_url": "https://www.pexels.com/@mehmetography-2153058108",
+        "duration": 9,
+        "face_check": "passed"
+      },
+      "slot": "2026-12-05T19:30",
+      "suggested_day": "Sat Dec 05"
+    },
+    {
+      "id": "w1-13-box-names",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-13-box-names.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-13-box-names.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "A good name tells people what's inside and who it's for:\n\n1. The Classic Dozen\n2. Cocoa Lovers Box\n3. Holiday Sampler\n4. Party Tray\n5. Mini Treat Box\n6. The Gift Box\n\nThe Holiday Cookie Box Kit has a copy bank with box names, flavor blurbs and order policies. Link in bio.\n\n🎥 Video: Cemrecan Yurtman on Pexels\n\n#cookieboxes #holidaycookies #homebakery #bakerymenu #cookiebusiness",
+      "tiktok_caption": "Box names that sell: Classic Dozen, Cocoa Lovers, Holiday Sampler, Party Tray, Mini Treat, Gift Box #cookieboxes #homebakery",
+      "pinterest": {
+        "title": "6 cookie box names that sell themselves",
+        "description": "Box names that sell: Classic Dozen, Cocoa Lovers, Holiday Sampler, Party Tray, Mini Treat, Gift Box\nVideo: Cemrecan Yurtman on Pexels",
+        "link": "https://homebakerystudio.gumroad.com/l/holiday-cookie-box-kit",
+        "board": "Bakery Menu & Order Form Ideas",
+        "board_service_id": "264727353035915494"
+      },
+      "kind": "value",
+      "product": "Holiday Cookie Box Kit",
+      "product_url": "https://homebakerystudio.gumroad.com/l/holiday-cookie-box-kit",
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_35097301.mp4",
+        "pexels_id": 35097301,
+        "pexels_page": "https://www.pexels.com/video/cozy-christmas-cookie-decorating-scene-35097301/",
+        "credit_name": "Cemrecan Yurtman",
+        "credit_url": "https://www.pexels.com/@cmrcn",
+        "duration": 11,
+        "face_check": "passed"
+      },
+      "slot": "2026-12-06T09:00",
+      "suggested_day": "Sun Dec 06"
+    },
+    {
+      "id": "w1-14-bake-week",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-14-bake-week.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-30/w1-14-bake-week.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "See every order, what to bake on which day and what you still need to buy. Bakery HQ is a Notion kit made for home bakers. Link in bio.\n\n🎥 Video: Ron Lach on Pexels\n\n#homebakery #notiontemplate #bakingbusiness #sidehustle #homebaker",
+      "tiktok_caption": "Plan your whole bake week from one page. Bakery HQ Notion Kit at the link in bio #homebakery #notion #sidehustle\n🎥 Video: Ron Lach on Pexels",
+      "pinterest": {
+        "title": "plan your whole bake week from one page",
+        "description": "Plan your whole bake week from one page. Bakery HQ Notion Kit at the link in bio\nVideo: Ron Lach on Pexels",
+        "link": "https://homebakerystudio.gumroad.com/l/bakery-notion-kit",
+        "board": "Bakery Organization & Planning",
+        "board_service_id": "264727353035915510"
+      },
+      "kind": "promo",
+      "product": "Bakery HQ Notion Kit",
+      "product_url": "https://homebakerystudio.gumroad.com/l/bakery-notion-kit",
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_10568255.mp4",
+        "pexels_id": 10568255,
+        "pexels_page": "https://www.pexels.com/video/close-up-on-hand-taking-cup-and-cleaning-stain-10568255/",
+        "credit_name": "Ron Lach",
+        "credit_url": "https://www.pexels.com/@ron-lach",
+        "duration": 27,
+        "face_check": "passed"
+      },
+      "slot": "2026-12-06T19:30",
+      "suggested_day": "Sun Dec 06"
+    }
+  ]
+}
