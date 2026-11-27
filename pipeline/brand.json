@@ -67,5 +67,11 @@
     "box_seconds": 4,
     "link_last_seconds": 3
   },
-  "music_volume": 0.55
+  "music_volume": 0.55,
+  "readability": {
+    "bright_from": 140,
+    "min_shade": 90,
+    "max_shade": 145,
+    "note": "Plain text on a bright clip gets a soft edgeless shade behind it. bright_from is the clip brightness (0-255) behind the text where the shade starts; the shade gets darker up to max_shade (0-255 opacity) on a white frame."
+  }
 }

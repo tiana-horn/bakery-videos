@@ -116,31 +116,87 @@ def _shadowed(text_layer, shadow_layer, blur):
     return Image.alpha_composite(shadow_layer.filter(ImageFilter.GaussianBlur(blur)), text_layer)
 
 
-def plain_text_layer(post):
-    """Plain text straight on the clip, no box (brand templates Reel-Plain-List / Reel-Plain-Line).
+def area_brightness(clip, box, start=0.0, seconds=7.0, samples=3):
+    """Mean brightness (0-255) of the part of the clip behind the text, as it will be framed.
 
-    mode "list": list hook in Instrument Serif, upper third; the list lives in the caption.
-    mode "line": one short line in Bricolage Grotesque, centre; the clip and the line say it all.
-    Returns the image and the y where the text ends.
+    box is (left, top, right, bottom) on the 1080x1920 frame. Returns None if no frame can be read.
     """
+    import tempfile
+    vals = []
+    with tempfile.TemporaryDirectory() as td:
+        for i in range(samples):
+            t = start + seconds * (i + 0.5) / samples
+            out = Path(td) / f"b{i}.png"
+            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{t:.2f}", "-i", str(clip),
+                            "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}",
+                            "-frames:v", "1", str(out)], check=False)
+            if out.exists():
+                vals.append(sum(Image.open(out).convert("L").crop(box).getdata()) /
+                            ((box[2] - box[0]) * (box[3] - box[1])))
+    return sum(vals) / len(vals) if vals else None
+
+
+def _plain_layout(post):
     mode = post.get("mode", "list")
     text = strip_emph(post["on_screen"])
     probe = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
     if mode == "line":
         fnt, lines, lh = fit_text(probe, text, "line", 56, 44, 740, 420, 1.22)
-        top, stroke, blur, shadow_a = 620, 0, 10, 140
+        top = 620
     else:
         fnt, lines, lh = fit_text(probe, text, "list", 88, 64, 800, 640, 1.06)
-        top, stroke, blur, shadow_a = 330, 3, 14, 90
+        top = 330
+    width = max(probe.textlength(ln, font=fnt) for ln in lines)
+    box = (int((W - width) / 2), top, int((W + width) / 2), int(top + lh * len(lines)))
+    return mode, fnt, lines, lh, box
+
+
+def plain_text_box(post):
+    """Where the plain text sits on the frame, as (left, top, right, bottom)."""
+    return _plain_layout(post)[4]
+
+
+def plain_text_layer(post, brightness=None):
+    """Plain text straight on the clip, no box (brand templates Reel-Plain-List / Reel-Plain-Line).
+
+    mode "list": list hook in Instrument Serif, upper third; the list lives in the caption.
+    mode "line": one short line in Bricolage Grotesque, centre; the clip and the line say it all.
+    brightness: how bright the clip is behind the text (0-255). On a bright clip (a white wall, a
+    bowl of flour) a soft, edgeless shade goes behind the text so it stays readable. It is blurred
+    so far that it reads as shadow, not as a box.
+    Returns the image and the y where the text ends.
+    """
+    mode, fnt, lines, lh, box = _plain_layout(post)
+    if mode == "line":
+        stroke, blur, shadow_a = 0, 10, 150
+    else:
+        stroke, blur, shadow_a = 3, 12, 170
+    cfg = BRAND.get("readability", {})
+    bright_from = cfg.get("bright_from", 140)
+    shade = 0
+    if brightness is not None and brightness >= bright_from:
+        # 0 at bright_from, up to max_shade on a white frame
+        frac = min(1.0, (brightness - bright_from) / max(1, 235 - bright_from))
+        shade = int(cfg.get("min_shade", 90) + frac * (cfg.get("max_shade", 165) - cfg.get("min_shade", 90)))
+        stroke += 1 if mode == "list" else 0
+        shadow_a = min(230, shadow_a + 50)
+    out = _blank()
+    if shade:
+        sc = _blank()
+        pad_x, pad_y = 110, 80
+        ImageDraw.Draw(sc).rounded_rectangle(
+            (max(0, box[0] - pad_x), max(0, box[1] - pad_y), min(W, box[2] + pad_x), box[3] + pad_y),
+            radius=120, fill=(46, 31, 26, shade))
+        out = sc.filter(ImageFilter.GaussianBlur(70))
     txt, sh = _blank(), _blank()
     td, sd = ImageDraw.Draw(txt), ImageDraw.Draw(sh)
-    y = top
+    y = box[1]
     for ln in lines:
         x = (W - td.textlength(ln, font=fnt)) / 2
-        sd.text((x, y + 2), ln, font=fnt, fill=(46, 31, 26, shadow_a), stroke_width=stroke + 2, stroke_fill=(46, 31, 26, shadow_a))
+        sd.text((x, y + 3), ln, font=fnt, fill=(46, 31, 26, shadow_a), stroke_width=stroke + 3, stroke_fill=(46, 31, 26, shadow_a))
         td.text((x, y), ln, font=fnt, fill=TEXT_ON_VIDEO, stroke_width=stroke, stroke_fill=(46, 31, 26, 255))
         y += lh
-    return _shadowed(txt, sh, blur), y
+    return Image.alpha_composite(out, _shadowed(txt, sh, blur)), y
 
 
 def _runs(text):
@@ -224,7 +280,7 @@ def explains_in_caption(post):
     return post.get("explains_in_caption", post.get("mode") in ("hook", "list") or bool(post.get("pointer")))
 
 
-def make_layers(post, tmp, seconds, preview=False):
+def make_layers(post, tmp, seconds, preview=False, brightness=None):
     """Text layers with when each shows, as [(png, start, end)].
 
     Tiana's timing rules (Nov 27):
@@ -246,7 +302,7 @@ def make_layers(post, tmp, seconds, preview=False):
         layers.append((path, start, end))
 
     if post.get("style", BRAND.get("default_style", "plain")) == "plain":
-        img, bottom = plain_text_layer(post)
+        img, bottom = plain_text_layer(post, brightness)
         save(img, "text", 0.0, T)
         y = min(bottom + 48, SAFE_BOTTOM - 80)
         save(pill_layer([(cta, a1)], None, y), "link", link_start, T)
@@ -420,7 +476,10 @@ def main():
             clip, credit = info["path"], info["credit_name"]
             source = {"type": "pexels", **info}
 
-        layers = make_layers(post, tmp, seconds, preview=args.preview)
+        brightness = None
+        if post.get("style", BRAND.get("default_style", "plain")) == "plain" and not args.preview:
+            brightness = area_brightness(clip, plain_text_box(post), post.get("clip_start", 0.0), seconds)
+        layers = make_layers(post, tmp, seconds, preview=args.preview, brightness=brightness)
         name = post["id"] + ("_style-preview" if args.preview else "")
         mp4 = str(out_dir / f"{name}.mp4")
         track = music_for(post)

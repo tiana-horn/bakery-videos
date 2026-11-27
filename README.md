@@ -13,6 +13,7 @@ Instrument Serif, both open font licence, in `pipeline/fonts/`. Accent colours c
   Instrument Serif in the upper third. The list itself lives in the caption.
 - **line**: one short line in white Bricolage Grotesque, centred. The line plus the clip says it all.
 The text stays up for the whole video.
+On a bright clip (a white wall, a bowl of flour) the pipeline measures how bright the clip is behind the text and adds a soft, edgeless shade so white text stays readable. Settings: `readability` in brand.json.
 
 **Cream text box** (`"style": "card"`, like the "Pricing 101" template): the box shows only for the
 first 4 seconds so the clip can be seen. If the video explains in the caption, the rest of the video
