@@ -58,9 +58,9 @@
     "pinterest": "6b004522ece6dfde5f3190b4"
   },
   "accents": {
-    "palette": "Honey + Blueberry",
-    "accent1": "#E9B949",
-    "accent2": "#A3B8D1",
+    "palette": "Peach + Lilac",
+    "accent1": "#F7C6A8",
+    "accent2": "#CDBDE6",
     "note": "Read from here so a new palette (e.g. Peach + Lilac) only needs these two values changed. Matches /mnt/project-files/brand/brand.json."
   },
   "timing": {

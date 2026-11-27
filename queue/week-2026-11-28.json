@@ -1,0 +1,62 @@
+{
+  "batch_id": "week-2026-11-28",
+  "approval": "seed",
+  "posts": [
+    {
+      "id": "cc-1128-am-undercharge",
+      "status": "seed",
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_11131971.mp4",
+        "pexels_id": 11131971,
+        "pexels_page": "https://www.pexels.com/video/person-breaking-eggs-into-metal-bowl-11131971/",
+        "credit_name": "宇航 钱",
+        "credit_url": "https://www.pexels.com/@3525678",
+        "duration": 7,
+        "face_check": "kept from the last render"
+      }
+    },
+    {
+      "id": "cc-1129-am-two-evenings",
+      "status": "seed",
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_3992533.mp4",
+        "pexels_id": 3992533,
+        "pexels_page": "https://www.pexels.com/video/food-hands-creative-table-3992533/",
+        "credit_name": "cottonbro studio",
+        "credit_url": "https://www.pexels.com/@cottonbro",
+        "duration": 27,
+        "face_check": "kept from the last render"
+      }
+    },
+    {
+      "id": "cc-1129-pm-order-form",
+      "status": "seed",
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6093201.mp4",
+        "pexels_id": 6093201,
+        "pexels_page": "https://www.pexels.com/video/preparing-traditional-christmas-cookies-6093201/",
+        "credit_name": "ROMAN ODINTSOV",
+        "credit_url": "https://www.pexels.com/@roman-odintsov",
+        "duration": 12,
+        "face_check": "kept from the last render"
+      }
+    },
+    {
+      "id": "cc-1130-pm-holiday-menu",
+      "status": "seed",
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5834783.mp4",
+        "pexels_id": 5834783,
+        "pexels_page": "https://www.pexels.com/video/raw-christmas-cookies-on-a-baking-tray-5834783/",
+        "credit_name": "Tima Miroshnichenko",
+        "credit_url": "https://www.pexels.com/@tima-miroshnichenko",
+        "duration": 12,
+        "face_check": "kept from the last render"
+      }
+    }
+  ]
+}

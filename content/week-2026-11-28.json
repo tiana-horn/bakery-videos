@@ -1,0 +1,240 @@
+{
+ "batch_id": "week-2026-11-28",
+ "approval": "auto_owner_decision_2026-11-27",
+ "notes": "Content Creator run 2026-11-27: Reels for Sat Nov 28 to Mon Nov 30 (09:00 and 19:30 ET). 4 reuse already-checked clips from black-friday-2026 / week-2026-11-30 (re-rendered in the Peach + Lilac accents), 2 new statements. Owner decision Nov 27: posts go out without approval.",
+ "schedule": {
+  "start": "2026-11-28",
+  "times_et": [
+   "09:00",
+   "19:30"
+  ],
+  "per_day": 2
+ },
+ "posts": [
+  {
+   "id": "cc-1128-am-undercharge",
+   "mode": "hook",
+   "clip_query": "cracking egg into bowl",
+   "clip_backup_queries": [
+    "eggs baking hands",
+    "mixing cookie dough"
+   ],
+   "seconds": 7,
+   "on_screen": "Most home bakers\n[[undercharge]] for cookies.\nHere's the 3-step fix.",
+   "pointer": "Read the caption ↓",
+   "product": "Free Cookie Pricing Cheat Sheet",
+   "product_url": "https://homebakerystudio.gumroad.com/l/free-cookie-pricing-cheat-sheet",
+   "caption": "If your price only covers butter and sugar, you're paying to bake for other people. Here's the 3-step fix:\n\n1. Find your true cost per cookie. Add up every ingredient in the batch, including the vanilla, sprinkles and eggs, then divide by how many cookies the batch makes.\n\n2. Add your packaging. Boxes, bags, liners, stickers and ribbon can add more per cookie than you'd guess, so count them for every size you sell.\n\n3. Price for your time, your profit and your fees. Decide what an hour of your time is worth and add it in. Then add your profit margin and the card or app fees you pay on each order.\n\nOne thing that surprises people: a 30% markup is not a 30% profit. Work out the profit you want first, then set the price from that.\n\nComment Baker for more helpful tips.",
+   "tiktok_caption": "Underpriced cookies? Count true cost and packaging, then time, profit, fees. Comment Baker for tips",
+   "hashtags": [
+    "cookiepricing",
+    "homebakery",
+    "cookiebusiness",
+    "bakingbusiness",
+    "pricingtips"
+   ],
+   "tiktok_hashtags": [
+    "cookiepricing",
+    "homebakery",
+    "sidehustle",
+    "bakingtok"
+   ],
+   "suggested_day": "Sat Nov 28",
+   "style": "card",
+   "channels": [
+    "instagram",
+    "tiktok",
+    "pinterest"
+   ],
+   "pinterest_board": "Cookie Pricing & Profit",
+   "cta_group": "tip",
+   "slot": "2026-11-28T09:00",
+   "pinterest_title": "How to price cookies: the 3-step fix for undercharging",
+   "pinterest_description": "Home bakers often undercharge for cookies. Price cookies in 3 steps: find your true cost per cookie, add packaging, then add your time, profit margin and card fees. Free cookie pricing cheat sheet for home bakers."
+  },
+  {
+   "id": "cc-1128-pm-time-isnt-free",
+   "kind": "value",
+   "mode": "line",
+   "cta_group": "statement",
+   "clip_query": "hands piping icing on cookies close up",
+   "clip_backup_queries": [
+    "decorating sugar cookies icing hands",
+    "icing cookies close up"
+   ],
+   "seconds": 7,
+   "on_screen": "your cookies aren't\nexpensive. your time\nisn't free.",
+   "caption": "Every box you sell holds more than butter and sugar. There's the shopping trip, the mixing, the chilling, the baking, the decorating, the packing, the messages back and forth and the cleanup. Add it up honestly and one dozen decorated cookies can take a few hours of your week.\n\nWhen your price only covers ingredients, those hours are a gift to the customer. Decide what an hour of your time is worth, spread it across the cookies you make in that hour, and build it into every price. Customers who value handmade cookies will understand, and the ones who only want the cheapest cookie in town were never going to be your best customers.",
+   "tiktok_caption": "Your price should pay for your hours, not just the butter and sugar.",
+   "hashtags": [
+    "cookiepricing",
+    "homebakery",
+    "cookiebusiness",
+    "bakingbusiness"
+   ],
+   "tiktok_hashtags": [
+    "cookiepricing",
+    "homebakery"
+   ],
+   "pinterest_title": "Your cookies aren't expensive. Your time isn't free.",
+   "pinterest_description": "Cookie pricing tip for home bakers: count your time, not just ingredients. Shopping, baking, decorating, packing and messages all take hours, so build an hourly rate into every cookie price.",
+   "pinterest_board": "Cookie Pricing & Profit",
+   "slot": "2026-11-28T19:30",
+   "suggested_day": "Sat Nov 28",
+   "channels": [
+    "instagram",
+    "tiktok",
+    "pinterest"
+   ]
+  },
+  {
+   "id": "cc-1129-am-two-evenings",
+   "mode": "line",
+   "clip_query": "piping frosting on cookies hands close up",
+   "clip_backup_queries": [
+    "icing sugar cookies hands",
+    "decorating christmas cookies close up"
+   ],
+   "seconds": 7,
+   "on_screen": "set up your holiday\ncookie box menu\nin two evenings",
+   "product": "Holiday Cookie Business Bundle",
+   "product_url": "https://homebakerystudio.gumroad.com/l/holiday-cookie-business-bundle",
+   "caption": "Holiday cookie boxes are the easiest way to sell what you already love to bake, and you can be ready in two evenings.\n\nEvening 1: Price your boxes. Cost each recipe, then build a price ladder for a half dozen, a dozen and a party box.\nEvening 2: Make it look good. Fill in a menu and an order form, set your pickup days and cap your orders so the season stays fun.\n\nThe Holiday Cookie Business Bundle has everything for both evenings: an editable Canva menu and order form, the Cookie & Cake Pricing Calculator and a step-by-step Game Plan.\n\nComment \"Baker\" and I'll send you the link.",
+   "tiktok_caption": "Set up your holiday cookie box menu in two evenings. Comment Baker for the bundle link",
+   "hashtags": [
+    "holidaycookies",
+    "cookieboxes",
+    "homebakery",
+    "christmascookies",
+    "cookiebusiness"
+   ],
+   "tiktok_hashtags": [
+    "holidaycookies",
+    "cookieboxes",
+    "sidehustle"
+   ],
+   "suggested_day": "Sun Nov 29",
+   "style": "plain",
+   "channels": [
+    "instagram",
+    "tiktok",
+    "pinterest"
+   ],
+   "clip_note": "First render showed a woman's face; swapped 2026-11-26 for a hands-only clip.",
+   "pinterest_board": "Holiday Cookie Boxes",
+   "cta_group": "product",
+   "slot": "2026-11-29T09:00",
+   "pinterest_title": "Set up your holiday cookie box menu in two evenings",
+   "pinterest_description": "Plan Christmas cookie boxes in two evenings: price a half dozen, dozen and party box, then fill in an editable holiday cookie menu and order form, set pickup days and cap orders. Holiday Cookie Business Bundle for home bakers."
+  },
+  {
+   "id": "cc-1129-pm-order-form",
+   "kind": "value",
+   "mode": "list",
+   "clip_query": "rolling cookie dough with rolling pin",
+   "seconds": 7,
+   "on_screen": "7 things every holiday\norder form needs",
+   "caption": "7 things every holiday order form needs. Get these on your form and you'll have fewer messages and fewer mix-ups:\n\n1. Name and the best way to reach them, so you can confirm the order and send reminders.\n2. Pickup or delivery date and a time window, not just a day.\n3. Box size, so you know exactly how many cookies to bake.\n4. Flavors, or which box from your menu, so nothing is left to guesswork.\n5. An allergen note, so customers tell you about allergies before you bake.\n6. How and when they pay. Taking payment upfront means no surprises.\n7. Your order deadline, in bold, so late orders don't sneak in.\n\nComment Baker for more helpful tips.",
+   "tiktok_caption": "Order form must-haves: contact, pickup time, box size, flavors, allergens, payment, deadline. Comment Baker for more tips",
+   "hashtags": [
+    "holidaycookies",
+    "cookieorders",
+    "homebakery",
+    "cookiebusiness",
+    "sidehustle"
+   ],
+   "tiktok_hashtags": [
+    "holidaycookies",
+    "homebakery"
+   ],
+   "product": "Holiday Cookie Box Kit",
+   "product_url": "https://homebakerystudio.gumroad.com/l/holiday-cookie-box-kit",
+   "pinterest_board": "Bakery Menu & Order Form Ideas",
+   "pinterest_title": "7 things every holiday cookie order form needs",
+   "slot": "2026-11-29T19:30",
+   "suggested_day": "Sun Nov 29",
+   "cta_group": "tip",
+   "channels": [
+    "instagram",
+    "tiktok",
+    "pinterest"
+   ],
+   "pinterest_description": "7 things every holiday cookie order form needs: contact details, pickup date and time window, box size, flavors, allergen note, payment terms and your order deadline. Christmas cookie order form tips for home bakers."
+  },
+  {
+   "id": "cc-1130-am-busy-not-profitable",
+   "kind": "value",
+   "mode": "line",
+   "cta_group": "statement",
+   "clip_query": "hands packing cookies into box close up",
+   "clip_backup_queries": [
+    "putting cookies in box hands",
+    "cookie box close up hands"
+   ],
+   "seconds": 7,
+   "on_screen": "busy is not the same\nas profitable.",
+   "caption": "A packed order list feels like success, but it only counts if every order leaves money behind after ingredients, boxes, card fees and your time. Plenty of home bakers have their busiest December ever and still end the month wondering where it all went.\n\nBefore you open more slots, take one typical order and work it through: what it costs to make and pack, what the payment fee takes, and how many hours it eats. If what's left is small, more orders will only make you more tired. A slightly higher price or a shorter menu often does more for you than a longer order list.",
+   "tiktok_caption": "A full order list only counts if each order leaves money after costs, fees and your time.",
+   "hashtags": [
+    "homebakery",
+    "cookiepricing",
+    "bakingbusiness",
+    "smallbusinesstips"
+   ],
+   "tiktok_hashtags": [
+    "homebakery",
+    "cookiepricing"
+   ],
+   "pinterest_title": "Busy is not the same as profitable: a home bakery pricing check",
+   "pinterest_description": "Home bakery business tip: before you take more holiday cookie orders, check one order's real profit after ingredients, packaging, card fees and your time. Price for profit, not just a full order list.",
+   "pinterest_board": "Home Bakery Business Tips",
+   "slot": "2026-11-30T09:00",
+   "suggested_day": "Mon Nov 30",
+   "channels": [
+    "instagram",
+    "tiktok",
+    "pinterest"
+   ]
+  },
+  {
+   "id": "cc-1130-pm-holiday-menu",
+   "kind": "promo",
+   "mode": "line",
+   "clip_query": "hands placing cookies in gift box",
+   "seconds": 7,
+   "on_screen": "your holiday menu\nand order form,\nready to fill in",
+   "caption": "Your holiday menu and order form, ready to fill in.\n\nPick your boxes, add your prices and share it. The Holiday Cookie Box Kit has an editable Canva menu, a printable order form, a menu sized for social and a pricing guide, so your holiday menu is ready in an evening.\n\nComment \"Baker\" and I'll send you the link.",
+   "tiktok_caption": "Holiday cookie menu and order form, ready to fill in. Comment Baker for the kit link",
+   "hashtags": [
+    "holidaycookies",
+    "bakerymenu",
+    "homebakery",
+    "cookieboxes",
+    "christmascookies"
+   ],
+   "tiktok_hashtags": [
+    "holidaycookies",
+    "homebakery",
+    "cookieboxes"
+   ],
+   "product": "Holiday Cookie Box Kit",
+   "product_url": "https://homebakerystudio.gumroad.com/l/holiday-cookie-box-kit",
+   "pinterest_board": "Bakery Menu & Order Form Ideas",
+   "slot": "2026-11-30T19:30",
+   "suggested_day": "Mon Nov 30",
+   "clip_backup_queries": [
+    "christmas cookies box close up",
+    "sugar cookies on baking tray"
+   ],
+   "clip_note": "First clip didn't fit the topic; new search 2026-11-26.",
+   "cta_group": "product",
+   "channels": [
+    "instagram",
+    "tiktok",
+    "pinterest"
+   ],
+   "pinterest_title": "Holiday cookie menu and order form, ready to fill in",
+   "pinterest_description": "Editable holiday cookie menu template and printable order form for home bakers, with a social-size menu and pricing guide. Plan Christmas cookie boxes and open pre-orders in an evening."
+  }
+ ]
+}
