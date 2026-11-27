@@ -1,6 +1,6 @@
 {
   "batch_id": "week-2026-11-28",
-  "created": "2026-11-27T13:09:18",
+  "created": "2026-11-27T17:04:57",
   "approval": "auto_owner_decision_2026-11-27",
   "posts": [
     {
@@ -275,7 +275,27 @@
     },
     {
       "id": "cc-1127-pm-not-salesy",
-      "status": "seed",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-28/cc-1127-pm-not-salesy.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-11-28/cc-1127-pm-not-salesy.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "4 ways to sell cookies without feeling salesy. Selling can just be sharing what you already do:\n\n1. Show your bake day. Post the mixing, the decorating and the boxes stacked up. People love seeing the process, and it reminds them you take orders.\n\n2. Post your menu early. Share it a week or two before your order window so friends and neighbors can plan.\n\n3. Open pre-orders with a clear deadline. A deadline gives people a reason to order now instead of \"sometime\".\n\n4. Share happy customers. Ask if you can repost their photo or kind words. It sells for you.\n\nComment Baker for more helpful tips.\n\n🎥 Video: Los Muertos Crew on Pexels\n\n#homebakery #sidehustle #smallbusinesstips #cookiebusiness #homebaker",
+      "tiktok_caption": "Sell without being salesy: show bake day, post your menu early, set a deadline. Comment Baker for more tips #homebakery #sidehustle",
+      "pinterest": {
+        "title": "4 ways to sell cookies without feeling salesy",
+        "description": "How to sell cookies without feeling pushy: share your bake day, post your holiday cookie menu early, open pre-orders with a deadline and share happy customers. Marketing tips for home bakers and cottage food sellers.\nVideo: Los Muertos Crew on Pexels",
+        "link": null,
+        "board": "Home Bakery Business Tips",
+        "board_service_id": "264727353035915484"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
       "clip_source": {
         "type": "pexels",
         "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_8477938.mp4",
@@ -285,7 +305,18 @@
         "credit_url": "https://www.pexels.com/@cristian-rojas",
         "duration": 20,
         "face_check": "kept from the last render"
-      }
+      },
+      "music": {
+        "file": "a-happy-child.mp3",
+        "title": "A Happy Child",
+        "artist": "Diego Nava",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 36.0,
+        "volume": 0.55
+      },
+      "slot": "2026-11-27T19:30",
+      "suggested_day": "Fri Nov 27"
     }
   ]
 }
