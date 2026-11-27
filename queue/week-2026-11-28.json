@@ -272,6 +272,20 @@
       },
       "slot": "2026-11-30T19:30",
       "suggested_day": "Mon Nov 30"
+    },
+    {
+      "id": "cc-1127-pm-not-salesy",
+      "status": "seed",
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_8477938.mp4",
+        "pexels_id": 8477938,
+        "pexels_page": "https://www.pexels.com/video/close-up-shot-of-a-mixer-mixing-icing-8477938/",
+        "credit_name": "Los Muertos Crew",
+        "credit_url": "https://www.pexels.com/@cristian-rojas",
+        "duration": 20,
+        "face_check": "kept from the last render"
+      }
     }
   ]
 }
