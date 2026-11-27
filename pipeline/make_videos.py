@@ -127,9 +127,12 @@ def area_brightness(clip, box, start=0.0, seconds=7.0, samples=3):
         for i in range(samples):
             t = start + seconds * (i + 0.5) / samples
             out = Path(td) / f"b{i}.png"
-            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{t:.2f}", "-i", str(clip),
-                            "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}",
-                            "-frames:v", "1", str(out)], check=False)
+            try:
+                subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{t:.2f}", "-i", str(clip),
+                                "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}",
+                                "-frames:v", "1", str(out)], check=False, timeout=60)
+            except subprocess.TimeoutExpired:
+                continue
             if out.exists():
                 vals.append(sum(Image.open(out).convert("L").crop(box).getdata()) /
                             ((box[2] - box[0]) * (box[3] - box[1])))
@@ -338,8 +341,12 @@ def make_layers(post, tmp, seconds, preview=False, brightness=None):
     return layers
 
 
-def run(cmd):
-    r = subprocess.run(cmd, capture_output=True, text=True)
+def run(cmd, timeout=300):
+    """Run ffmpeg; give up after `timeout` seconds so a stuck call can't use up the whole job."""
+    try:
+        r = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+    except subprocess.TimeoutExpired:
+        sys.exit(f"ffmpeg took over {timeout} s and was stopped:\n{' '.join(cmd)}")
     if r.returncode != 0:
         sys.exit(f"ffmpeg failed:\n{' '.join(cmd)}\n{r.stderr[-2000:]}")
 
