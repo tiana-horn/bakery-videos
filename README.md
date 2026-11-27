@@ -4,12 +4,33 @@ Short vertical videos for Instagram Reels, TikTok and Pinterest, made from Pexel
 in the style that works for you: one ~7 second clip of a simple baking action and one text block.
 
 ## The text styles
-Videos use **plain white text with no box behind it** (`"style": "plain"`, the default), in two modes:
-- **list**: a list hook like "6 things to sort out before you sell your first cookie box" in a white
-  serif in the upper third. The list itself lives in the caption, so people read it there.
-- **line**: one short line in white sans, centred. The line plus the clip says it all, so the caption is short.
+Fonts and colours follow the brand template (`/mnt/project-files/brand/`): Bricolage Grotesque and
+Instrument Serif, both open font licence, in `pipeline/fonts/`. Accent colours come from `accents` in
+`pipeline/brand.json`, so a new palette only means changing those two values.
 
-The older cream "card" style (`"style": "card"`, modes `long` and `hook`) still works for any post that sets it.
+**Plain text, no box (the default, used for most videos):**
+- **list**: a list hook like "6 things to sort out before you sell your first cookie box" in white
+  Instrument Serif in the upper third. The list itself lives in the caption.
+- **line**: one short line in white Bricolage Grotesque, centred. The line plus the clip says it all.
+The text stays up for the whole video.
+
+**Cream text box** (`"style": "card"`, like the "Pricing 101" template): the box shows only for the
+first 4 seconds so the clip can be seen. If the video explains in the caption, the rest of the video
+shows only a "Read the caption ↓" pill. Put `[[word]]` around one or two words to set them in the
+serif italic with the accent marker behind them.
+
+**Every video:** "link in bio" (or the post's `cta`) shows only in the last 3 seconds.
+Timings are in `timing` in `pipeline/brand.json`.
+
+## Music
+Royalty-free instrumentals in `music/`, listed in `music/tracks.json`, are mixed in quietly and rotated
+across videos. Only add tracks whose licence allows commercial social media videos. With no tracks,
+videos keep a silent audio track so a sound can be added in the Instagram or TikTok app.
+Trending in-app sounds can't be put in the file: they are licensed inside the apps.
+
+## Re-rendering
+A re-render keeps each video's already-checked clip (from `queue/<batch>.json`). Add `"new_clip": true`
+to a post to get a fresh clip for it.
 
 ## Folders
 - `content/` one file per batch: on-screen text, captions, hashtags, clip search, product link
@@ -49,7 +70,7 @@ The weekly render runs on GitHub's free servers, because they can reach Pexels.
    (or `--ids` / `--reject` for single videos).
 5. Only approved videos are scheduled. Nothing in the pipeline posts by itself.
 
-Needs Python 3, Pillow, ffmpeg and `opencv-python-headless==4.10.0.84` (for the face check).
+Needs Python 3, Pillow (with libraqm for the variable font), ffmpeg and `opencv-python-headless==4.10.0.84` (for the face check).
 
 ## Real photos (for Pinterest)
 Push a `content/photos-NAME.json` file like `{"batch_id": "pins-test", "searches": ["frosted sugar cookies flat lay"]}`.

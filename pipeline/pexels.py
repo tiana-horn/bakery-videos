@@ -169,6 +169,25 @@ def find_clip(queries, cache_dir, min_seconds=6, key=None, allow_reuse=False, ex
     raise RuntimeError(f"No unused faceless portrait clip of {min_seconds}s+ found for {queries}. Try another search.")
 
 
+def get_clip(pexels_id, cache_dir, key=None):
+    """Download one clip by its Pexels id (used to keep an already-checked clip when a video is re-rendered)."""
+    key = key or os.environ.get("PEXELS_API_KEY")
+    if not key:
+        raise RuntimeError("PEXELS_API_KEY is not set.")
+    cache_dir = Path(cache_dir)
+    cache_dir.mkdir(parents=True, exist_ok=True)
+    v = _get(f"https://api.pexels.com/videos/videos/{int(pexels_id)}", key)
+    dest = cache_dir / f"pexels_{v['id']}.mp4"
+    if not dest.exists():
+        req = urllib.request.Request(pick_file(v)["link"], headers={"User-Agent": "bakery-video-pipeline/1.0"})
+        with urllib.request.urlopen(req, timeout=120) as r, open(dest, "wb") as out:
+            out.write(r.read())
+    return {"path": str(dest), "pexels_id": v["id"], "pexels_page": v.get("url"),
+            "credit_name": (v.get("user") or {}).get("name", "Pexels"),
+            "credit_url": (v.get("user") or {}).get("url"), "duration": v.get("duration"),
+            "face_check": "kept from the last render"}
+
+
 def find_photo(query, cache_dir, key=None, orientation="portrait", allow_reuse=False):
     """Return dict(path, credit_name, credit_url, pexels_id, alt) for a fresh real photo (e.g. for Pinterest pins)."""
     key = key or os.environ.get("PEXELS_API_KEY")

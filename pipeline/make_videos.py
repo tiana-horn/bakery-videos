@@ -8,8 +8,12 @@ Usage:
 For each post in the content file it:
   1. gets one stock clip (a local file in clips/ if "clip_file" is set, else a Pexels search)
   2. crops it to 1080x1920, trims it to ~7 seconds, warms the colour slightly
-  3. lays one text block on it in brand colours (mode "long" = the whole message on screen,
-     mode "hook" = a short line that sends people to the caption)
+  3. lays the text on it in the brand fonts, timed (see make_layers):
+     plain style (default, no box): mode "list" = list hook, the list is in the caption;
+     mode "line" = one short line that says it all. Text stays up the whole video.
+     card style (cream box): the box shows for the first 4 seconds, then "Read the caption".
+     "link in bio" shows in the last 3 seconds of every video.
+     An optional royalty-free instrumental from music/ is mixed in (music/tracks.json).
   4. writes the .mp4, a cover .jpg, and the Instagram and TikTok captions
   5. adds the post to a batch file in queue/ with status "pending" so nothing is posted
      until it is approved (see approve.py)
@@ -47,7 +51,20 @@ def hex_rgba(h, a=255):
 
 
 def font(kind, size):
-    return ImageFont.truetype(str(HERE / BRAND["fonts"][kind]), size)
+    """Brand fonts from brand.json. A kind can be a plain file or {"file", "axes"} for a variable font."""
+    spec = BRAND["fonts"][kind]
+    if isinstance(spec, str):
+        return ImageFont.truetype(str(HERE / spec), size)
+    f = ImageFont.truetype(str(HERE / spec["file"]), size)
+    if spec.get("axes"):
+        f.set_variation_by_axes(spec["axes"])
+    return f
+
+
+def accents():
+    """accent1 (marker, link pill) and accent2 (tags, "Read the caption" pill), read from brand.json."""
+    a = BRAND["accents"]
+    return hex_rgba(a["accent1"]), hex_rgba(a["accent2"])
 
 
 def wrap_to_width(draw, text, fnt, max_w):
@@ -83,95 +100,173 @@ def fit_text(draw, text, kind, start_size, min_size, max_w, max_h, spacing=1.25)
     return fnt, wrap_to_width(draw, text, fnt, max_w), int(min_size * spacing)
 
 
-def pill(draw, cx, y, text, fnt, fill, color, pad_x=34, pad_y=18):
-    tw = draw.textlength(text, font=fnt)
-    asc, desc = fnt.getmetrics()
-    h = asc + desc + pad_y * 2
-    x0 = cx - tw / 2 - pad_x
-    draw.rounded_rectangle([x0, y, x0 + tw + pad_x * 2, y + h], radius=h // 2, fill=fill)
-    draw.text((cx - tw / 2, y + pad_y), text, font=fnt, fill=color)
-    return h
+EMPH_OPEN, EMPH_CLOSE = "[[", "]]"
+TEXT_ON_VIDEO = hex_rgba(C["text_on_video"])
 
 
-def make_plain_overlay(post, out_png, preview=False):
-    """Plain white text straight on the clip, no box, like the faceless trend.
+def strip_emph(text):
+    return text.replace(EMPH_OPEN, "").replace(EMPH_CLOSE, "")
 
-    mode "list": a list hook ("6 things I did to...") in a serif, upper third; the list lives in the caption.
-    mode "line": one short line in a clean sans, centre; the clip and the line say it all.
-    A soft shadow and a thin dark edge keep white text readable on light footage.
+
+def _blank():
+    return Image.new("RGBA", (W, H), (0, 0, 0, 0))
+
+
+def _shadowed(text_layer, shadow_layer, blur):
+    return Image.alpha_composite(shadow_layer.filter(ImageFilter.GaussianBlur(blur)), text_layer)
+
+
+def plain_text_layer(post):
+    """Plain text straight on the clip, no box (brand templates Reel-Plain-List / Reel-Plain-Line).
+
+    mode "list": list hook in Instrument Serif, upper third; the list lives in the caption.
+    mode "line": one short line in Bricolage Grotesque, centre; the clip and the line say it all.
+    Returns the image and the y where the text ends.
     """
     mode = post.get("mode", "list")
-    max_w = int(W * 0.78)
+    text = strip_emph(post["on_screen"])
     probe = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
     if mode == "line":
-        fnt, lines, lh = fit_text(probe, post["on_screen"], "body", 64, 46, max_w, 420, 1.28)
-        center_y = int(H * 0.44)
+        fnt, lines, lh = fit_text(probe, text, "line", 56, 44, 740, 420, 1.22)
+        top, stroke, blur, shadow_a = 620, 0, 10, 140
     else:
-        fnt, lines, lh = fit_text(probe, post["on_screen"], "serif", 84, 58, max_w, 620, 1.08)
-        center_y = int(H * 0.27)
-    top = max(SAFE_TOP, center_y - (lh * len(lines)) // 2)
-
-    text_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    td, sd = ImageDraw.Draw(text_layer), ImageDraw.Draw(shadow)
+        fnt, lines, lh = fit_text(probe, text, "list", 88, 64, 800, 640, 1.06)
+        top, stroke, blur, shadow_a = 330, 3, 14, 90
+    txt, sh = _blank(), _blank()
+    td, sd = ImageDraw.Draw(txt), ImageDraw.Draw(sh)
     y = top
     for ln in lines:
         x = (W - td.textlength(ln, font=fnt)) / 2
-        sd.text((x + 2, y + 3), ln, font=fnt, fill=(0, 0, 0, 150))
-        td.text((x, y), ln, font=fnt, fill=(255, 255, 255, 255), stroke_width=2, stroke_fill=(40, 30, 25, 140))
+        sd.text((x, y + 2), ln, font=fnt, fill=(46, 31, 26, shadow_a), stroke_width=stroke + 2, stroke_fill=(46, 31, 26, shadow_a))
+        td.text((x, y), ln, font=fnt, fill=TEXT_ON_VIDEO, stroke_width=stroke, stroke_fill=(46, 31, 26, 255))
         y += lh
-    img = Image.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(6)), text_layer)
+    return _shadowed(txt, sh, blur), y
+
+
+def _runs(text):
+    """Split 'What to [[charge]] for cookies' into (word, emphasised) pairs, keeping line breaks."""
+    out = []
+    for para in text.split("\n"):
+        emph = False
+        for chunk in para.replace(EMPH_OPEN, f" {EMPH_OPEN} ").replace(EMPH_CLOSE, f" {EMPH_CLOSE} ").split():
+            if chunk == EMPH_OPEN:
+                emph = True
+            elif chunk == EMPH_CLOSE:
+                emph = False
+            else:
+                out.append((chunk, emph))
+        out.append(("\n", False))
+    return out[:-1]
+
+
+def card_layer(post):
+    """The cream text box (brand template Reel-Overlay): Bricolage headline, [[emphasis]] in
+    Instrument Serif Italic with an accent marker. Returns the image and the card's (top, bottom)."""
+    a1, _ = accents()
+    x0, top, cw, pad_x, pad_y = 72, 560, 820, 48, 44
+    max_w = cw - pad_x * 2
+    probe = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+    words = _runs(post["on_screen"])
+    for size in range(70, 46, -2):
+        reg, emf = font("card", size), font("emphasis", int(size * 1.06))
+        space = probe.textlength(" ", font=reg)
+        lines, cur, cur_w = [], [], 0
+        for w, e in words:
+            if w == "\n":
+                lines.append(cur); cur, cur_w = [], 0
+                continue
+            ww = probe.textlength(w, font=emf if e else reg)
+            add = ww + (space if cur else 0)
+            if cur and cur_w + add > max_w:
+                lines.append(cur); cur, cur_w, add = [], 0, ww
+            cur.append((w, e, ww)); cur_w += add
+        lines.append(cur)
+        lh = int(size * 1.08)
+        if lh * len(lines) <= 520:
+            break
+    box_h = lh * len(lines) + pad_y * 2
+    img = _blank()
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle([x0, top, x0 + cw, top + box_h], radius=34, fill=hex_rgba(C["cream"]))
+    y = top + pad_y
+    for ln in lines:
+        x = x0 + pad_x
+        for i, (w, e, ww) in enumerate(ln):
+            if i:
+                x += space
+            if e:
+                d.rectangle([x - 6, y + lh * 0.50, x + ww + 6, y + lh * 0.94], fill=a1)
+                d.text((x, y - size * 0.04), w, font=emf, fill=hex_rgba(C["cocoa"]))
+            else:
+                d.text((x, y), w, font=reg, fill=hex_rgba(C["cocoa"]))
+            x += ww
+        y += lh
+    return img, (top, top + box_h)
+
+
+def pill_layer(items, x=None, y=0):
+    """Pills stacked from y. items: [(text, fill)]. Left-aligned at x, or centred when x is None."""
+    img = _blank()
+    d = ImageDraw.Draw(img)
+    fnt = font("pill", 34)
+    asc, desc = fnt.getmetrics()
+    h = asc + desc + 28
+    for text, fill in items:
+        tw = d.textlength(text, font=fnt)
+        left = x if x is not None else (W - tw) / 2 - 28
+        d.rounded_rectangle([left, y, left + tw + 56, y + h], radius=h // 2, fill=fill)
+        d.text((left + 28, y + 14), text, font=fnt, fill=hex_rgba(C["cocoa"]))
+        y += h + 22
+    return img
+
+
+def explains_in_caption(post):
+    return post.get("explains_in_caption", post.get("mode") in ("hook", "list") or bool(post.get("pointer")))
+
+
+def make_layers(post, tmp, seconds, preview=False):
+    """Text layers with when each shows, as [(png, start, end)].
+
+    Tiana's timing rules (Nov 27):
+      * a text box with a background shows only for the first 4 seconds; if the video explains in the
+        caption, the rest of the video shows just "Read the caption"
+      * "link in bio" shows only in the last 3 seconds
+    Plain text (no box) is the default style and stays on for the whole video.
+    """
+    a1, a2 = accents()
+    T = float(seconds)
+    box_end = min(BRAND["timing"]["box_seconds"], T)
+    link_start = max(0.0, T - BRAND["timing"]["link_last_seconds"])
+    cta = post.get("cta") or "link in bio"
+    layers = []
+
+    def save(img, name, start, end):
+        path = str(tmp / f"{post['id']}_{name}.png")
+        img.save(path)
+        layers.append((path, start, end))
+
+    if post.get("style", BRAND.get("default_style", "plain")) == "plain":
+        img, bottom = plain_text_layer(post)
+        save(img, "text", 0.0, T)
+        y = min(bottom + 48, SAFE_BOTTOM - 80)
+        save(pill_layer([(cta, a1)], None, y), "link", link_start, T)
+    else:
+        img, (top, bottom) = card_layer(post)
+        save(img, "box", 0.0, box_end)
+        if explains_in_caption(post):
+            save(pill_layer([(post.get("pointer") or "Read the caption ↓", a2)], 72, top), "pointer", box_end, T)
+            link_y = top + 90
+        else:
+            link_y = top
+        save(pill_layer([(cta, a1)], 72, link_y), "link", link_start, T)
     if preview:
+        img = _blank()
         d = ImageDraw.Draw(img)
-        lf = font("body", 28)
+        lf = font("pill", 28)
         label = "STYLE PREVIEW  ·  stock clip goes here  ·  not for posting"
         d.text(((W - d.textlength(label, font=lf)) / 2, H - 300), label, font=lf, fill=(255, 255, 255, 170))
-    img.save(out_png)
-
-
-def make_overlay(post, out_png, preview=False):
-    if post.get("style", BRAND.get("default_style", "plain")) == "plain":
-        return make_plain_overlay(post, out_png, preview)
-    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    d = ImageDraw.Draw(img)
-    mode = post.get("mode", "long")
-    box_w = SAFE_RIGHT - SAFE_LEFT
-    pad = 56
-    if mode == "hook":
-        fnt, lines, lh = fit_text(d, post["on_screen"], "bold", 84, 60, box_w - pad * 2, 520, 1.18)
-    else:
-        fnt, lines, lh = fit_text(d, post["on_screen"], "headline", 60, 40, box_w - pad * 2, 860, 1.3)
-    text_h = lh * len(lines)
-    box_h = text_h + pad * 2
-    # sit the block a little above centre, inside the safe area
-    cx = SAFE_LEFT + box_w / 2
-    top = max(SAFE_TOP, int(H * 0.40 - box_h / 2))
-    d.rounded_rectangle([SAFE_LEFT, top, SAFE_RIGHT, top + box_h], radius=44,
-                        fill=hex_rgba(C["cream"], 238))
-    # thin blush accent bar on the left edge of a long block
-    if mode != "hook":
-        d.rounded_rectangle([SAFE_LEFT + 22, top + pad, SAFE_LEFT + 30, top + box_h - pad], radius=4,
-                            fill=hex_rgba(C["blush"]))
-    y = top + pad
-    for ln in lines:
-        tw = d.textlength(ln, font=fnt)
-        x = cx - tw / 2 if mode == "hook" else SAFE_LEFT + pad + 14
-        d.text((x, y), ln, font=fnt, fill=hex_rgba(C["cocoa"]))
-        y += lh
-    y = top + box_h + 34
-    if post.get("pointer"):          # e.g. "read the caption" under a hook
-        y += pill(d, cx, y, post["pointer"], font("bold", 40), hex_rgba(C["sage"]), hex_rgba(C["cream"])) + 22
-    if post.get("cta"):
-        pill(d, cx, y, post["cta"], font("body", 36), hex_rgba(C["blush"]), hex_rgba(C["cocoa"]))
-    # brand line near the top
-    tag = BRAND["handle_line"]
-    tf = font("body", 30)
-    d.text((cx - d.textlength(tag, font=tf) / 2, SAFE_TOP - 90), tag, font=tf, fill=hex_rgba(C["cream"], 230))
-    if preview:
-        lf = font("body", 28)
-        label = "STYLE PREVIEW  ·  stock clip goes here  ·  not for posting"
-        d.text((cx - d.textlength(label, font=lf) / 2, H - 300), label, font=lf, fill=hex_rgba(C["cream"], 200))
-    img.save(out_png)
+        save(img, "label", 0.0, T)
+    return layers
 
 
 def run(cmd):
@@ -188,17 +283,61 @@ def preview_background(seconds, out_mp4):
     run(["ffmpeg", "-y", "-f", "lavfi", "-i", src, "-t", str(seconds), "-c:v", "libx264", "-crf", "20", out_mp4])
 
 
-def render(clip, overlay_png, seconds, out_mp4, start=0.0, warm=True):
+def blocked_ids():
+    f = ROOT / "clips" / "blocked_clips.json"
+    return set(json.loads(f.read_text())) if f.exists() else set()
+
+
+def music_for(post):
+    """A royalty-free instrumental for this video, or None for a silent track.
+
+    Tracks live in music/ and are listed in music/tracks.json with their licence, so every song is
+    one that may be used in commercial social videos. A post can name one with "music"; otherwise the
+    tracks are rotated by post id. "music": "none" keeps a video silent (e.g. to add a sound in the app).
+    """
+    choice = post.get("music")
+    if choice == "none":
+        return None
+    listing = ROOT / "music" / "tracks.json"
+    tracks = [t for t in (json.loads(listing.read_text()).get("tracks", []) if listing.exists() else [])
+              if (ROOT / "music" / t["file"]).exists()]
+    if choice:
+        match = [t for t in tracks if t["file"] == choice]
+        return match[0] if match else None
+    if not tracks:
+        return None
+    return tracks[sum(map(ord, post["id"])) % len(tracks)]
+
+
+def render(clip, layers, seconds, out_mp4, start=0.0, warm=True, music=None):
+    """Clip + timed text layers (+ optional music) -> mp4 and a cover jpg."""
     grade = ",eq=saturation=1.08:gamma=1.02,colorbalance=rs=0.04:bs=-0.04" if warm else ""
-    fc = (f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}{grade},setsar=1[bg];"
-          f"[1:v]format=rgba,fade=in:st=0.25:d=0.45:alpha=1[ov];"
-          f"[bg][ov]overlay=0:0:format=auto,format=yuv420p[v]")
-    run(["ffmpeg", "-y", "-stream_loop", "-1", "-ss", str(start), "-i", clip,
-         "-loop", "1", "-framerate", str(FPS), "-i", overlay_png,
-         "-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100",
-         "-filter_complex", fc, "-map", "[v]", "-map", "2:a", "-t", str(seconds),
-         "-c:v", "libx264", "-profile:v", "high", "-crf", "19", "-maxrate", "12M", "-bufsize", "24M",
-         "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", out_mp4])
+    T = float(seconds)
+    cmd = ["ffmpeg", "-y", "-stream_loop", "-1", "-ss", str(start), "-i", clip]
+    parts = [f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}{grade},setsar=1[v0]"]
+    for i, (png, s0, s1) in enumerate(layers, start=1):
+        cmd += ["-loop", "1", "-framerate", str(FPS), "-i", png]
+        fade = f"fade=in:st={max(s0, 0.25 if s0 == 0 else s0):.2f}:d=0.35:alpha=1"
+        if s1 < T - 0.01:
+            fade += f",fade=out:st={s1 - 0.35:.2f}:d=0.35:alpha=1"
+        parts.append(f"[{i}:v]format=rgba,{fade}[o{i}]")
+        parts.append(f"[v{i - 1}][o{i}]overlay=0:0:format=auto:enable='between(t,{s0:.2f},{s1:.2f})'[v{i}]")
+    n = len(layers)
+    parts.append(f"[v{n}]format=yuv420p[v]")
+    a_in = n + 1
+    if music:
+        vol = music.get("volume", BRAND.get("music_volume", 0.55))
+        cmd += ["-stream_loop", "-1", "-ss", str(music.get("start", 0)), "-i", str(ROOT / "music" / music["file"])]
+        parts.append(f"[{a_in}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume={vol},"
+                     f"afade=in:st=0:d=0.3,afade=out:st={T - 0.8:.2f}:d=0.8[a]")
+        amap = "[a]"
+    else:
+        cmd += ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
+        amap = f"{a_in}:a"
+    cmd += ["-filter_complex", ";".join(parts), "-map", "[v]", "-map", amap, "-t", str(T),
+            "-c:v", "libx264", "-profile:v", "high", "-crf", "19", "-maxrate", "12M", "-bufsize", "24M",
+            "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out_mp4]
+    run(cmd)
     run(["ffmpeg", "-y", "-ss", "1.5", "-i", out_mp4, "-frames:v", "1", "-q:v", "3",
          str(Path(out_mp4).with_suffix(".jpg"))])
 
@@ -245,6 +384,14 @@ def main():
     tmp.mkdir(exist_ok=True)
     queue = []
 
+    qpath = ROOT / "queue" / f"{batch_id}.json"
+    kept = {}
+    if qpath.exists() and not args.preview:
+        for q in json.loads(qpath.read_text()).get("posts", []):
+            src = q.get("clip_source") or {}
+            if src.get("type") == "pexels" and src.get("pexels_id"):
+                kept[q["id"]] = src["pexels_id"]
+
     for post in spec["posts"]:
         if args.only and post["id"] not in args.only:
             continue
@@ -258,6 +405,13 @@ def main():
             clip = str((ROOT / post["clip_file"]).resolve())
             source = {"type": "local", "file": post["clip_file"], "credit_name": post.get("credit_name")}
             credit = post.get("credit_name")
+        elif (post["id"] in kept and not post.get("new_clip")
+              and str(kept[post["id"]]) not in blocked_ids()):
+            # re-render keeps the clip that was already checked; set "new_clip": true to swap it
+            from pexels import get_clip
+            info = get_clip(kept[post["id"]], ROOT / "clips")
+            clip, credit = info["path"], info["credit_name"]
+            source = {"type": "pexels", **info}
         else:
             from pexels import find_clip
             info = find_clip([post["clip_query"], *post.get("clip_backup_queries", [])], ROOT / "clips",
@@ -266,11 +420,12 @@ def main():
             clip, credit = info["path"], info["credit_name"]
             source = {"type": "pexels", **info}
 
-        overlay = str(tmp / f"{post['id']}_overlay.png")
-        make_overlay(post, overlay, preview=args.preview)
+        layers = make_layers(post, tmp, seconds, preview=args.preview)
         name = post["id"] + ("_style-preview" if args.preview else "")
         mp4 = str(out_dir / f"{name}.mp4")
-        render(clip, overlay, seconds, mp4, start=post.get("clip_start", 0.0), warm=BRAND["video"]["warm_grade"])
+        track = music_for(post)
+        render(clip, layers, seconds, mp4, start=post.get("clip_start", 0.0),
+               warm=BRAND["video"]["warm_grade"], music=track)
 
         ig, tt = build_captions(post, credit)
         (out_dir / f"{name}_instagram.txt").write_text(ig)
@@ -281,7 +436,7 @@ def main():
             "channels": post.get("channels", ["instagram", "tiktok", "pinterest"]),
             "instagram_caption": ig, "tiktok_caption": tt, "pinterest": build_pinterest(post, credit),
             "kind": post.get("kind", "promo"), "product": post.get("product"), "product_url": post.get("product_url"),
-            "clip_source": source, "slot": post.get("slot"), "suggested_day": post.get("suggested_day"),
+            "clip_source": source, "music": track, "slot": post.get("slot"), "suggested_day": post.get("suggested_day"),
         })
         print(f"made {mp4}")
 

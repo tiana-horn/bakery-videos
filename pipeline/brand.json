@@ -1,17 +1,38 @@
 {
   "brand_name": "Home Bakery Studio",
-  "handle_line": "Home Bakery Studio",
   "colors": {
     "cream": "#F7EFE3",
-    "blush": "#EBC4C0",
     "cocoa": "#4A332C",
-    "sage": "#9FB29A"
+    "flour": "#EADBC8",
+    "text_on_video": "#FFFDF8"
   },
   "fonts": {
-    "headline": "fonts/InterDisplay-SemiBold.otf",
-    "bold": "fonts/InterDisplay-Bold.otf",
-    "body": "fonts/Inter-Medium.otf",
-    "serif": "fonts/LiberationSerif-Regular.ttf"
+    "card": {
+      "file": "fonts/BricolageGrotesque-Variable.ttf",
+      "axes": [
+        96,
+        780,
+        100
+      ]
+    },
+    "line": {
+      "file": "fonts/BricolageGrotesque-Variable.ttf",
+      "axes": [
+        48,
+        500,
+        100
+      ]
+    },
+    "pill": {
+      "file": "fonts/BricolageGrotesque-Variable.ttf",
+      "axes": [
+        24,
+        700,
+        100
+      ]
+    },
+    "list": "fonts/InstrumentSerif-Regular.ttf",
+    "emphasis": "fonts/InstrumentSerif-Italic.ttf"
   },
   "video": {
     "width": 1080,
@@ -35,5 +56,16 @@
     "instagram": "6b0808ed8541f09ecbada2f8",
     "tiktok": "6b0809288541f09ecbada4fe",
     "pinterest": "6b004522ece6dfde5f3190b4"
-  }
+  },
+  "accents": {
+    "palette": "Honey + Blueberry",
+    "accent1": "#E9B949",
+    "accent2": "#A3B8D1",
+    "note": "Read from here so a new palette (e.g. Peach + Lilac) only needs these two values changed. Matches /mnt/project-files/brand/brand.json."
+  },
+  "timing": {
+    "box_seconds": 4,
+    "link_last_seconds": 3
+  },
+  "music_volume": 0.55
 }
