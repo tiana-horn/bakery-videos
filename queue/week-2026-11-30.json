@@ -1,6 +1,6 @@
 {
   "batch_id": "week-2026-11-30",
-  "created": "2026-11-26T13:04:00",
+  "created": "2026-11-27T09:51:15",
   "approval": "weekly_batch",
   "posts": [
     {
@@ -34,8 +34,9 @@
         "credit_name": "Eva Bronzini",
         "credit_url": "https://www.pexels.com/@eva-bronzini",
         "duration": 26,
-        "face_check": "passed"
+        "face_check": "kept from the last render"
       },
+      "music": null,
       "slot": "2026-11-30T09:00",
       "suggested_day": "Mon Nov 30"
     },
@@ -70,8 +71,9 @@
         "credit_name": "Nicole Michalou",
         "credit_url": "https://www.pexels.com/@nicole-michalou",
         "duration": 13,
-        "face_check": "passed"
+        "face_check": "kept from the last render"
       },
+      "music": null,
       "slot": "2026-11-30T19:30",
       "suggested_day": "Mon Nov 30"
     },
@@ -106,8 +108,9 @@
         "credit_name": "Klaus Nielsen",
         "credit_url": "https://www.pexels.com/@klaus-nielsen",
         "duration": 8,
-        "face_check": "passed"
+        "face_check": "kept from the last render"
       },
+      "music": null,
       "slot": "2026-12-01T09:00",
       "suggested_day": "Tue Dec 01"
     },
@@ -142,8 +145,9 @@
         "credit_name": "Talha Kuğu",
         "credit_url": "https://www.pexels.com/@talha-kugu-2160759144",
         "duration": 14,
-        "face_check": "passed"
+        "face_check": "kept from the last render"
       },
+      "music": null,
       "slot": "2026-12-01T19:30",
       "suggested_day": "Tue Dec 01"
     },
@@ -178,8 +182,9 @@
         "credit_name": "ROMAN ODINTSOV",
         "credit_url": "https://www.pexels.com/@roman-odintsov",
         "duration": 12,
-        "face_check": "passed"
+        "face_check": "kept from the last render"
       },
+      "music": null,
       "slot": "2026-12-02T09:00",
       "suggested_day": "Wed Dec 02"
     },
@@ -214,8 +219,9 @@
         "credit_name": "cottonbro studio",
         "credit_url": "https://www.pexels.com/@cottonbro",
         "duration": 11,
-        "face_check": "passed"
+        "face_check": "kept from the last render"
       },
+      "music": null,
       "slot": "2026-12-02T19:30",
       "suggested_day": "Wed Dec 02"
     },
@@ -250,8 +256,9 @@
         "credit_name": "Los Muertos Crew",
         "credit_url": "https://www.pexels.com/@cristian-rojas",
         "duration": 20,
-        "face_check": "passed"
+        "face_check": "kept from the last render"
       },
+      "music": null,
       "slot": "2026-12-03T09:00",
       "suggested_day": "Thu Dec 03"
     },
@@ -286,8 +293,9 @@
         "credit_name": "Tima Miroshnichenko",
         "credit_url": "https://www.pexels.com/@tima-miroshnichenko",
         "duration": 12,
-        "face_check": "passed"
+        "face_check": "kept from the last render"
       },
+      "music": null,
       "slot": "2026-12-03T19:30",
       "suggested_day": "Thu Dec 03"
     },
@@ -322,8 +330,9 @@
         "credit_name": "Iryna",
         "credit_url": "https://www.pexels.com/@iryna-175966517",
         "duration": 23,
-        "face_check": "passed"
+        "face_check": "kept from the last render"
       },
+      "music": null,
       "slot": "2026-12-04T09:00",
       "suggested_day": "Fri Dec 04"
     },
@@ -358,8 +367,9 @@
         "credit_name": "Airam Dato-on",
         "credit_url": "https://www.pexels.com/@airamdphoto",
         "duration": 8,
-        "face_check": "passed"
+        "face_check": "kept from the last render"
       },
+      "music": null,
       "slot": "2026-12-04T19:30",
       "suggested_day": "Fri Dec 04"
     },
@@ -394,8 +404,9 @@
         "credit_name": "ROMAN ODINTSOV",
         "credit_url": "https://www.pexels.com/@roman-odintsov",
         "duration": 12,
-        "face_check": "passed"
+        "face_check": "kept from the last render"
       },
+      "music": null,
       "slot": "2026-12-05T09:00",
       "suggested_day": "Sat Dec 05"
     },
@@ -430,8 +441,9 @@
         "credit_name": "Nur Tok",
         "credit_url": "https://www.pexels.com/@nur-tok-1105432560",
         "duration": 15,
-        "face_check": "passed"
+        "face_check": "kept from the last render"
       },
+      "music": null,
       "slot": "2026-12-05T19:30",
       "suggested_day": "Sat Dec 05"
     },
@@ -466,8 +478,9 @@
         "credit_name": "Cemrecan Yurtman",
         "credit_url": "https://www.pexels.com/@cmrcn",
         "duration": 11,
-        "face_check": "passed"
+        "face_check": "kept from the last render"
       },
+      "music": null,
       "slot": "2026-12-06T09:00",
       "suggested_day": "Sun Dec 06"
     },
@@ -502,8 +515,9 @@
         "credit_name": "Ron Lach",
         "credit_url": "https://www.pexels.com/@ron-lach",
         "duration": 27,
-        "face_check": "passed"
+        "face_check": "kept from the last render"
       },
+      "music": null,
       "slot": "2026-12-06T19:30",
       "suggested_day": "Sun Dec 06"
     }
