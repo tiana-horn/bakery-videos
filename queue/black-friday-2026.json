@@ -1,6 +1,6 @@
 {
   "batch_id": "black-friday-2026",
-  "created": "2026-11-26T12:51:05",
+  "created": "2026-11-27T09:46:52",
   "approval": "per_post",
   "posts": [
     {
@@ -15,6 +15,13 @@
       ],
       "instagram_caption": "Black Friday weekend kicks off the busiest baking season of the year, and it's the easiest time to turn your hobby into extra income.\n\nBefore you take your first order:\n\n1. Check your state's cottage food law. What you can sell, how you label it and where you can sell it is different in every state.\n2. Price for profit, not for friends. Ingredients, packaging, your time and a margin all go into the price.\n3. Take pre-orders. You only bake what's already paid for, so nothing goes to waste.\n\nThe Home Bakery Launch Kit walks you through all three, with a cottage food guide for all 50 states, a business plan, a pricing guide, a pre-order planner, labels and 60 ready-made captions.\n\nGet it at the link in bio. Save this for when you're ready to start.\n\n🎥 Video: Pavel Danilyuk on Pexels\n\n#homebakery #sidehustle #cottagefood #homebaker #bakingbusiness",
       "tiktok_caption": "Turn your baking hobby into a side hustle in 3 steps. Launch Kit at the link in bio #homebakery #sidehustle #cottagefood",
+      "pinterest": {
+        "title": "3 things to do before you take your first cookie order",
+        "description": "Turn your baking hobby into a side hustle in 3 steps. Launch Kit at the link in bio\nVideo: Pavel Danilyuk on Pexels",
+        "link": "https://homebakerystudio.gumroad.com/l/home-bakery-launch-kit",
+        "board": "Home Bakery Business Tips",
+        "board_service_id": "264727353035915484"
+      },
       "kind": "promo",
       "product": "Home Bakery Launch Kit",
       "product_url": "https://homebakerystudio.gumroad.com/l/home-bakery-launch-kit",
@@ -25,8 +32,10 @@
         "pexels_page": "https://www.pexels.com/video/person-pouring-flour-on-a-mixing-bowl-6942755/",
         "credit_name": "Pavel Danilyuk",
         "credit_url": "https://www.pexels.com/@pavel-danilyuk",
-        "duration": 21
+        "duration": 21,
+        "face_check": "kept from the last render"
       },
+      "music": null,
       "slot": null,
       "suggested_day": "Fri Nov 27"
     },
@@ -42,6 +51,13 @@
       ],
       "instagram_caption": "If your price only covers butter and sugar, you're paying to bake for other people. Here's the simple way to price cookies:\n\n1. Find your true cost per cookie. Add up every ingredient in the batch and divide by how many cookies it makes.\n2. Add packaging. Boxes, bags, liners, stickers and ribbon all count.\n3. Price for profit and fees. Pay yourself for your time, then add your margin and the card fees.\n\nOne thing that surprises people: a 30% markup is not a 30% profit.\n\nI put the whole formula, a cost checklist and a worked example on one free printable page. Grab the free Cookie Pricing Cheat Sheet at the link in bio before your holiday orders start.\n\n🎥 Video: 宇航 钱 on Pexels\n\n#cookiepricing #homebakery #sidehustle #homebaker #bakingbusiness",
       "tiktok_caption": "The 3-step cookie pricing formula. Free cheat sheet at the link in bio #cookiepricing #homebakery #sidehustle #bakingtok\n🎥 Video: 宇航 钱 on Pexels",
+      "pinterest": {
+        "title": "Most home bakers [[undercharge]] for cookies. Here's the 3-step fix.",
+        "description": "The 3-step cookie pricing formula. Free cheat sheet at the link in bio\nVideo: 宇航 钱 on Pexels",
+        "link": "https://homebakerystudio.gumroad.com/l/free-cookie-pricing-cheat-sheet",
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
       "kind": "promo",
       "product": "Free Cookie Pricing Cheat Sheet",
       "product_url": "https://homebakerystudio.gumroad.com/l/free-cookie-pricing-cheat-sheet",
@@ -52,8 +68,10 @@
         "pexels_page": "https://www.pexels.com/video/person-breaking-eggs-into-metal-bowl-11131971/",
         "credit_name": "宇航 钱",
         "credit_url": "https://www.pexels.com/@3525678",
-        "duration": 7
+        "duration": 7,
+        "face_check": "kept from the last render"
       },
+      "music": null,
       "slot": null,
       "suggested_day": "Sat Nov 28"
     },
@@ -70,11 +88,11 @@
       "instagram_caption": "Holiday cookie boxes are the easiest way to sell what you already love to bake. Here's how to get ready this weekend:\n\nEvening 1: Price your boxes. Cost each recipe, then build a price ladder for a half dozen, a dozen and a party box.\nEvening 2: Make it look good. Fill in a menu and an order form, set your pickup days and cap your orders so the season stays fun.\n\nThe Holiday Cookie Business Bundle has everything for both evenings: an editable Canva menu and order form, the Cookie & Cake Pricing Calculator and a step-by-step Game Plan.\n\nIt's on a Black Friday deal through Monday. Details at the link in bio.\n\n🎥 Video: cottonbro studio on Pexels\n\n#holidaycookies #cookieboxes #homebakery #sidehustle #christmascookies",
       "tiktok_caption": "Set up your holiday cookie box menu in two evenings. Bundle at the link in bio #holidaycookies #cookieboxes #sidehustle",
       "pinterest": {
-        "title": "Cookie box season starts this weekend. Set up your menu in two evenings.",
+        "title": "set up your holiday cookie box menu in two evenings",
         "description": "Set up your holiday cookie box menu in two evenings. Bundle at the link in bio\nVideo: cottonbro studio on Pexels",
         "link": "https://homebakerystudio.gumroad.com/l/holiday-cookie-business-bundle",
-        "board": "Home Bakery Business Tips",
-        "board_service_id": "264727353035915484"
+        "board": "Holiday Cookie Boxes",
+        "board_service_id": "264727353035915500"
       },
       "kind": "promo",
       "product": "Holiday Cookie Business Bundle",
@@ -87,8 +105,9 @@
         "credit_name": "cottonbro studio",
         "credit_url": "https://www.pexels.com/@cottonbro",
         "duration": 27,
-        "face_check": "passed"
+        "face_check": "kept from the last render"
       },
+      "music": null,
       "slot": null,
       "suggested_day": "Sun Nov 29"
     }
