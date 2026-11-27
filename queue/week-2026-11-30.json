@@ -1,6 +1,6 @@
 {
   "batch_id": "week-2026-11-30",
-  "created": "2026-11-27T10:03:52",
+  "created": "2026-11-27T10:40:15",
   "approval": "weekly_batch",
   "posts": [
     {
@@ -36,7 +36,15 @@
         "duration": 26,
         "face_check": "kept from the last render"
       },
-      "music": null,
+      "music": {
+        "file": "walking-in-the-park.mp3",
+        "title": "Walking in the Park",
+        "artist": "Diego Nava",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 51.0,
+        "volume": 0.55
+      },
       "slot": "2026-11-30T09:00",
       "suggested_day": "Mon Nov 30"
     },
@@ -73,7 +81,15 @@
         "duration": 13,
         "face_check": "kept from the last render"
       },
-      "music": null,
+      "music": {
+        "file": "a-very-happy-christmas.mp3",
+        "title": "A Very Happy Christmas",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 50.0,
+        "volume": 0.55
+      },
       "slot": "2026-11-30T19:30",
       "suggested_day": "Mon Nov 30"
     },
@@ -110,7 +126,15 @@
         "duration": 8,
         "face_check": "kept from the last render"
       },
-      "music": null,
+      "music": {
+        "file": "magical-moment.mp3",
+        "title": "Magical moment",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 40.0,
+        "volume": 0.55
+      },
       "slot": "2026-12-01T09:00",
       "suggested_day": "Tue Dec 01"
     },
@@ -147,7 +171,15 @@
         "duration": 14,
         "face_check": "kept from the last render"
       },
-      "music": null,
+      "music": {
+        "file": "magical-moment.mp3",
+        "title": "Magical moment",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 40.0,
+        "volume": 0.55
+      },
       "slot": "2026-12-01T19:30",
       "suggested_day": "Tue Dec 01"
     },
@@ -184,7 +216,15 @@
         "duration": 12,
         "face_check": "kept from the last render"
       },
-      "music": null,
+      "music": {
+        "file": "summers-here.mp3",
+        "title": "Summer's Here",
+        "artist": "Ahjay Stelino",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 43.0,
+        "volume": 0.55
+      },
       "slot": "2026-12-02T09:00",
       "suggested_day": "Wed Dec 02"
     },
@@ -221,7 +261,15 @@
         "duration": 11,
         "face_check": "kept from the last render"
       },
-      "music": null,
+      "music": {
+        "file": "summers-here.mp3",
+        "title": "Summer's Here",
+        "artist": "Ahjay Stelino",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 43.0,
+        "volume": 0.55
+      },
       "slot": "2026-12-02T19:30",
       "suggested_day": "Wed Dec 02"
     },
@@ -258,7 +306,15 @@
         "duration": 20,
         "face_check": "kept from the last render"
       },
-      "music": null,
+      "music": {
+        "file": "walking-in-the-park.mp3",
+        "title": "Walking in the Park",
+        "artist": "Diego Nava",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 51.0,
+        "volume": 0.55
+      },
       "slot": "2026-12-03T09:00",
       "suggested_day": "Thu Dec 03"
     },
@@ -295,7 +351,15 @@
         "duration": 12,
         "face_check": "kept from the last render"
       },
-      "music": null,
+      "music": {
+        "file": "summers-here.mp3",
+        "title": "Summer's Here",
+        "artist": "Ahjay Stelino",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 43.0,
+        "volume": 0.55
+      },
       "slot": "2026-12-03T19:30",
       "suggested_day": "Thu Dec 03"
     },
@@ -332,7 +396,15 @@
         "duration": 23,
         "face_check": "kept from the last render"
       },
-      "music": null,
+      "music": {
+        "file": "a-happy-child.mp3",
+        "title": "A Happy Child",
+        "artist": "Diego Nava",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 36.0,
+        "volume": 0.55
+      },
       "slot": "2026-12-04T09:00",
       "suggested_day": "Fri Dec 04"
     },
@@ -369,7 +441,15 @@
         "duration": 8,
         "face_check": "kept from the last render"
       },
-      "music": null,
+      "music": {
+        "file": "just-keep-walking.mp3",
+        "title": "Just Keep Walking",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 52.0,
+        "volume": 0.55
+      },
       "slot": "2026-12-04T19:30",
       "suggested_day": "Fri Dec 04"
     },
@@ -406,7 +486,15 @@
         "duration": 12,
         "face_check": "kept from the last render"
       },
-      "music": null,
+      "music": {
+        "file": "walking-in-the-park.mp3",
+        "title": "Walking in the Park",
+        "artist": "Diego Nava",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 51.0,
+        "volume": 0.55
+      },
       "slot": "2026-12-05T09:00",
       "suggested_day": "Sat Dec 05"
     },
@@ -443,7 +531,15 @@
         "duration": 15,
         "face_check": "kept from the last render"
       },
-      "music": null,
+      "music": {
+        "file": "summers-here.mp3",
+        "title": "Summer's Here",
+        "artist": "Ahjay Stelino",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 43.0,
+        "volume": 0.55
+      },
       "slot": "2026-12-05T19:30",
       "suggested_day": "Sat Dec 05"
     },
@@ -480,7 +576,15 @@
         "duration": 11,
         "face_check": "kept from the last render"
       },
-      "music": null,
+      "music": {
+        "file": "a-happy-child.mp3",
+        "title": "A Happy Child",
+        "artist": "Diego Nava",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 36.0,
+        "volume": 0.55
+      },
       "slot": "2026-12-06T09:00",
       "suggested_day": "Sun Dec 06"
     },
@@ -517,7 +621,15 @@
         "duration": 27,
         "face_check": "kept from the last render"
       },
-      "music": null,
+      "music": {
+        "file": "magical-moment.mp3",
+        "title": "Magical moment",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 40.0,
+        "volume": 0.55
+      },
       "slot": "2026-12-06T19:30",
       "suggested_day": "Sun Dec 06"
     }
