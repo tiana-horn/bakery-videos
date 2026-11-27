@@ -1,0 +1,16 @@
+{
+  "note": "Mixkit instrumentals for the videos (Mixkit Stock Music Free License: commercial social media use allowed, no credit needed). pipeline/fetch_music.py downloads any that aren't in music/ yet. To add a track, add its exact Mixkit title here; to drop one, remove it here and from tracks.json.",
+  "pages": [
+    "https://mixkit.co/free-stock-music/tag/cooking/",
+    "https://mixkit.co/free-stock-music/mood/warm/"
+  ],
+  "tracks": [
+    {"title": "Walking in the Park", "artist": "Diego Nava"},
+    {"title": "Summer's Here", "artist": "Ahjay Stelino"},
+    {"title": "Feeling Happy", "artist": "Ahjay Stelino"},
+    {"title": "Magical moment", "artist": "Michael Ramir C."},
+    {"title": "A Happy Child", "artist": "Diego Nava"},
+    {"title": "Just Keep Walking", "artist": "Michael Ramir C."},
+    {"title": "A Very Happy Christmas", "artist": "Michael Ramir C."}
+  ]
+}

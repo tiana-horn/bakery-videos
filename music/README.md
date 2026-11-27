@@ -1,9 +1,14 @@
 # Music for the videos
 
-Add royalty-free instrumental tracks here (mp3), then list each in `tracks.json`:
+Every video gets a free instrumental from Mixkit (Mixkit Stock Music Free License: commercial social
+media posts and marketing allowed, no credit needed; not allowed on CDs/DVDs, TV/radio, games, or
+registered with Content ID).
 
-    {"file": "warm-kitchen.mp3", "title": "Warm Kitchen", "source": "Mixkit", "licence": "Mixkit Free License", "start": 0, "volume": 0.55}
-
-- Only use tracks whose licence allows commercial social media videos, and keep the licence name here.
-- `start` skips into the track (seconds), `volume` is 0 to 1 (default 0.55).
-- With no tracks listed, videos keep a silent audio track, so a sound can be added in the Instagram or TikTok app.
+- `wanted.json` lists the tracks by their Mixkit title. `pipeline/fetch_music.py` downloads any that are
+  missing (on GitHub Actions, before rendering), picks the liveliest 7 seconds as the start point, and
+  lists them in `tracks.json`.
+- Videos rotate through the tracks. A post can pick one with `"music": "walking-in-the-park.mp3"` or stay
+  silent with `"music": "none"`.
+- `volume` in tracks.json is 0 to 1 (default 0.55 from brand.json); `start` skips into the track (seconds).
+- Instagram's own music library can't be set through Buffer's API, so Instagram gets the same Mixkit
+  track. To use an Instagram sound instead, swap it in the Buffer composer or the Instagram app.

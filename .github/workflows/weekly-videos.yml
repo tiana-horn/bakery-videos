@@ -48,6 +48,9 @@ jobs:
           echo "file=$FILE" >> "$GITHUB_OUTPUT"
           echo "batch=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['batch_id'])" "$FILE")" >> "$GITHUB_OUTPUT"
 
+      - name: Download the music (Mixkit instrumentals listed in music/wanted.json)
+        run: python3 pipeline/fetch_music.py
+
       - name: Render videos
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
@@ -63,7 +66,7 @@ jobs:
         run: |
           git config user.name "video-pipeline"
           git config user.email "actions@users.noreply.github.com"
-          git add queue/
+          git add queue/ music/
           if [ -f clips/used_clips.json ]; then git add clips/used_clips.json; fi
           if [ -f clips/blocked_clips.json ]; then git add clips/blocked_clips.json; fi
           git commit -m "Render ${{ steps.pick.outputs.batch }} (pending approval)" || echo "nothing to commit"
