@@ -1,6 +1,6 @@
 {
   "batch_id": "black-friday-2026",
-  "created": "2026-11-27T09:59:05",
+  "created": "2026-11-27T10:34:24",
   "approval": "per_post",
   "posts": [
     {
@@ -35,7 +35,15 @@
         "duration": 21,
         "face_check": "kept from the last render"
       },
-      "music": null,
+      "music": {
+        "file": "feeling-happy.mp3",
+        "title": "Feeling Happy",
+        "artist": "Ahjay Stelino",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 44.0,
+        "volume": 0.55
+      },
       "slot": null,
       "suggested_day": "Fri Nov 27"
     },
@@ -71,7 +79,15 @@
         "duration": 7,
         "face_check": "kept from the last render"
       },
-      "music": null,
+      "music": {
+        "file": "just-keep-walking.mp3",
+        "title": "Just Keep Walking",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 52.0,
+        "volume": 0.55
+      },
       "slot": null,
       "suggested_day": "Sat Nov 28"
     },
@@ -107,7 +123,15 @@
         "duration": 27,
         "face_check": "kept from the last render"
       },
-      "music": null,
+      "music": {
+        "file": "summers-here.mp3",
+        "title": "Summer's Here",
+        "artist": "Ahjay Stelino",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 43.0,
+        "volume": 0.55
+      },
       "slot": null,
       "suggested_day": "Sun Nov 29"
     }

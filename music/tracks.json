@@ -1,4 +1,68 @@
 {
   "note": "Royalty-free instrumentals mixed into the videos. Only add a track whose licence allows commercial social media videos. Put the mp3 in this folder and list it here. Videos rotate through the tracks; a post can pick one with \"music\": \"file.mp3\" or stay silent with \"music\": \"none\".",
-  "tracks": []
+  "tracks": [
+    {
+      "file": "walking-in-the-park.mp3",
+      "title": "Walking in the Park",
+      "artist": "Diego Nava",
+      "source": "Mixkit",
+      "licence": "Mixkit Stock Music Free License",
+      "start": 51.0,
+      "volume": 0.55
+    },
+    {
+      "file": "summers-here.mp3",
+      "title": "Summer's Here",
+      "artist": "Ahjay Stelino",
+      "source": "Mixkit",
+      "licence": "Mixkit Stock Music Free License",
+      "start": 43.0,
+      "volume": 0.55
+    },
+    {
+      "file": "feeling-happy.mp3",
+      "title": "Feeling Happy",
+      "artist": "Ahjay Stelino",
+      "source": "Mixkit",
+      "licence": "Mixkit Stock Music Free License",
+      "start": 44.0,
+      "volume": 0.55
+    },
+    {
+      "file": "magical-moment.mp3",
+      "title": "Magical moment",
+      "artist": "Michael Ramir C.",
+      "source": "Mixkit",
+      "licence": "Mixkit Stock Music Free License",
+      "start": 40.0,
+      "volume": 0.55
+    },
+    {
+      "file": "a-happy-child.mp3",
+      "title": "A Happy Child",
+      "artist": "Diego Nava",
+      "source": "Mixkit",
+      "licence": "Mixkit Stock Music Free License",
+      "start": 36.0,
+      "volume": 0.55
+    },
+    {
+      "file": "just-keep-walking.mp3",
+      "title": "Just Keep Walking",
+      "artist": "Michael Ramir C.",
+      "source": "Mixkit",
+      "licence": "Mixkit Stock Music Free License",
+      "start": 52.0,
+      "volume": 0.55
+    },
+    {
+      "file": "a-very-happy-christmas.mp3",
+      "title": "A Very Happy Christmas",
+      "artist": "Michael Ramir C.",
+      "source": "Mixkit",
+      "licence": "Mixkit Stock Music Free License",
+      "start": 50.0,
+      "volume": 0.55
+    }
+  ]
 }
