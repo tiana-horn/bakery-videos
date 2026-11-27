@@ -12,7 +12,7 @@ For each post in the content file it:
      plain style (default, no box): mode "list" = list hook, the list is in the caption;
      mode "line" = one short line that says it all. Text stays up the whole video.
      card style (cream box): the box shows for the first 4 seconds, then "Read the caption".
-     "link in bio" shows in the last 3 seconds of every video.
+     the call to action (Comment "Baker" for a link / Read the caption / none) depends on the post; see make_layers.
      An optional royalty-free instrumental from music/ is mixed in (music/tracks.json).
   4. writes the .mp4, a cover .jpg, and the Instagram and TikTok captions
   5. adds the post to a batch file in queue/ with status "pending" so nothing is posted
@@ -276,24 +276,39 @@ def pill_layer(items, x=None, y=0):
     return img
 
 
-def explains_in_caption(post):
-    return post.get("explains_in_caption", post.get("mode") in ("hook", "list") or bool(post.get("pointer")))
+def cta_group(post):
+    """Which call to action a post gets (Tiana, Nov 27):
+
+    product   - directly about something she sells: 'Comment "Baker" for a link' in the last 3 s
+    tip       - helpful tips explained in a numbered caption: "Read the caption" on screen
+    statement - says it all by itself (e.g. "a 30% markup is not a 30% profit"): no call to action
+    """
+    g = post.get("cta_group")
+    if g in ("product", "tip", "statement"):
+        return g
+    return "tip" if post.get("mode") in ("list", "hook") else "product"
 
 
 def make_layers(post, tmp, seconds, preview=False, brightness=None):
     """Text layers with when each shows, as [(png, start, end)].
 
-    Tiana's timing rules (Nov 27):
-      * a text box with a background shows only for the first 4 seconds; if the video explains in the
-        caption, the rest of the video shows just "Read the caption"
-      * "link in bio" shows only in the last 3 seconds
+    Tiana's rules (Nov 27):
+      * a text box with a background shows only for the first 4 seconds
+      * no "link in bio" anywhere. The end text depends on the post's call to action:
+        product   -> 'Comment "Baker" for a link' in the last 3 seconds
+        tip       -> "Read the caption" from 4 seconds to the end
+        statement -> nothing
     Plain text (no box) is the default style and stays on for the whole video.
     """
     a1, a2 = accents()
     T = float(seconds)
+    lines = BRAND["cta_lines"]
     box_end = min(BRAND["timing"]["box_seconds"], T)
     link_start = max(0.0, T - BRAND["timing"]["link_last_seconds"])
-    cta = post.get("cta") or "link in bio"
+    group = cta_group(post)
+    end_text = {"product": (post.get("cta") or lines["product"], a1, link_start),
+                "tip": (post.get("pointer") or lines["tip"], a2, box_end),
+                "statement": None}[group]
     layers = []
 
     def save(img, name, start, end):
@@ -304,17 +319,15 @@ def make_layers(post, tmp, seconds, preview=False, brightness=None):
     if post.get("style", BRAND.get("default_style", "plain")) == "plain":
         img, bottom = plain_text_layer(post, brightness)
         save(img, "text", 0.0, T)
-        y = min(bottom + 48, SAFE_BOTTOM - 80)
-        save(pill_layer([(cta, a1)], None, y), "link", link_start, T)
+        if end_text:
+            text, colour, start = end_text
+            save(pill_layer([(text, colour)], None, min(bottom + 48, SAFE_BOTTOM - 80)), "cta", start, T)
     else:
         img, (top, bottom) = card_layer(post)
         save(img, "box", 0.0, box_end)
-        if explains_in_caption(post):
-            save(pill_layer([(post.get("pointer") or "Read the caption ↓", a2)], 72, top), "pointer", box_end, T)
-            link_y = top + 90
-        else:
-            link_y = top
-        save(pill_layer([(cta, a1)], 72, link_y), "link", link_start, T)
+        if end_text:
+            text, colour, start = end_text
+            save(pill_layer([(text, colour)], 72, top), "cta", max(start, box_end), T)
     if preview:
         img = _blank()
         d = ImageDraw.Draw(img)

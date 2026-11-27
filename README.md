@@ -20,7 +20,11 @@ first 4 seconds so the clip can be seen. If the video explains in the caption, t
 shows only a "Read the caption ↓" pill. Put `[[word]]` around one or two words to set them in the
 serif italic with the accent marker behind them.
 
-**Every video:** "link in bio" (or the post's `cta`) shows only in the last 3 seconds.
+**Call to action (no "link in bio" anywhere).** Each post in the content file has a `cta_group`:
+- `product` (directly about something for sale): 'Comment "Baker" for a link' shows in the last 3 seconds, and the caption ends with the same ask.
+- `tip` (helpful tips): "Read the caption ↓" shows from 4 seconds to the end. The caption is detailed and numbered and ends with "Comment Baker for more helpful tips".
+- `statement` (says it all, like "a 30% markup is not a 30% profit"): no call to action. The caption still goes deeper in a paragraph or two.
+The on-screen lines are `cta_lines` in brand.json. Someone has to answer "Baker" comments with the link, by hand or with an auto-DM tool.
 Timings are in `timing` in `pipeline/brand.json`.
 
 ## Music

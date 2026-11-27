@@ -73,5 +73,11 @@
     "min_shade": 90,
     "max_shade": 145,
     "note": "Plain text on a bright clip gets a soft edgeless shade behind it. bright_from is the clip brightness (0-255) behind the text where the shade starts; the shade gets darker up to max_shade (0-255 opacity) on a white frame."
+  },
+  "cta_lines": {
+    "product": "Comment \"Baker\" for a link",
+    "tip": "Read the caption ↓",
+    "statement": null,
+    "note": "On-screen call to action per post group (content cta_group). No 'link in bio' anywhere."
   }
 }
