@@ -1,0 +1,97 @@
+{
+  "batch_id": "week-2026-12-01",
+  "created": "2026-11-28T10:28:28",
+  "approval": "auto_owner_decision_2026-11-27",
+  "posts": [
+    {
+      "id": "cc-1201-am-free-delivery",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-01/cc-1201-am-free-delivery.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-01/cc-1201-am-free-delivery.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "\"Free delivery\" sounds generous, but somebody always pays for it, and when it isn't built into your price, that somebody is you. Every drop-off takes gas, a chunk of your evening, and the stress of being somewhere on time with a box that can't tip over. Five deliveries across town can quietly eat the profit from the whole batch.\n\nYou don't have to stop delivering. Offer free pickup, and price delivery as its own line on your order form: a flat fee for nearby addresses, a bit more further out, and a minimum order. Customers who really want it will pay for it, and the rest are happy to come to your porch.\n\n🎥 Video: cottonbro studio on Pexels\n\n#homebakery #cookiebusiness #bakingbusiness #cookiepricing",
+      "tiktok_caption": "Gas, time and a box that can't tip over. Price delivery as its own line, not a freebie. #homebakery #cookiebusiness #bakingtok",
+      "pinterest": {
+        "title": "Free delivery is never free: how home bakers should price delivery",
+        "description": "Pricing tip for home bakers: free delivery costs you gas, time and profit. Offer free porch pickup and add delivery as its own line on your cookie order form, with a flat fee by distance and a minimum order.\nVideo: cottonbro studio on Pexels",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_3197032.mp4",
+        "pexels_id": 3197032,
+        "pexels_page": "https://www.pexels.com/video/adding-ornaments-decors-to-a-box-of-wrapped-gifts-with-ribbon-3197032/",
+        "credit_name": "cottonbro studio",
+        "credit_url": "https://www.pexels.com/@cottonbro",
+        "duration": 10,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "summers-here.mp3",
+        "title": "Summer's Here",
+        "artist": "Ahjay Stelino",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 43.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-01T09:00",
+      "suggested_day": "Tue Dec 1"
+    },
+    {
+      "id": "cc-1201-pm-cookie-day",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-01/cc-1201-pm-cookie-day.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-01/cc-1201-pm-cookie-day.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "National Cookie Day is this Friday, December 4. It's a ready-made reason to post, and you don't need a whole new menu to use it. 4 easy ways:\n\n1. Post a one-day mini menu. Pick one or two cookies you already bake well and offer them for Friday only. A short menu is easier to bake and easier to choose from.\n\n2. Offer one grab-and-go box. A single size at a single price, packed ahead, makes Friday pickups quick and keeps your day calm.\n\n3. Open orders now and close them Wednesday night. A clear order-by time tells you exactly how much to bake and gives people a reason to order today, not \"sometime\".\n\n4. Use the attention to share your holiday menu. Everyone who orders on Friday should see your Christmas boxes and your order-by date in the same post or in their box.\n\nComment Baker for more helpful tips\n\n🎥 Video: Cemrecan Yurtman on Pexels\n\n#nationalcookieday #homebakery #cookiebusiness #holidaycookies",
+      "tiktok_caption": "Cookie Day is Fri: mini menu, grab-and-go box, orders close Wed. Comment Baker for tips #nationalcookieday #homebakery",
+      "pinterest": {
+        "title": "National Cookie Day ideas for home bakers: 4 easy ways to use it",
+        "description": "National Cookie Day (Fri Dec 4) ideas for home bakers: post a one-day mini menu, offer one grab-and-go cookie box, set an order-by date, and share your holiday cookie menu and order form. Editable holiday cookie menu template for home bakers.\nVideo: Cemrecan Yurtman on Pexels",
+        "link": "https://homebakerystudio.gumroad.com/l/holiday-cookie-box-kit",
+        "board": "Holiday Cookie Boxes",
+        "board_service_id": "264727353035915500"
+      },
+      "kind": "value",
+      "product": "Holiday Cookie Box Menu + Pricing Kit",
+      "product_url": "https://homebakerystudio.gumroad.com/l/holiday-cookie-box-kit",
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_35097232.mp4",
+        "pexels_id": 35097232,
+        "pexels_page": "https://www.pexels.com/video/festive-cookie-decorating-for-christmas-35097232/",
+        "credit_name": "Cemrecan Yurtman",
+        "credit_url": "https://www.pexels.com/@cmrcn",
+        "duration": 24,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "a-happy-child.mp3",
+        "title": "A Happy Child",
+        "artist": "Diego Nava",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 36.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-01T19:30",
+      "suggested_day": "Tue Dec 1"
+    }
+  ]
+}
