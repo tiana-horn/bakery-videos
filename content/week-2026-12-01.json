@@ -1,0 +1,89 @@
+{
+  "batch_id": "week-2026-12-01",
+  "approval": "auto_owner_decision_2026-11-27",
+  "notes": "Content Creator run 2026-11-28: Reels for Tue Dec 1 (09:00 and 19:30 ET), 3-day runway. Owner decision Nov 27: posts go out without approval.",
+  "schedule": {
+    "start": "2026-12-01",
+    "times_et": [
+      "09:00",
+      "19:30"
+    ],
+    "per_day": 2
+  },
+  "posts": [
+    {
+      "id": "cc-1201-am-free-delivery",
+      "kind": "value",
+      "mode": "line",
+      "cta_group": "statement",
+      "clip_query": "hands tying ribbon on cookie box close up",
+      "clip_backup_queries": [
+        "hands packing cookies into paper bag",
+        "wrapping baked goods box hands"
+      ],
+      "seconds": 7,
+      "on_screen": "free delivery\nis never free.",
+      "caption": "\"Free delivery\" sounds generous, but somebody always pays for it, and when it isn't built into your price, that somebody is you. Every drop-off takes gas, a chunk of your evening, and the stress of being somewhere on time with a box that can't tip over. Five deliveries across town can quietly eat the profit from the whole batch.\n\nYou don't have to stop delivering. Offer free pickup, and price delivery as its own line on your order form: a flat fee for nearby addresses, a bit more further out, and a minimum order. Customers who really want it will pay for it, and the rest are happy to come to your porch.",
+      "tiktok_caption": "Gas, time and a box that can't tip over. Price delivery as its own line, not a freebie.",
+      "hashtags": [
+        "homebakery",
+        "cookiebusiness",
+        "bakingbusiness",
+        "cookiepricing"
+      ],
+      "tiktok_hashtags": [
+        "homebakery",
+        "cookiebusiness",
+        "bakingtok"
+      ],
+      "pinterest_title": "Free delivery is never free: how home bakers should price delivery",
+      "pinterest_description": "Pricing tip for home bakers: free delivery costs you gas, time and profit. Offer free porch pickup and add delivery as its own line on your cookie order form, with a flat fee by distance and a minimum order.",
+      "pinterest_board": "Cookie Pricing & Profit",
+      "slot": "2026-12-01T09:00",
+      "suggested_day": "Tue Dec 1",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ]
+    },
+    {
+      "id": "cc-1201-pm-cookie-day",
+      "kind": "value",
+      "mode": "list",
+      "cta_group": "tip",
+      "clip_query": "hands decorating sugar cookies sprinkles close up",
+      "clip_backup_queries": [
+        "sprinkles on cookies hands",
+        "decorating cookies icing close up"
+      ],
+      "seconds": 7,
+      "on_screen": "National Cookie Day\nis Friday. 4 easy ways\nto use it",
+      "pointer": "Read the caption ↓",
+      "caption": "National Cookie Day is this Friday, December 4. It's a ready-made reason to post, and you don't need a whole new menu to use it. 4 easy ways:\n\n1. Post a one-day mini menu. Pick one or two cookies you already bake well and offer them for Friday only. A short menu is easier to bake and easier to choose from.\n\n2. Offer one grab-and-go box. A single size at a single price, packed ahead, makes Friday pickups quick and keeps your day calm.\n\n3. Open orders now and close them Wednesday night. A clear order-by time tells you exactly how much to bake and gives people a reason to order today, not \"sometime\".\n\n4. Use the attention to share your holiday menu. Everyone who orders on Friday should see your Christmas boxes and your order-by date in the same post or in their box.\n\nComment Baker for more helpful tips",
+      "tiktok_caption": "Cookie Day is Fri: mini menu, grab-and-go box, orders close Wed. Comment Baker for tips",
+      "hashtags": [
+        "nationalcookieday",
+        "homebakery",
+        "cookiebusiness",
+        "holidaycookies"
+      ],
+      "tiktok_hashtags": [
+        "nationalcookieday",
+        "homebakery"
+      ],
+      "product": "Holiday Cookie Box Menu + Pricing Kit",
+      "product_url": "https://homebakerystudio.gumroad.com/l/holiday-cookie-box-kit",
+      "pinterest_title": "National Cookie Day ideas for home bakers: 4 easy ways to use it",
+      "pinterest_description": "National Cookie Day (Fri Dec 4) ideas for home bakers: post a one-day mini menu, offer one grab-and-go cookie box, set an order-by date, and share your holiday cookie menu and order form. Editable holiday cookie menu template for home bakers.",
+      "pinterest_board": "Holiday Cookie Boxes",
+      "slot": "2026-12-01T19:30",
+      "suggested_day": "Tue Dec 1",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ]
+    }
+  ]
+}
