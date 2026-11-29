@@ -52,10 +52,10 @@
       "kind": "value",
       "mode": "list",
       "cta_group": "tip",
-      "clip_query": "hands breaking cookie in half close up",
+      "clip_query": "chocolate chip cookies on baking tray close up",
       "clip_backup_queries": [
-        "cookies on cooling rack hands close up",
-        "hands placing cookies on baking tray"
+        "hands scooping cookie dough onto tray",
+        "cookies cooling rack close up"
       ],
       "seconds": 7,
       "on_screen": "4 costs your cookie\nprice is missing",
@@ -84,7 +84,8 @@
         "instagram",
         "tiktok",
         "pinterest"
-      ]
+      ],
+      "new_clip": true
     }
   ]
 }
