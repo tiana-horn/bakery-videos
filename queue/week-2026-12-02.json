@@ -1,0 +1,97 @@
+{
+  "batch_id": "week-2026-12-02",
+  "created": "2026-11-29T10:28:22",
+  "approval": "auto_owner_decision_2026-11-27",
+  "posts": [
+    {
+      "id": "cc-1202-am-sticky-notes",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-02/cc-1202-am-sticky-notes.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-02/cc-1202-am-sticky-notes.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "A sticky note on the fridge, a screenshot in your camera roll, a \"yes, Saturday works!\" buried in a DM. It all feels manageable in October. By the second week of December it's how a dozen gets forgotten, a deposit never gets chased, and a customer with a nut allergy gets the wrong box.\n\nA system doesn't have to be fancy. It just has to be one place where every order lives from the first message to the moment it's picked up: what they ordered, when it's due, what they've paid and anything you must not forget. Paper, a spreadsheet or an app all work, as long as it's the only place you look.\n\n🎥 Video: cottonbro studio on Pexels\n\n#homebakery #cookiebusiness #bakeryorganization #bakingbusiness",
+      "tiktok_caption": "Fridge notes, screenshots and DMs aren't an order system. Keep every order in one place. #homebakery #cookiebusiness #bakingtok",
+      "pinterest": {
+        "title": "Sticky notes are not a system: organize home bakery orders in one place",
+        "description": "Home bakery organization tip: holiday cookie orders scattered across sticky notes, screenshots and DMs lead to missed pickups and unpaid deposits. Keep every order in one bakery order tracker with due date, payment status and allergy notes.\nVideo: cottonbro studio on Pexels",
+        "link": null,
+        "board": "Bakery Organization & Planning",
+        "board_service_id": "264727353035915510"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_3832194.mp4",
+        "pexels_id": 3832194,
+        "pexels_page": "https://www.pexels.com/video/writing-to-do-list-on-a-notebook-for-reminders-3832194/",
+        "credit_name": "cottonbro studio",
+        "credit_url": "https://www.pexels.com/@cottonbro",
+        "duration": 24,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "feeling-happy.mp3",
+        "title": "Feeling Happy",
+        "artist": "Ahjay Stelino",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 44.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-02T09:00",
+      "suggested_day": "Wed Dec 2"
+    },
+    {
+      "id": "cc-1202-pm-hidden-costs",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-02/cc-1202-pm-hidden-costs.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-02/cc-1202-pm-hidden-costs.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "4 costs your cookie price is probably missing. None of them shows up on the grocery receipt, but every one of them comes out of your profit:\n\n1. Test batches. A new flavor rarely works the first time. Spread the cost of those trial batches over the cookies you actually sell.\n\n2. Broken and \"ugly\" cookies. If 2 out of every 24 can't go in a box, the other 22 have to pay for them. Count your real yield, not the recipe's.\n\n3. Oven time and electricity. Two hours of baking a day adds up on the bill. Add a small amount per batch so the oven pays for itself.\n\n4. Card and app fees. Every card payment takes a cut. Build it into the price so the total you planned is the total you keep.\n\nWhat's one cost you only noticed after you started selling? Tell us below.\n\nComment Baker for more helpful tips\n\n🎥 Video: Gizem Gökce on Pexels\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
+      "tiktok_caption": "Test batches, broken cookies, oven time, card fees: price them in. Comment Baker for tips #cookiepricing #homebakery #bakingtok",
+      "pinterest": {
+        "title": "4 hidden costs to include in your cookie prices (home bakery pricing)",
+        "description": "How to price cookies without undercharging: count test batches, broken cookies and real yield, oven time and electricity, and card fees in every cookie price. Free printable cookie pricing cheat sheet with the 3-step bakery pricing formula.\nVideo: Gizem Gökce on Pexels",
+        "link": "https://homebakerystudio.gumroad.com/l/free-cookie-pricing-cheat-sheet",
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": "Free Cookie Pricing Cheat Sheet",
+      "product_url": "https://homebakerystudio.gumroad.com/l/free-cookie-pricing-cheat-sheet",
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_36929933.mp4",
+        "pexels_id": 36929933,
+        "pexels_page": "https://www.pexels.com/video/close-up-of-peeling-a-banana-in-hand-36929933/",
+        "credit_name": "Gizem Gökce",
+        "credit_url": "https://www.pexels.com/@gizem-gokce-1072613075",
+        "duration": 12,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "just-keep-walking.mp3",
+        "title": "Just Keep Walking",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 52.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-02T19:30",
+      "suggested_day": "Wed Dec 2"
+    }
+  ]
+}
