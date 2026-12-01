@@ -47,18 +47,17 @@
         "instagram",
         "tiktok",
         "pinterest"
-      ],
-      "new_clip": true
+      ]
     },
     {
       "id": "cc-1203-pm-launch-kit",
       "kind": "product",
       "mode": "line",
       "cta_group": "product",
-      "clip_query": "hands arranging cookies on tray close up",
+      "clip_query": "chocolate chip cookies in a box close up",
       "clip_backup_queries": [
-        "hands packing cookies into box",
-        "hands holding tray of cookies"
+        "hands shaping cookie dough balls",
+        "cookies on cooling rack close up"
       ],
       "seconds": 7,
       "on_screen": "\"you should sell these.\"\nstart here.",
@@ -125,7 +124,7 @@
       ]
     },
     {
-      "id": "cc-1204-pm-order-policies",
+      "id": "cc-1204-pm-cheaper",
       "kind": "value",
       "mode": "list",
       "cta_group": "tip",
@@ -135,25 +134,25 @@
         "hands sprinkling sugar on cookies"
       ],
       "seconds": 7,
-      "on_screen": "5 order policies to write\nbefore December gets busy",
+      "on_screen": "\"can you do it cheaper?\"\n4 calm replies",
       "pointer": "Read the caption ↓",
-      "caption": "5 order policies to write down before December gets busy. Decide them once, put them on your menu and order form, and you won't have to make them up at 10 PM in a DM:\n\n1. Deposit. How much you take to book an order, and that the order is confirmed only once it's paid.\n\n2. Order-by date. The last day you take Christmas orders. When it's full or past that date, it's closed.\n\n3. Pickup window. The days and hours people can collect, so nobody turns up while you're mid-batch.\n\n4. Late or missed pickups. How long you hold a box and what happens after that.\n\n5. Allergies. Ask on every order form, and be honest that everything is made in a home kitchen that also handles nuts, wheat, eggs and dairy, if it does.\n\nWhich of these do you still decide case by case? Tell us below.\n\nComment Baker for more helpful tips",
-      "tiktok_caption": "Deposit, order-by date, pickup window, late pickups, allergies: write them down. Comment Baker for tips",
+      "caption": "\"Can you do it cheaper?\" It lands in every home baker's DMs in December. You don't have to argue, explain your whole recipe or drop your price. 4 calm replies you can copy:\n\n1. Hold the price, kindly. \"My prices cover ingredients, packaging and my time, so they're the same for everyone.\" One sentence, no apology.\n\n2. Offer a smaller size. \"I can do a half dozen instead, if that fits your budget better.\" Same price per cookie, smaller total.\n\n3. Offer a simpler version. \"Undecorated cookies take less time, so they cost less.\" Less work, lower price, fair for both of you.\n\n4. Let them go warmly. \"No problem at all. I hope you'll keep me in mind for another time.\" Some people come back, and the ones who don't were never going to be good orders.\n\nWhich reply would you actually send? Tell us below.\n\nComment Baker for more helpful tips",
+      "tiktok_caption": "Hold the price, offer a smaller size or a simpler cookie, or let them go kindly. Comment Baker for tips",
       "hashtags": [
+        "cookiepricing",
         "homebakery",
         "cookiebusiness",
-        "holidaycookies",
         "bakingbusiness"
       ],
       "tiktok_hashtags": [
-        "homebakery",
-        "bakingtok"
+        "cookiepricing",
+        "homebakery"
       ],
-      "product": "Home Bakery Launch Kit",
-      "product_url": "https://homebakerystudio.gumroad.com/l/home-bakery-launch-kit",
-      "pinterest_title": "5 order policies every home bakery needs before the holidays",
-      "pinterest_description": "Home bakery order policies for Christmas cookie orders: deposit, order-by date, pickup window, late or missed pickups and allergy questions. Put them on your cookie menu and order form before December gets busy.",
-      "pinterest_board": "Bakery Menu & Order Form Ideas",
+      "product": "Cookie & Cake Pricing Calculator",
+      "product_url": "https://homebakerystudio.gumroad.com/l/cookie-cake-pricing-calculator",
+      "pinterest_title": "Can you do it cheaper? 4 calm replies for home bakers",
+      "pinterest_description": "How home bakers can answer price hagglers without lowering cookie prices: hold your price kindly, offer a smaller cookie box, offer a simpler undecorated version, or let them go warmly. Know your real cost per cookie with a cookie pricing calculator.",
+      "pinterest_board": "Cookie Pricing & Profit",
       "slot": "2026-12-04T19:30",
       "suggested_day": "Fri Dec 4",
       "channels": [
