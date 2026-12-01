@@ -4,7 +4,10 @@
   "notes": "Content Creator run 2026-12-01: Reels for Thu Dec 3 and Fri Dec 4 (09:00 and 19:30 ET). Thu Dec 3 was missing (no 11-30 run), so both days are made today. Hooks short and on screen from 0 s (Comment Report 11-28: watch time 3-5 s).",
   "schedule": {
     "start": "2026-12-03",
-    "times_et": ["09:00", "19:30"],
+    "times_et": [
+      "09:00",
+      "19:30"
+    ],
     "per_day": 2
   },
   "posts": [
@@ -13,14 +16,26 @@
       "kind": "value",
       "mode": "line",
       "cta_group": "statement",
-      "clip_query": "hands placing cookies into gift box close up",
-      "clip_backup_queries": ["hands tying ribbon on cookie box", "hands packing cookies in box"],
+      "clip_query": "hands putting cookies into cookie tin close up",
+      "clip_backup_queries": [
+        "hands packing christmas cookies in box",
+        "hands placing cookie on baking paper"
+      ],
       "seconds": 7,
       "on_screen": "a deposit isn't rude.\nit holds the spot.",
       "caption": "Asking for a deposit can feel awkward when the customer is a neighbour, a coworker or your cousin's friend. But a deposit isn't a sign you don't trust them. It's what turns \"I'll probably want a dozen\" into a real order, and it protects the evening you've set aside to bake it.\n\nKeep it simple: ask for part of the price when the order is confirmed and the rest at pickup, say it once on your menu and once on your order form, and treat the order as booked only when the deposit arrives. People who really want your cookies won't mind. December is when that matters most, because every spot you hold for a no-show is a spot someone else would have paid for.",
       "tiktok_caption": "A deposit turns \"maybe\" into a real order and protects your baking time.",
-      "hashtags": ["homebakery", "cookiebusiness", "bakingbusiness", "holidaycookies"],
-      "tiktok_hashtags": ["homebakery", "cookiebusiness", "bakingtok"],
+      "hashtags": [
+        "homebakery",
+        "cookiebusiness",
+        "bakingbusiness",
+        "holidaycookies"
+      ],
+      "tiktok_hashtags": [
+        "homebakery",
+        "cookiebusiness",
+        "bakingtok"
+      ],
       "product": "Bakery HQ Notion Kit",
       "product_url": "https://homebakerystudio.gumroad.com/l/bakery-notion-kit",
       "pinterest_title": "Why home bakers should take a deposit on cookie orders",
@@ -28,21 +43,38 @@
       "pinterest_board": "Bakery Organization & Planning",
       "slot": "2026-12-03T09:00",
       "suggested_day": "Thu Dec 3",
-      "channels": ["instagram", "tiktok", "pinterest"]
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "new_clip": true
     },
     {
       "id": "cc-1203-pm-launch-kit",
       "kind": "product",
       "mode": "line",
       "cta_group": "product",
-      "clip_query": "hands packing cookies into kraft box close up",
-      "clip_backup_queries": ["hands placing cookies in paper bag", "hands wrapping homemade cookies"],
+      "clip_query": "hands arranging cookies on tray close up",
+      "clip_backup_queries": [
+        "hands packing cookies into box",
+        "hands holding tray of cookies"
+      ],
       "seconds": 7,
       "on_screen": "\"you should sell these.\"\nstart here.",
       "caption": "Everyone keeps telling you \"you should sell these\". Then you sit down to start and it's a maze: what's allowed in your state, what to charge, what goes on a label, how to take orders without overbooking, what to post.\n\nThe Home Bakery Launch Kit puts it in one place:\n- a plain-language summary of home baking rules for all 50 states + DC, each linked to the official state page\n- a business plan workbook written for one kitchen and a real family schedule\n- a pricing guide that counts your time, packaging and payment fee\n- a pre-order and cookie-drop planner: bake list by day, shopping list, who's paid\n- labels, gift tags, a thank-you card and 60 fill-in captions\n\nThis is not legal advice — check your state and local rules.\n\nComment \"Baker\" for a link",
       "tiktok_caption": "State rules, pricing, labels, order planner: the start-selling kit. Comment \"Baker\" for a link",
-      "hashtags": ["homebakery", "cottagefood", "startabakery", "cookiebusiness"],
-      "tiktok_hashtags": ["homebakery", "cottagefood", "bakingtok"],
+      "hashtags": [
+        "homebakery",
+        "cottagefood",
+        "startabakery",
+        "cookiebusiness"
+      ],
+      "tiktok_hashtags": [
+        "homebakery",
+        "cottagefood",
+        "bakingtok"
+      ],
       "product": "Home Bakery Launch Kit",
       "product_url": "https://homebakerystudio.gumroad.com/l/home-bakery-launch-kit",
       "pinterest_title": "How to start a home bakery: rules, pricing, labels and an order planner",
@@ -50,7 +82,12 @@
       "pinterest_board": "Home Bakery Business Tips",
       "slot": "2026-12-03T19:30",
       "suggested_day": "Thu Dec 3",
-      "channels": ["instagram", "tiktok", "pinterest"]
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "new_clip": true
     },
     {
       "id": "cc-1204-am-start-small",
@@ -58,19 +95,34 @@
       "mode": "line",
       "cta_group": "statement",
       "clip_query": "hands placing one cookie on plate close up",
-      "clip_backup_queries": ["hands holding single cookie", "hands breaking cookie in half close up"],
+      "clip_backup_queries": [
+        "hands holding single cookie",
+        "hands breaking cookie in half close up"
+      ],
       "seconds": 7,
       "on_screen": "starting small\nis still starting.",
       "caption": "Happy National Cookie Day. If you've been waiting until you have a logo, a website, twelve flavors and a perfect kitchen before you sell a single box, this is your sign that small counts.\n\nOne cookie you bake really well. One box size at one price. A handful of orders from people who already ask for them. That's a real start, and it teaches you more about your pricing, your timing and your customers than months of planning. You can add flavors, sizes and a nicer label later, once you know what people actually order. Check your state and local rules first, then begin with what you have.",
       "tiktok_caption": "One cookie, one box size, a few orders. Small is still a real start. #nationalcookieday",
-      "hashtags": ["nationalcookieday", "homebakery", "cookiebusiness", "startabakery"],
-      "tiktok_hashtags": ["homebakery", "bakingtok"],
+      "hashtags": [
+        "nationalcookieday",
+        "homebakery",
+        "cookiebusiness",
+        "startabakery"
+      ],
+      "tiktok_hashtags": [
+        "homebakery",
+        "bakingtok"
+      ],
       "pinterest_title": "Starting a home bakery? Start small: one cookie, one box, a few orders",
       "pinterest_description": "Home bakery motivation for new bakers: you don't need twelve flavors or a website to start selling cookies. Start with one cookie you bake well, one cookie box size and a few orders, then grow. Check your state's cottage food rules first.",
       "pinterest_board": "Home Bakery Business Tips",
       "slot": "2026-12-04T09:00",
       "suggested_day": "Fri Dec 4",
-      "channels": ["instagram", "tiktok", "pinterest"]
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ]
     },
     {
       "id": "cc-1204-pm-order-policies",
@@ -78,14 +130,25 @@
       "mode": "list",
       "cta_group": "tip",
       "clip_query": "hands decorating christmas cookies with icing close up",
-      "clip_backup_queries": ["hands icing sugar cookies", "hands sprinkling sugar on cookies"],
+      "clip_backup_queries": [
+        "hands icing sugar cookies",
+        "hands sprinkling sugar on cookies"
+      ],
       "seconds": 7,
       "on_screen": "5 order policies to write\nbefore December gets busy",
       "pointer": "Read the caption ↓",
       "caption": "5 order policies to write down before December gets busy. Decide them once, put them on your menu and order form, and you won't have to make them up at 10 PM in a DM:\n\n1. Deposit. How much you take to book an order, and that the order is confirmed only once it's paid.\n\n2. Order-by date. The last day you take Christmas orders. When it's full or past that date, it's closed.\n\n3. Pickup window. The days and hours people can collect, so nobody turns up while you're mid-batch.\n\n4. Late or missed pickups. How long you hold a box and what happens after that.\n\n5. Allergies. Ask on every order form, and be honest that everything is made in a home kitchen that also handles nuts, wheat, eggs and dairy, if it does.\n\nWhich of these do you still decide case by case? Tell us below.\n\nComment Baker for more helpful tips",
       "tiktok_caption": "Deposit, order-by date, pickup window, late pickups, allergies: write them down. Comment Baker for tips",
-      "hashtags": ["homebakery", "cookiebusiness", "holidaycookies", "bakingbusiness"],
-      "tiktok_hashtags": ["homebakery", "bakingtok"],
+      "hashtags": [
+        "homebakery",
+        "cookiebusiness",
+        "holidaycookies",
+        "bakingbusiness"
+      ],
+      "tiktok_hashtags": [
+        "homebakery",
+        "bakingtok"
+      ],
       "product": "Home Bakery Launch Kit",
       "product_url": "https://homebakerystudio.gumroad.com/l/home-bakery-launch-kit",
       "pinterest_title": "5 order policies every home bakery needs before the holidays",
@@ -93,7 +156,11 @@
       "pinterest_board": "Bakery Menu & Order Form Ideas",
       "slot": "2026-12-04T19:30",
       "suggested_day": "Fri Dec 4",
-      "channels": ["instagram", "tiktok", "pinterest"]
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ]
     }
   ]
 }
