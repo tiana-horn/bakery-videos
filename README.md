@@ -89,7 +89,7 @@ in a GitHub Release for review. Same Pexels key, nothing posted.
   and the 7 seconds it will use for faces (`pipeline/faces.py`). A clip with a face is skipped and
   added to `clips/blocked_clips.json`. The check can miss a small or turned-away face, so every video
   is still looked at before approval. Reject any that shows a face.
-- No Pexels credit in captions (owner decision 2026-12-02; the Pexels licence does not require attribution). Set `credit_in_caption` in brand.json to turn it back on.
+- The clip's creator is credited in each caption ("Video: Name on Pexels").
 
 ## Built in from your guides
 - 4 to 7 second loops with a long caption keep people watching (Faceless Wealth Guide).
