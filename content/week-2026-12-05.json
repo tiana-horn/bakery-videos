@@ -2,7 +2,14 @@
   "batch_id": "week-2026-12-05",
   "approval": "auto_owner_decision_2026-11-27",
   "notes": "Content Creator run 2026-12-02: Reels for Sat Dec 5 (09:00 and 19:30 ET). From the 2026-11 Monthly Analytics Report: practical selling/order topics at 7:30 PM (Instagram's strongest slot), product post points at the Calculator (most-viewed product page), short hooks on screen from 0 s.",
-  "schedule": {"start": "2026-12-05", "times_et": ["09:00", "19:30"], "per_day": 2},
+  "schedule": {
+    "start": "2026-12-05",
+    "times_et": [
+      "09:00",
+      "19:30"
+    ],
+    "per_day": 2
+  },
   "posts": [
     {
       "id": "cc-1205-am-butter",
@@ -10,13 +17,24 @@
       "mode": "line",
       "cta_group": "product",
       "clip_query": "hands cutting butter on wooden board close up",
-      "clip_backup_queries": ["hands adding butter to mixing bowl", "hands cracking egg into bowl close up"],
+      "clip_backup_queries": [
+        "hands adding butter to mixing bowl",
+        "hands cracking egg into bowl close up"
+      ],
       "seconds": 7,
       "on_screen": "butter went up again.\ndid your prices?",
       "caption": "Butter went up. Eggs went up. Vanilla went up. If your cookie prices are the same as last year, the difference is coming out of your pocket, one box at a time.\n\nThe fix isn't guessing a new number. Update the cost of the ingredient that changed, and let it flow through every recipe, every cost per cookie and every box size. That's what the Cookie & Cake Pricing Calculator does:\n- recipe costing for up to 20 ingredients, with unit conversion (lb, oz, g, cups, tsp, each)\n- your hours and hourly pay counted as a cost\n- a suggested price per single and per dozen, rounded up the way you choose\n- a Box Price Ladder from singles to party boxes, with the payment fee included\n- Google Sheets plus an Excel version, set up in about 10 minutes\n\nComment \"Baker\" for a link",
       "tiktok_caption": "Butter went up. Update one cost, every price follows. Comment \"Baker\" for a link",
-      "hashtags": ["cookiepricing", "homebakery", "cookiebusiness", "bakingbusiness"],
-      "tiktok_hashtags": ["cookiepricing", "homebakery"],
+      "hashtags": [
+        "cookiepricing",
+        "homebakery",
+        "cookiebusiness",
+        "bakingbusiness"
+      ],
+      "tiktok_hashtags": [
+        "cookiepricing",
+        "homebakery"
+      ],
       "product": "Cookie & Cake Pricing Calculator",
       "product_url": "https://homebakerystudio.gumroad.com/l/cookie-cake-pricing-calculator",
       "pinterest_title": "Ingredient prices went up? How to re-check your cookie prices",
@@ -24,27 +42,49 @@
       "pinterest_board": "Cookie Pricing & Profit",
       "slot": "2026-12-05T09:00",
       "suggested_day": "Sat Dec 5",
-      "channels": ["instagram", "tiktok", "pinterest"]
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ]
     },
     {
       "id": "cc-1205-pm-dm-hours",
       "kind": "value",
       "mode": "line",
       "cta_group": "statement",
-      "clip_query": "hands rolling cookie dough with rolling pin close up",
-      "clip_backup_queries": ["hands cutting cookies with cookie cutter", "hands dusting flour on dough close up"],
+      "clip_query": "baking cookies",
+      "clip_backup_queries": [
+        "cookie dough",
+        "christmas cookies",
+        "gingerbread cookies",
+        "cookies oven tray"
+      ],
       "seconds": 7,
       "on_screen": "you don't have to answer\norder DMs at 11 pm.",
       "caption": "In December the messages never stop: \"are you still taking orders?\", \"can I change mine to two dozen?\", \"what flavors do you have?\" When you answer every one the minute it lands, your whole evening turns into customer service, and the baking still has to happen after.\n\nPick two short reply windows a day, say once at lunch and once after dinner, and put them where people can see them: \"I answer messages at 12 and 7.\" Pin a post or save a quick reply with your menu, prices, order form and cutoff date, so most questions answer themselves. Customers don't need you to be instant. They need you to be clear and to follow through. Your rest is part of the business too.",
       "tiktok_caption": "Two reply windows a day and a saved menu message. Clear beats instant.",
-      "hashtags": ["homebakery", "cookiebusiness", "bakingbusiness", "holidaycookies"],
-      "tiktok_hashtags": ["homebakery", "cookiebusiness", "bakingtok"],
+      "hashtags": [
+        "homebakery",
+        "cookiebusiness",
+        "bakingbusiness",
+        "holidaycookies"
+      ],
+      "tiktok_hashtags": [
+        "homebakery",
+        "cookiebusiness",
+        "bakingtok"
+      ],
       "pinterest_title": "Home bakery tip: set reply hours for order messages in December",
       "pinterest_description": "Holiday cookie orders flooding your DMs? Set two reply windows a day and save one message with your menu, prices, order form and order cutoff date. A calmer way for home bakers and cottage food sellers to handle Christmas cookie orders.",
       "pinterest_board": "Bakery Organization & Planning",
       "slot": "2026-12-05T19:30",
       "suggested_day": "Sat Dec 5",
-      "channels": ["instagram", "tiktok", "pinterest"]
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ]
     }
   ]
 }
