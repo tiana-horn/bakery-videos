@@ -41,7 +41,7 @@
     "default_seconds": 7,
     "warm_grade": true
   },
-  "credit_in_caption": true,
+  "credit_in_caption": false,
   "max_hashtags": 5,
   "buffer_free_slots_per_channel": 10,
   "default_style": "plain",
