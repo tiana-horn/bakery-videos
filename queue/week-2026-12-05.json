@@ -1,97 +1,97 @@
 {
-  "batch_id": "week-2026-12-05",
-  "created": "2026-12-02T10:32:45",
-  "approval": "auto_owner_decision_2026-11-27",
-  "posts": [
-    {
-      "id": "cc-1205-am-butter",
-      "status": "pending",
-      "preview_only": false,
-      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-05/cc-1205-am-butter.mp4",
-      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-05/cc-1205-am-butter.jpg",
-      "channels": [
-        "instagram",
-        "tiktok",
-        "pinterest"
-      ],
-      "instagram_caption": "Butter went up. Eggs went up. Vanilla went up. If your cookie prices are the same as last year, the difference is coming out of your pocket, one box at a time.\n\nThe fix isn't guessing a new number. Update the cost of the ingredient that changed, and let it flow through every recipe, every cost per cookie and every box size. That's what the Cookie & Cake Pricing Calculator does:\n- recipe costing for up to 20 ingredients, with unit conversion (lb, oz, g, cups, tsp, each)\n- your hours and hourly pay counted as a cost\n- a suggested price per single and per dozen, rounded up the way you choose\n- a Box Price Ladder from singles to party boxes, with the payment fee included\n- Google Sheets plus an Excel version, set up in about 10 minutes\n\nComment \"Baker\" for a link\n\n🎥 Video: Monstera Production on Pexels\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
-      "tiktok_caption": "Butter went up. Update one cost, every price follows. Comment \"Baker\" for a link #cookiepricing #homebakery\n🎥 Video: Monstera Production on Pexels",
-      "pinterest": {
-        "title": "Ingredient prices went up? How to re-check your cookie prices",
-        "description": "When butter and egg prices go up, your cookie prices should too. Update the ingredient cost once and see your new cost per cookie, price per dozen and box prices with the payment fee included. A cookie pricing calculator and recipe costing spreadsheet for home bakers (Google Sheets + Excel).\nVideo: Monstera Production on Pexels",
-        "link": "https://homebakerystudio.gumroad.com/l/cookie-cake-pricing-calculator",
-        "board": "Cookie Pricing & Profit",
-        "board_service_id": "264727353035915489"
-      },
-      "kind": "product",
-      "product": "Cookie & Cake Pricing Calculator",
-      "product_url": "https://homebakerystudio.gumroad.com/l/cookie-cake-pricing-calculator",
-      "clip_source": {
-        "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_7141435.mp4",
-        "pexels_id": 7141435,
-        "pexels_page": "https://www.pexels.com/video/chocolate-flavored-pancakes-on-a-plate-7141435/",
-        "credit_name": "Monstera Production",
-        "credit_url": "https://www.pexels.com/@gabby-k",
-        "duration": 30,
-        "face_check": "passed"
-      },
-      "music": {
-        "file": "summers-here.mp3",
-        "title": "Summer's Here",
-        "artist": "Ahjay Stelino",
-        "source": "Mixkit",
-        "licence": "Mixkit Stock Music Free License",
-        "start": 43.0,
-        "volume": 0.55
-      },
-      "slot": "2026-12-05T09:00",
-      "suggested_day": "Sat Dec 5"
-    },
-    {
-      "id": "cc-1205-pm-dm-hours",
-      "status": "pending",
-      "preview_only": false,
-      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-05/cc-1205-pm-dm-hours.mp4",
-      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-05/cc-1205-pm-dm-hours.jpg",
-      "channels": [
-        "instagram",
-        "tiktok",
-        "pinterest"
-      ],
-      "instagram_caption": "In December the messages never stop: \"are you still taking orders?\", \"can I change mine to two dozen?\", \"what flavors do you have?\" When you answer every one the minute it lands, your whole evening turns into customer service, and the baking still has to happen after.\n\nPick two short reply windows a day, say once at lunch and once after dinner, and put them where people can see them: \"I answer messages at 12 and 7.\" Pin a post or save a quick reply with your menu, prices, order form and cutoff date, so most questions answer themselves. Customers don't need you to be instant. They need you to be clear and to follow through. Your rest is part of the business too.\n\n🎥 Video: olia danilevich on Pexels\n\n#homebakery #cookiebusiness #bakingbusiness #holidaycookies",
-      "tiktok_caption": "Two reply windows a day and a saved menu message. Clear beats instant. #homebakery #cookiebusiness #bakingtok\n🎥 Video: olia danilevich on Pexels",
-      "pinterest": {
-        "title": "Home bakery tip: set reply hours for order messages in December",
-        "description": "Holiday cookie orders flooding your DMs? Set two reply windows a day and save one message with your menu, prices, order form and order cutoff date. A calmer way for home bakers and cottage food sellers to handle Christmas cookie orders.\nVideo: olia danilevich on Pexels",
-        "link": null,
-        "board": "Bakery Organization & Planning",
-        "board_service_id": "264727353035915510"
-      },
-      "kind": "value",
-      "product": null,
-      "product_url": null,
-      "clip_source": {
-        "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5899926.mp4",
-        "pexels_id": 5899926,
-        "pexels_page": "https://www.pexels.com/video/christmas-cookies-and-oranges-on-white-table-5899926/",
-        "credit_name": "olia danilevich",
-        "credit_url": "https://www.pexels.com/@olia-danilevich",
-        "duration": 8,
-        "face_check": "passed"
-      },
-      "music": {
-        "file": "summers-here.mp3",
-        "title": "Summer's Here",
-        "artist": "Ahjay Stelino",
-        "source": "Mixkit",
-        "licence": "Mixkit Stock Music Free License",
-        "start": 43.0,
-        "volume": 0.55
-      },
-      "slot": "2026-12-05T19:30",
-      "suggested_day": "Sat Dec 5"
-    }
-  ]
+ "batch_id": "week-2026-12-05",
+ "created": "2026-12-02T10:32:45",
+ "approval": "auto_owner_decision_2026-11-27",
+ "posts": [
+  {
+   "id": "cc-1205-am-butter",
+   "status": "pending",
+   "preview_only": false,
+   "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-05/cc-1205-am-butter.mp4",
+   "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-05/cc-1205-am-butter.jpg",
+   "channels": [
+    "instagram",
+    "tiktok",
+    "pinterest"
+   ],
+   "instagram_caption": "Butter went up. Eggs went up. Vanilla went up. If your cookie prices are the same as last year, the difference is coming out of your pocket, one box at a time.\n\nThe fix isn't guessing a new number. Update the cost of the ingredient that changed, and let it flow through every recipe, every cost per cookie and every box size. That's what the Cookie & Cake Pricing Calculator does:\n- recipe costing for up to 20 ingredients, with unit conversion (lb, oz, g, cups, tsp, each)\n- your hours and hourly pay counted as a cost\n- a suggested price per single and per dozen, rounded up the way you choose\n- a Box Price Ladder from singles to party boxes, with the payment fee included\n- Google Sheets plus an Excel version, set up in about 10 minutes\n\nComment \"Baker\" for a link\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
+   "tiktok_caption": "Butter went up. Update one cost, every price follows. Comment \"Baker\" for a link #cookiepricing #homebakery",
+   "pinterest": {
+    "title": "Ingredient prices went up? How to re-check your cookie prices",
+    "description": "When butter and egg prices go up, your cookie prices should too. Update the ingredient cost once and see your new cost per cookie, price per dozen and box prices with the payment fee included. A cookie pricing calculator and recipe costing spreadsheet for home bakers (Google Sheets + Excel).",
+    "link": "https://homebakerystudio.gumroad.com/l/cookie-cake-pricing-calculator",
+    "board": "Cookie Pricing & Profit",
+    "board_service_id": "264727353035915489"
+   },
+   "kind": "product",
+   "product": "Cookie & Cake Pricing Calculator",
+   "product_url": "https://homebakerystudio.gumroad.com/l/cookie-cake-pricing-calculator",
+   "clip_source": {
+    "type": "pexels",
+    "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_7141435.mp4",
+    "pexels_id": 7141435,
+    "pexels_page": "https://www.pexels.com/video/chocolate-flavored-pancakes-on-a-plate-7141435/",
+    "credit_name": "Monstera Production",
+    "credit_url": "https://www.pexels.com/@gabby-k",
+    "duration": 30,
+    "face_check": "passed"
+   },
+   "music": {
+    "file": "summers-here.mp3",
+    "title": "Summer's Here",
+    "artist": "Ahjay Stelino",
+    "source": "Mixkit",
+    "licence": "Mixkit Stock Music Free License",
+    "start": 43.0,
+    "volume": 0.55
+   },
+   "slot": "2026-12-05T09:00",
+   "suggested_day": "Sat Dec 5"
+  },
+  {
+   "id": "cc-1205-pm-dm-hours",
+   "status": "pending",
+   "preview_only": false,
+   "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-05/cc-1205-pm-dm-hours.mp4",
+   "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-05/cc-1205-pm-dm-hours.jpg",
+   "channels": [
+    "instagram",
+    "tiktok",
+    "pinterest"
+   ],
+   "instagram_caption": "In December the messages never stop: \"are you still taking orders?\", \"can I change mine to two dozen?\", \"what flavors do you have?\" When you answer every one the minute it lands, your whole evening turns into customer service, and the baking still has to happen after.\n\nPick two short reply windows a day, say once at lunch and once after dinner, and put them where people can see them: \"I answer messages at 12 and 7.\" Pin a post or save a quick reply with your menu, prices, order form and cutoff date, so most questions answer themselves. Customers don't need you to be instant. They need you to be clear and to follow through. Your rest is part of the business too.\n\n#homebakery #cookiebusiness #bakingbusiness #holidaycookies",
+   "tiktok_caption": "Two reply windows a day and a saved menu message. Clear beats instant. #homebakery #cookiebusiness #bakingtok",
+   "pinterest": {
+    "title": "Home bakery tip: set reply hours for order messages in December",
+    "description": "Holiday cookie orders flooding your DMs? Set two reply windows a day and save one message with your menu, prices, order form and order cutoff date. A calmer way for home bakers and cottage food sellers to handle Christmas cookie orders.",
+    "link": null,
+    "board": "Bakery Organization & Planning",
+    "board_service_id": "264727353035915510"
+   },
+   "kind": "value",
+   "product": null,
+   "product_url": null,
+   "clip_source": {
+    "type": "pexels",
+    "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5899926.mp4",
+    "pexels_id": 5899926,
+    "pexels_page": "https://www.pexels.com/video/christmas-cookies-and-oranges-on-white-table-5899926/",
+    "credit_name": "olia danilevich",
+    "credit_url": "https://www.pexels.com/@olia-danilevich",
+    "duration": 8,
+    "face_check": "passed"
+   },
+   "music": {
+    "file": "summers-here.mp3",
+    "title": "Summer's Here",
+    "artist": "Ahjay Stelino",
+    "source": "Mixkit",
+    "licence": "Mixkit Stock Music Free License",
+    "start": 43.0,
+    "volume": 0.55
+   },
+   "slot": "2026-12-05T19:30",
+   "suggested_day": "Sat Dec 5"
+  }
+ ]
 }

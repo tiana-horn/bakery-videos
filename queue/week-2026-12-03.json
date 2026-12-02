@@ -1,232 +1,232 @@
 {
-  "batch_id": "week-2026-12-03",
-  "created": "2026-12-01T10:35:35",
-  "approval": "auto_owner_decision_2026-11-27",
-  "posts": [
-    {
-      "id": "cc-1203-am-deposit",
-      "status": "pending",
-      "preview_only": false,
-      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-03/cc-1203-am-deposit.mp4",
-      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-03/cc-1203-am-deposit.jpg",
-      "channels": [
-        "instagram",
-        "tiktok",
-        "pinterest"
-      ],
-      "instagram_caption": "Asking for a deposit can feel awkward when the customer is a neighbour, a coworker or your cousin's friend. But a deposit isn't a sign you don't trust them. It's what turns \"I'll probably want a dozen\" into a real order, and it protects the evening you've set aside to bake it.\n\nKeep it simple: ask for part of the price when the order is confirmed and the rest at pickup, say it once on your menu and once on your order form, and treat the order as booked only when the deposit arrives. People who really want your cookies won't mind. December is when that matters most, because every spot you hold for a no-show is a spot someone else would have paid for.\n\n🎥 Video: cottonbro studio on Pexels\n\n#homebakery #cookiebusiness #bakingbusiness #holidaycookies",
-      "tiktok_caption": "A deposit turns \"maybe\" into a real order and protects your baking time. #homebakery #cookiebusiness #bakingtok\n🎥 Video: cottonbro studio on Pexels",
-      "pinterest": {
-        "title": "Why home bakers should take a deposit on cookie orders",
-        "description": "Home bakery tip: a deposit turns a maybe into a booked cookie order and protects your baking time in December. Ask for part of the price when the order is confirmed, the rest at pickup, and track deposits and balance due for every order in one bakery order tracker.\nVideo: cottonbro studio on Pexels",
-        "link": "https://homebakerystudio.gumroad.com/l/bakery-notion-kit",
-        "board": "Bakery Organization & Planning",
-        "board_service_id": "264727353035915510"
-      },
-      "kind": "value",
-      "product": "Bakery HQ Notion Kit",
-      "product_url": "https://homebakerystudio.gumroad.com/l/bakery-notion-kit",
-      "clip_source": {
-        "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6150672.mp4",
-        "pexels_id": 6150672,
-        "pexels_page": "https://www.pexels.com/video/a-piece-of-cookie-cut-in-to-two-6150672/",
-        "credit_name": "cottonbro studio",
-        "credit_url": "https://www.pexels.com/@cottonbro",
-        "duration": 20,
-        "face_check": "passed"
-      },
-      "music": {
-        "file": "a-very-happy-christmas.mp3",
-        "title": "A Very Happy Christmas",
-        "artist": "Michael Ramir C.",
-        "source": "Mixkit",
-        "licence": "Mixkit Stock Music Free License",
-        "start": 50.0,
-        "volume": 0.55
-      },
-      "slot": "2026-12-03T09:00",
-      "suggested_day": "Thu Dec 3"
-    },
-    {
-      "id": "cc-1203-pm-launch-kit",
-      "status": "pending",
-      "preview_only": false,
-      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-03/cc-1203-pm-launch-kit.mp4",
-      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-03/cc-1203-pm-launch-kit.jpg",
-      "channels": [
-        "instagram",
-        "tiktok",
-        "pinterest"
-      ],
-      "instagram_caption": "Everyone keeps telling you \"you should sell these\". Then you sit down to start and it's a maze: what's allowed in your state, what to charge, what goes on a label, how to take orders without overbooking, what to post.\n\nThe Home Bakery Launch Kit puts it in one place:\n- a plain-language summary of home baking rules for all 50 states + DC, each linked to the official state page\n- a business plan workbook written for one kitchen and a real family schedule\n- a pricing guide that counts your time, packaging and payment fee\n- a pre-order and cookie-drop planner: bake list by day, shopping list, who's paid\n- labels, gift tags, a thank-you card and 60 fill-in captions\n\nThis is not legal advice — check your state and local rules.\n\nComment \"Baker\" for a link\n\n🎥 Video: Thái Trường Giang on Pexels\n\n#homebakery #cottagefood #startabakery #cookiebusiness",
-      "tiktok_caption": "State rules, pricing, labels, order planner: the start-selling kit. Comment \"Baker\" for a link #homebakery #cottagefood #bakingtok",
-      "pinterest": {
-        "title": "How to start a home bakery: rules, pricing, labels and an order planner",
-        "description": "Thinking of selling cookies from home? The Home Bakery Launch Kit has a plain-language cottage food summary for all 50 states with official links, a home bakery business plan workbook, a pricing guide, a pre-order planner, labels and captions. Not legal advice; check your state and local rules.\nVideo: Thái Trường Giang on Pexels",
-        "link": "https://homebakerystudio.gumroad.com/l/home-bakery-launch-kit",
-        "board": "Home Bakery Business Tips",
-        "board_service_id": "264727353035915484"
-      },
-      "kind": "product",
-      "product": "Home Bakery Launch Kit",
-      "product_url": "https://homebakerystudio.gumroad.com/l/home-bakery-launch-kit",
-      "clip_source": {
-        "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_34724085.mp4",
-        "pexels_id": 34724085,
-        "pexels_page": "https://www.pexels.com/video/hands-shaping-dough-in-artisan-bakery-34724085/",
-        "credit_name": "Thái Trường Giang",
-        "credit_url": "https://www.pexels.com/@tieugiang007",
-        "duration": 14,
-        "face_check": "passed"
-      },
-      "music": {
-        "file": "magical-moment.mp3",
-        "title": "Magical moment",
-        "artist": "Michael Ramir C.",
-        "source": "Mixkit",
-        "licence": "Mixkit Stock Music Free License",
-        "start": 40.0,
-        "volume": 0.55
-      },
-      "slot": "2026-12-03T19:30",
-      "suggested_day": "Thu Dec 3"
-    },
-    {
-      "id": "cc-1204-am-start-small",
-      "status": "pending",
-      "preview_only": false,
-      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-03/cc-1204-am-start-small.mp4",
-      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-03/cc-1204-am-start-small.jpg",
-      "channels": [
-        "instagram",
-        "tiktok",
-        "pinterest"
-      ],
-      "instagram_caption": "Happy National Cookie Day. If you've been waiting until you have a logo, a website, twelve flavors and a perfect kitchen before you sell a single box, this is your sign that small counts.\n\nOne cookie you bake really well. One box size at one price. A handful of orders from people who already ask for them. That's a real start, and it teaches you more about your pricing, your timing and your customers than months of planning. You can add flavors, sizes and a nicer label later, once you know what people actually order. Check your state and local rules first, then begin with what you have.\n\n🎥 Video: alleksana on Pexels\n\n#nationalcookieday #homebakery #cookiebusiness #startabakery",
-      "tiktok_caption": "One cookie, one box size, a few orders. Small is still a real start. #nationalcookieday #homebakery #bakingtok\n🎥 Video: alleksana on Pexels",
-      "pinterest": {
-        "title": "Starting a home bakery? Start small: one cookie, one box, a few orders",
-        "description": "Home bakery motivation for new bakers: you don't need twelve flavors or a website to start selling cookies. Start with one cookie you bake well, one cookie box size and a few orders, then grow. Check your state's cottage food rules first.\nVideo: alleksana on Pexels",
-        "link": null,
-        "board": "Home Bakery Business Tips",
-        "board_service_id": "264727353035915484"
-      },
-      "kind": "value",
-      "product": null,
-      "product_url": null,
-      "clip_source": {
-        "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6430757.mp4",
-        "pexels_id": 6430757,
-        "pexels_page": "https://www.pexels.com/video/sprinkling-a-berry-flavored-cookie-sandwich-6430757/",
-        "credit_name": "alleksana",
-        "credit_url": "https://www.pexels.com/@alleksana",
-        "duration": 12,
-        "face_check": "passed"
-      },
-      "music": {
-        "file": "feeling-happy.mp3",
-        "title": "Feeling Happy",
-        "artist": "Ahjay Stelino",
-        "source": "Mixkit",
-        "licence": "Mixkit Stock Music Free License",
-        "start": 44.0,
-        "volume": 0.55
-      },
-      "slot": "2026-12-04T09:00",
-      "suggested_day": "Fri Dec 4"
-    },
-    {
-      "id": "cc-1204-pm-order-policies",
-      "status": "pending",
-      "preview_only": false,
-      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-03/cc-1204-pm-order-policies.mp4",
-      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-03/cc-1204-pm-order-policies.jpg",
-      "channels": [
-        "instagram",
-        "tiktok",
-        "pinterest"
-      ],
-      "instagram_caption": "5 order policies to write down before December gets busy. Decide them once, put them on your menu and order form, and you won't have to make them up at 10 PM in a DM:\n\n1. Deposit. How much you take to book an order, and that the order is confirmed only once it's paid.\n\n2. Order-by date. The last day you take Christmas orders. When it's full or past that date, it's closed.\n\n3. Pickup window. The days and hours people can collect, so nobody turns up while you're mid-batch.\n\n4. Late or missed pickups. How long you hold a box and what happens after that.\n\n5. Allergies. Ask on every order form, and be honest that everything is made in a home kitchen that also handles nuts, wheat, eggs and dairy, if it does.\n\nWhich of these do you still decide case by case? Tell us below.\n\nComment Baker for more helpful tips\n\n🎥 Video: Leeloo The First on Pexels\n\n#homebakery #cookiebusiness #holidaycookies #bakingbusiness",
-      "tiktok_caption": "Deposit, order-by date, pickup window, late pickups, allergies: write them down. Comment Baker for tips #homebakery #bakingtok",
-      "pinterest": {
-        "title": "5 order policies every home bakery needs before the holidays",
-        "description": "Home bakery order policies for Christmas cookie orders: deposit, order-by date, pickup window, late or missed pickups and allergy questions. Put them on your cookie menu and order form before December gets busy.\nVideo: Leeloo The First on Pexels",
-        "link": "https://homebakerystudio.gumroad.com/l/home-bakery-launch-kit",
-        "board": "Bakery Menu & Order Form Ideas",
-        "board_service_id": "264727353035915494"
-      },
-      "kind": "value",
-      "product": "Home Bakery Launch Kit",
-      "product_url": "https://homebakerystudio.gumroad.com/l/home-bakery-launch-kit",
-      "clip_source": {
-        "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5791991.mp4",
-        "pexels_id": 5791991,
-        "pexels_page": "https://www.pexels.com/video/christmas-cookies-and-decorations-5791991/",
-        "credit_name": "Leeloo The First",
-        "credit_url": "https://www.pexels.com/@leeloothefirst",
-        "duration": 26,
-        "face_check": "passed"
-      },
-      "music": {
-        "file": "magical-moment.mp3",
-        "title": "Magical moment",
-        "artist": "Michael Ramir C.",
-        "source": "Mixkit",
-        "licence": "Mixkit Stock Music Free License",
-        "start": 40.0,
-        "volume": 0.55
-      },
-      "slot": "2026-12-04T19:30",
-      "suggested_day": "Fri Dec 4"
-    },
-    {
-      "id": "cc-1204-pm-cheaper",
-      "status": "pending",
-      "preview_only": false,
-      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-03/cc-1204-pm-cheaper.mp4",
-      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-03/cc-1204-pm-cheaper.jpg",
-      "channels": [
-        "instagram",
-        "tiktok",
-        "pinterest"
-      ],
-      "instagram_caption": "\"Can you do it cheaper?\" It lands in every home baker's DMs in December. You don't have to argue, explain your whole recipe or drop your price. 4 calm replies you can copy:\n\n1. Hold the price, kindly. \"My prices cover ingredients, packaging and my time, so they're the same for everyone.\" One sentence, no apology.\n\n2. Offer a smaller size. \"I can do a half dozen instead, if that fits your budget better.\" Same price per cookie, smaller total.\n\n3. Offer a simpler version. \"Undecorated cookies take less time, so they cost less.\" Less work, lower price, fair for both of you.\n\n4. Let them go warmly. \"No problem at all. I hope you'll keep me in mind for another time.\" Some people come back, and the ones who don't were never going to be good orders.\n\nWhich reply would you actually send? Tell us below.\n\nComment Baker for more helpful tips\n\n🎥 Video: KATRIN  BOLOVTSOVA on Pexels\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
-      "tiktok_caption": "Hold the price, offer a smaller size or a simpler cookie, or let them go kindly. Comment Baker for tips #cookiepricing #homebakery",
-      "pinterest": {
-        "title": "Can you do it cheaper? 4 calm replies for home bakers",
-        "description": "How home bakers can answer price hagglers without lowering cookie prices: hold your price kindly, offer a smaller cookie box, offer a simpler undecorated version, or let them go warmly. Know your real cost per cookie with a cookie pricing calculator.\nVideo: KATRIN  BOLOVTSOVA on Pexels",
-        "link": "https://homebakerystudio.gumroad.com/l/cookie-cake-pricing-calculator",
-        "board": "Cookie Pricing & Profit",
-        "board_service_id": "264727353035915489"
-      },
-      "kind": "value",
-      "product": "Cookie & Cake Pricing Calculator",
-      "product_url": "https://homebakerystudio.gumroad.com/l/cookie-cake-pricing-calculator",
-      "clip_source": {
-        "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5703367.mp4",
-        "pexels_id": 5703367,
-        "pexels_page": "https://www.pexels.com/video/gingerbread-cookies-5703367/",
-        "credit_name": "KATRIN  BOLOVTSOVA",
-        "credit_url": "https://www.pexels.com/@ekaterina-bolovtsova",
-        "duration": 24,
-        "face_check": "passed"
-      },
-      "music": {
-        "file": "a-happy-child.mp3",
-        "title": "A Happy Child",
-        "artist": "Diego Nava",
-        "source": "Mixkit",
-        "licence": "Mixkit Stock Music Free License",
-        "start": 36.0,
-        "volume": 0.55
-      },
-      "slot": "2026-12-04T19:30",
-      "suggested_day": "Fri Dec 4"
-    }
-  ]
+ "batch_id": "week-2026-12-03",
+ "created": "2026-12-01T10:35:35",
+ "approval": "auto_owner_decision_2026-11-27",
+ "posts": [
+  {
+   "id": "cc-1203-am-deposit",
+   "status": "pending",
+   "preview_only": false,
+   "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-03/cc-1203-am-deposit.mp4",
+   "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-03/cc-1203-am-deposit.jpg",
+   "channels": [
+    "instagram",
+    "tiktok",
+    "pinterest"
+   ],
+   "instagram_caption": "Asking for a deposit can feel awkward when the customer is a neighbour, a coworker or your cousin's friend. But a deposit isn't a sign you don't trust them. It's what turns \"I'll probably want a dozen\" into a real order, and it protects the evening you've set aside to bake it.\n\nKeep it simple: ask for part of the price when the order is confirmed and the rest at pickup, say it once on your menu and once on your order form, and treat the order as booked only when the deposit arrives. People who really want your cookies won't mind. December is when that matters most, because every spot you hold for a no-show is a spot someone else would have paid for.\n\n#homebakery #cookiebusiness #bakingbusiness #holidaycookies",
+   "tiktok_caption": "A deposit turns \"maybe\" into a real order and protects your baking time. #homebakery #cookiebusiness #bakingtok",
+   "pinterest": {
+    "title": "Why home bakers should take a deposit on cookie orders",
+    "description": "Home bakery tip: a deposit turns a maybe into a booked cookie order and protects your baking time in December. Ask for part of the price when the order is confirmed, the rest at pickup, and track deposits and balance due for every order in one bakery order tracker.",
+    "link": "https://homebakerystudio.gumroad.com/l/bakery-notion-kit",
+    "board": "Bakery Organization & Planning",
+    "board_service_id": "264727353035915510"
+   },
+   "kind": "value",
+   "product": "Bakery HQ Notion Kit",
+   "product_url": "https://homebakerystudio.gumroad.com/l/bakery-notion-kit",
+   "clip_source": {
+    "type": "pexels",
+    "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6150672.mp4",
+    "pexels_id": 6150672,
+    "pexels_page": "https://www.pexels.com/video/a-piece-of-cookie-cut-in-to-two-6150672/",
+    "credit_name": "cottonbro studio",
+    "credit_url": "https://www.pexels.com/@cottonbro",
+    "duration": 20,
+    "face_check": "passed"
+   },
+   "music": {
+    "file": "a-very-happy-christmas.mp3",
+    "title": "A Very Happy Christmas",
+    "artist": "Michael Ramir C.",
+    "source": "Mixkit",
+    "licence": "Mixkit Stock Music Free License",
+    "start": 50.0,
+    "volume": 0.55
+   },
+   "slot": "2026-12-03T09:00",
+   "suggested_day": "Thu Dec 3"
+  },
+  {
+   "id": "cc-1203-pm-launch-kit",
+   "status": "pending",
+   "preview_only": false,
+   "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-03/cc-1203-pm-launch-kit.mp4",
+   "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-03/cc-1203-pm-launch-kit.jpg",
+   "channels": [
+    "instagram",
+    "tiktok",
+    "pinterest"
+   ],
+   "instagram_caption": "Everyone keeps telling you \"you should sell these\". Then you sit down to start and it's a maze: what's allowed in your state, what to charge, what goes on a label, how to take orders without overbooking, what to post.\n\nThe Home Bakery Launch Kit puts it in one place:\n- a plain-language summary of home baking rules for all 50 states + DC, each linked to the official state page\n- a business plan workbook written for one kitchen and a real family schedule\n- a pricing guide that counts your time, packaging and payment fee\n- a pre-order and cookie-drop planner: bake list by day, shopping list, who's paid\n- labels, gift tags, a thank-you card and 60 fill-in captions\n\nThis is not legal advice — check your state and local rules.\n\nComment \"Baker\" for a link\n\n#homebakery #cottagefood #startabakery #cookiebusiness",
+   "tiktok_caption": "State rules, pricing, labels, order planner: the start-selling kit. Comment \"Baker\" for a link #homebakery #cottagefood #bakingtok",
+   "pinterest": {
+    "title": "How to start a home bakery: rules, pricing, labels and an order planner",
+    "description": "Thinking of selling cookies from home? The Home Bakery Launch Kit has a plain-language cottage food summary for all 50 states with official links, a home bakery business plan workbook, a pricing guide, a pre-order planner, labels and captions. Not legal advice; check your state and local rules.",
+    "link": "https://homebakerystudio.gumroad.com/l/home-bakery-launch-kit",
+    "board": "Home Bakery Business Tips",
+    "board_service_id": "264727353035915484"
+   },
+   "kind": "product",
+   "product": "Home Bakery Launch Kit",
+   "product_url": "https://homebakerystudio.gumroad.com/l/home-bakery-launch-kit",
+   "clip_source": {
+    "type": "pexels",
+    "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_34724085.mp4",
+    "pexels_id": 34724085,
+    "pexels_page": "https://www.pexels.com/video/hands-shaping-dough-in-artisan-bakery-34724085/",
+    "credit_name": "Thái Trường Giang",
+    "credit_url": "https://www.pexels.com/@tieugiang007",
+    "duration": 14,
+    "face_check": "passed"
+   },
+   "music": {
+    "file": "magical-moment.mp3",
+    "title": "Magical moment",
+    "artist": "Michael Ramir C.",
+    "source": "Mixkit",
+    "licence": "Mixkit Stock Music Free License",
+    "start": 40.0,
+    "volume": 0.55
+   },
+   "slot": "2026-12-03T19:30",
+   "suggested_day": "Thu Dec 3"
+  },
+  {
+   "id": "cc-1204-am-start-small",
+   "status": "pending",
+   "preview_only": false,
+   "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-03/cc-1204-am-start-small.mp4",
+   "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-03/cc-1204-am-start-small.jpg",
+   "channels": [
+    "instagram",
+    "tiktok",
+    "pinterest"
+   ],
+   "instagram_caption": "Happy National Cookie Day. If you've been waiting until you have a logo, a website, twelve flavors and a perfect kitchen before you sell a single box, this is your sign that small counts.\n\nOne cookie you bake really well. One box size at one price. A handful of orders from people who already ask for them. That's a real start, and it teaches you more about your pricing, your timing and your customers than months of planning. You can add flavors, sizes and a nicer label later, once you know what people actually order. Check your state and local rules first, then begin with what you have.\n\n#nationalcookieday #homebakery #cookiebusiness #startabakery",
+   "tiktok_caption": "One cookie, one box size, a few orders. Small is still a real start. #nationalcookieday #homebakery #bakingtok",
+   "pinterest": {
+    "title": "Starting a home bakery? Start small: one cookie, one box, a few orders",
+    "description": "Home bakery motivation for new bakers: you don't need twelve flavors or a website to start selling cookies. Start with one cookie you bake well, one cookie box size and a few orders, then grow. Check your state's cottage food rules first.",
+    "link": null,
+    "board": "Home Bakery Business Tips",
+    "board_service_id": "264727353035915484"
+   },
+   "kind": "value",
+   "product": null,
+   "product_url": null,
+   "clip_source": {
+    "type": "pexels",
+    "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6430757.mp4",
+    "pexels_id": 6430757,
+    "pexels_page": "https://www.pexels.com/video/sprinkling-a-berry-flavored-cookie-sandwich-6430757/",
+    "credit_name": "alleksana",
+    "credit_url": "https://www.pexels.com/@alleksana",
+    "duration": 12,
+    "face_check": "passed"
+   },
+   "music": {
+    "file": "feeling-happy.mp3",
+    "title": "Feeling Happy",
+    "artist": "Ahjay Stelino",
+    "source": "Mixkit",
+    "licence": "Mixkit Stock Music Free License",
+    "start": 44.0,
+    "volume": 0.55
+   },
+   "slot": "2026-12-04T09:00",
+   "suggested_day": "Fri Dec 4"
+  },
+  {
+   "id": "cc-1204-pm-order-policies",
+   "status": "pending",
+   "preview_only": false,
+   "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-03/cc-1204-pm-order-policies.mp4",
+   "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-03/cc-1204-pm-order-policies.jpg",
+   "channels": [
+    "instagram",
+    "tiktok",
+    "pinterest"
+   ],
+   "instagram_caption": "5 order policies to write down before December gets busy. Decide them once, put them on your menu and order form, and you won't have to make them up at 10 PM in a DM:\n\n1. Deposit. How much you take to book an order, and that the order is confirmed only once it's paid.\n\n2. Order-by date. The last day you take Christmas orders. When it's full or past that date, it's closed.\n\n3. Pickup window. The days and hours people can collect, so nobody turns up while you're mid-batch.\n\n4. Late or missed pickups. How long you hold a box and what happens after that.\n\n5. Allergies. Ask on every order form, and be honest that everything is made in a home kitchen that also handles nuts, wheat, eggs and dairy, if it does.\n\nWhich of these do you still decide case by case? Tell us below.\n\nComment Baker for more helpful tips\n\n#homebakery #cookiebusiness #holidaycookies #bakingbusiness",
+   "tiktok_caption": "Deposit, order-by date, pickup window, late pickups, allergies: write them down. Comment Baker for tips #homebakery #bakingtok",
+   "pinterest": {
+    "title": "5 order policies every home bakery needs before the holidays",
+    "description": "Home bakery order policies for Christmas cookie orders: deposit, order-by date, pickup window, late or missed pickups and allergy questions. Put them on your cookie menu and order form before December gets busy.",
+    "link": "https://homebakerystudio.gumroad.com/l/home-bakery-launch-kit",
+    "board": "Bakery Menu & Order Form Ideas",
+    "board_service_id": "264727353035915494"
+   },
+   "kind": "value",
+   "product": "Home Bakery Launch Kit",
+   "product_url": "https://homebakerystudio.gumroad.com/l/home-bakery-launch-kit",
+   "clip_source": {
+    "type": "pexels",
+    "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5791991.mp4",
+    "pexels_id": 5791991,
+    "pexels_page": "https://www.pexels.com/video/christmas-cookies-and-decorations-5791991/",
+    "credit_name": "Leeloo The First",
+    "credit_url": "https://www.pexels.com/@leeloothefirst",
+    "duration": 26,
+    "face_check": "passed"
+   },
+   "music": {
+    "file": "magical-moment.mp3",
+    "title": "Magical moment",
+    "artist": "Michael Ramir C.",
+    "source": "Mixkit",
+    "licence": "Mixkit Stock Music Free License",
+    "start": 40.0,
+    "volume": 0.55
+   },
+   "slot": "2026-12-04T19:30",
+   "suggested_day": "Fri Dec 4"
+  },
+  {
+   "id": "cc-1204-pm-cheaper",
+   "status": "pending",
+   "preview_only": false,
+   "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-03/cc-1204-pm-cheaper.mp4",
+   "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-03/cc-1204-pm-cheaper.jpg",
+   "channels": [
+    "instagram",
+    "tiktok",
+    "pinterest"
+   ],
+   "instagram_caption": "\"Can you do it cheaper?\" It lands in every home baker's DMs in December. You don't have to argue, explain your whole recipe or drop your price. 4 calm replies you can copy:\n\n1. Hold the price, kindly. \"My prices cover ingredients, packaging and my time, so they're the same for everyone.\" One sentence, no apology.\n\n2. Offer a smaller size. \"I can do a half dozen instead, if that fits your budget better.\" Same price per cookie, smaller total.\n\n3. Offer a simpler version. \"Undecorated cookies take less time, so they cost less.\" Less work, lower price, fair for both of you.\n\n4. Let them go warmly. \"No problem at all. I hope you'll keep me in mind for another time.\" Some people come back, and the ones who don't were never going to be good orders.\n\nWhich reply would you actually send? Tell us below.\n\nComment Baker for more helpful tips\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
+   "tiktok_caption": "Hold the price, offer a smaller size or a simpler cookie, or let them go kindly. Comment Baker for tips #cookiepricing #homebakery",
+   "pinterest": {
+    "title": "Can you do it cheaper? 4 calm replies for home bakers",
+    "description": "How home bakers can answer price hagglers without lowering cookie prices: hold your price kindly, offer a smaller cookie box, offer a simpler undecorated version, or let them go warmly. Know your real cost per cookie with a cookie pricing calculator.",
+    "link": "https://homebakerystudio.gumroad.com/l/cookie-cake-pricing-calculator",
+    "board": "Cookie Pricing & Profit",
+    "board_service_id": "264727353035915489"
+   },
+   "kind": "value",
+   "product": "Cookie & Cake Pricing Calculator",
+   "product_url": "https://homebakerystudio.gumroad.com/l/cookie-cake-pricing-calculator",
+   "clip_source": {
+    "type": "pexels",
+    "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5703367.mp4",
+    "pexels_id": 5703367,
+    "pexels_page": "https://www.pexels.com/video/gingerbread-cookies-5703367/",
+    "credit_name": "KATRIN  BOLOVTSOVA",
+    "credit_url": "https://www.pexels.com/@ekaterina-bolovtsova",
+    "duration": 24,
+    "face_check": "passed"
+   },
+   "music": {
+    "file": "a-happy-child.mp3",
+    "title": "A Happy Child",
+    "artist": "Diego Nava",
+    "source": "Mixkit",
+    "licence": "Mixkit Stock Music Free License",
+    "start": 36.0,
+    "volume": 0.55
+   },
+   "slot": "2026-12-04T19:30",
+   "suggested_day": "Fri Dec 4"
+  }
+ ]
 }
