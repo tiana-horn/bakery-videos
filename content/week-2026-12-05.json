@@ -16,10 +16,11 @@
       "kind": "product",
       "mode": "line",
       "cta_group": "product",
-      "clip_query": "hands cutting butter on wooden board close up",
+      "clip_query": "mixing cookie dough in bowl",
       "clip_backup_queries": [
-        "hands adding butter to mixing bowl",
-        "hands cracking egg into bowl close up"
+        "cookie dough",
+        "baking cookies",
+        "butter cookies"
       ],
       "seconds": 7,
       "on_screen": "butter went up again.\ndid your prices?",
@@ -46,7 +47,8 @@
         "instagram",
         "tiktok",
         "pinterest"
-      ]
+      ],
+      "new_clip": true
     },
     {
       "id": "cc-1205-pm-dm-hours",
