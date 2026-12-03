@@ -1,7 +1,7 @@
 {
   "batch_id": "week-2026-12-06",
   "approval": "auto_owner_decision_2026-11-27",
-  "notes": "Content Creator run 2026-12-03: one new Reel for Sun Dec 6 7:30 PM ET (statement). Sun 9 AM is the already-made DM-hours Reel (moved from Sat 7:30 PM because the hidden-costs Reel took that slot). Idea-first plan v2: statements unchanged. Re-render 12-03: first clip (Laura James) showed a Santa-face cookie, rejected (owner rule: no Santa).",
+  "notes": "Content Creator run 2026-12-03: one new Reel for Sun Dec 6 7:30 PM ET (statement). Sun 9 AM is the already-made DM-hours Reel (moved from Sat 7:30 PM because the hidden-costs Reel took that slot). Idea-first plan v2: statements unchanged. Re-render 12-03: first clip (Laura James) showed a Santa-face cookie, rejected (owner rule: no Santa). Second clip (alleksana, pink ice-cream cookie sandwich) rejected: pink-heavy and near-duplicate of the Fri 12-04 clip.",
   "schedule": {
     "start": "2026-12-06",
     "times_et": [
@@ -15,12 +15,12 @@
       "kind": "value",
       "mode": "line",
       "cta_group": "statement",
-      "clip_query": "chocolate chip cookies cooling rack",
+      "clip_query": "taking cookies out of oven",
       "clip_backup_queries": [
-        "hands packing cookies box",
-        "cookie dough scoop",
         "cookies on baking tray",
-        "oatmeal cookies"
+        "cookie dough scoop",
+        "gingerbread cookies cutting",
+        "chocolate chip cookies"
       ],
       "seconds": 7,
       "on_screen": "the easiest order to get\nis the second one.",
