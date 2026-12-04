@@ -1,0 +1,53 @@
+{
+  "batch_id": "week-2026-12-07",
+  "approval": "auto_owner_decision_2026-11-27",
+  "notes": "Content Creator run 2026-12-04: Reels for Mon Dec 7 (09:00 and 19:30 ET). Idea-first plan v2: the AM tip is a numbered idea list (thank-you note ideas; Pinterest links the Launch Kit, which has the thank-you card template). PM is a statement. The 12:30 PM slot is IG/TikTok pull post #3 (Notion Kit carousel, not a video). Comment Report 12-03: one-word question before the tip CTA.",
+  "schedule": {"start": "2026-12-07", "times_et": ["09:00", "19:30"], "per_day": 2},
+  "posts": [
+    {
+      "id": "cc-1207-am-thank-you-notes",
+      "kind": "value",
+      "mode": "list",
+      "cta_group": "tip",
+      "clip_query": "hands tying ribbon on cookie box close up",
+      "clip_backup_queries": ["hands wrapping cookies gift", "hands packing cookies in box", "cookies in gift box ribbon"],
+      "seconds": 7,
+      "on_screen": "5 thank-you note ideas\nto tuck in every cookie box",
+      "pointer": "Read the caption ↓",
+      "caption": "5 thank-you note ideas to tuck into every cookie box. A small card costs pennies, takes seconds and is the part people remember after the cookies are gone:\n\n1. The simple thank-you. \"Thank you for ordering from my kitchen. I hope these make your week a little sweeter.\" Warm, short, done.\n\n2. The how-to-enjoy note. \"Best within 5 days. Keep them in an airtight tin, and warm the chocolate chip ones for 10 seconds.\" Helpful, and it shows you care how they taste at home.\n\n3. The reorder note. \"Loved these? My next menu opens in January. Message me to be first on the list.\" It plants the second order without a sales pitch.\n\n4. The handwritten line. Pre-print the card, then add one line by hand: their name, or \"enjoy the party!\" It takes 5 seconds and feels personal.\n\n5. The share-it note. \"If you post a photo, tag me so I can say thank you.\" Happy customers often share when you ask kindly.\n\nPick one, print a stack, and keep them by your boxes. Which one would you use first? Tell us below.\n\nComment Baker for more helpful tips",
+      "tiktok_caption": "Thank-you, how to enjoy, reorder, a handwritten line, share it. 5 note ideas. Comment Baker for tips",
+      "hashtags": ["homebakery", "cookiebusiness", "cookiepackaging", "bakingbusiness"],
+      "tiktok_hashtags": ["homebakery", "cookiebusiness"],
+      "product": "Home Bakery Launch Kit",
+      "product_url": "https://homebakerystudio.gumroad.com/l/home-bakery-launch-kit",
+      "pinterest_title": "5 thank-you note ideas to tuck into every cookie order",
+      "pinterest_description": "Thank-you card ideas for home bakers: a simple thank-you, how to store and enjoy the cookies, a reorder note for your next menu, one handwritten line, and a kind ask to share a photo. Easy cookie packaging and customer thank-you ideas for a small home bakery, with a ready-made thank-you card template in the Home Bakery Launch Kit.",
+      "pinterest_board": "Home Bakery Business Tips",
+      "slot": "2026-12-07T09:00",
+      "suggested_day": "Mon Dec 7",
+      "channels": ["instagram", "tiktok", "pinterest"],
+      "new_clip": true
+    },
+    {
+      "id": "cc-1207-pm-done-delivered",
+      "kind": "value",
+      "mode": "line",
+      "cta_group": "statement",
+      "clip_query": "hands placing cookies in box",
+      "clip_backup_queries": ["packing cookies into box", "cookies on cooling rack", "taking cookies out of oven"],
+      "seconds": 7,
+      "on_screen": "done and delivered\nbeats perfect and late.",
+      "caption": "In December it's easy to keep adding: one more flavor, one more layer of icing, one more custom design for one more customer. Each one feels small, and each one is the reason you're still piping at midnight and the pickup slot gets pushed.\n\nYour customers ordered cookies for a moment: a party, a teacher gift, Christmas morning. What they remember is that the box was ready when you said, the cookies were fresh and they tasted good. A slightly simpler design that's on time is a better product than a perfect one that's late. Keep this month's menu short, decide your designs before the orders open, and give yourself permission to finish.",
+      "tiktok_caption": "A simpler cookie on time beats a perfect one that's late. Keep December's menu short.",
+      "hashtags": ["homebakery", "cookiebusiness", "christmascookies", "bakingbusiness"],
+      "tiktok_hashtags": ["homebakery", "cookiebusiness", "bakingtok"],
+      "pinterest_title": "Home bakery tip: done and delivered beats perfect and late",
+      "pinterest_description": "Holiday baking tip for home bakers selling Christmas cookies: keep your December menu short, decide your cookie designs before orders open, and finish on time. Customers remember fresh cookies ready when promised more than one extra detail.",
+      "pinterest_board": "Bakery Organization & Planning",
+      "slot": "2026-12-07T19:30",
+      "suggested_day": "Mon Dec 7",
+      "channels": ["instagram", "tiktok", "pinterest"],
+      "new_clip": true
+    }
+  ]
+}
