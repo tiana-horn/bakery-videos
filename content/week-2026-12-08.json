@@ -1,7 +1,7 @@
 {
   "batch_id": "week-2026-12-08",
   "approval": "auto_owner_decision_2026-11-27",
-  "notes": "Content Creator run 2026-12-05: Reels for Tue Dec 8 (09:00 and 19:30 ET). Idea-first plan v2: the AM tip is a numbered idea list (teacher gift cookie ideas, unlinked). PM is a statement on pricing custom work. The 12:30 PM slot is a carousel (Christmas cookie box name ideas, Holiday Kit). Comment Report 12-04: one easy either/or question in the first line of the tip caption. Re-render 12-05: AM clip 1 (Cup of Couple, rainbow paper bag, not food) and PM clip 1 (Monstera Production flatlay with a Santa stocking) rejected by eye. PM icing searches had no unused clips left; switched to cookie-cutter searches.",
+  "notes": "Content Creator run 2026-12-05: Reels for Tue Dec 8 (09:00 and 19:30 ET). Idea-first plan v2: the AM tip is a numbered idea list (teacher gift cookie ideas, unlinked). PM is a statement on pricing custom work. The 12:30 PM slot is a carousel (Christmas cookie box name ideas, Holiday Kit). Comment Report 12-04: one easy either/or question in the first line of the tip caption. Re-render 12-05: AM clip 1 (Cup of Couple, rainbow paper bag, not food) and PM clip 1 (Monstera Production flatlay with a Santa stocking) rejected by eye. PM icing searches had no unused clips left; switched to cookie-cutter searches. Re-render 12-05 (3rd): AM clip 2 (Valentine BE MINE cookies, pink hearts) and PM clip 2 (baby-shower cookies, mint-heavy, sequin sign) rejected; added clip_avoid words.",
   "schedule": {
     "start": "2026-12-08",
     "times_et": [
@@ -16,11 +16,11 @@
       "kind": "value",
       "mode": "list",
       "cta_group": "tip",
-      "clip_query": "hands placing cookies in a box",
+      "clip_query": "gingerbread cookies on baking tray",
       "clip_backup_queries": [
-        "packing cookies into box hands",
-        "gingerbread cookies on tray hands",
-        "hands holding sugar cookie"
+        "christmas cookies on cooling rack",
+        "cookies in kraft box",
+        "stack of christmas cookies"
       ],
       "seconds": 7,
       "on_screen": "7 teacher gift cookie ideas\nto add to your December menu",
@@ -47,19 +47,34 @@
         "tiktok",
         "pinterest"
       ],
-      "new_clip": true
+      "new_clip": true,
+      "clip_avoid": [
+        "valentine",
+        "valentines",
+        "love",
+        "heart",
+        "hearts",
+        "baby",
+        "shower",
+        "santa",
+        "claus",
+        "mine",
+        "halloween",
+        "easter",
+        "rainbow",
+        "pink"
+      ]
     },
     {
       "id": "cc-1208-pm-custom-work",
       "kind": "value",
       "mode": "line",
       "cta_group": "statement",
-      "clip_query": "decorated sugar cookies",
+      "clip_query": "cutting out gingerbread cookies",
       "clip_backup_queries": [
-        "gingerbread cookies",
-        "christmas cookies",
-        "chocolate chip cookies",
-        "cookie dough"
+        "star shaped cookies",
+        "christmas sugar cookies tray",
+        "cookies with white icing"
       ],
       "seconds": 7,
       "on_screen": "custom work is extra work.\nprice it that way.",
@@ -86,7 +101,23 @@
         "tiktok",
         "pinterest"
       ],
-      "new_clip": true
+      "new_clip": true,
+      "clip_avoid": [
+        "valentine",
+        "valentines",
+        "love",
+        "heart",
+        "hearts",
+        "baby",
+        "shower",
+        "santa",
+        "claus",
+        "mine",
+        "halloween",
+        "easter",
+        "rainbow",
+        "pink"
+      ]
     }
   ]
 }
