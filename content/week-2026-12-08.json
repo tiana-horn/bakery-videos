@@ -1,0 +1,61 @@
+{
+  "batch_id": "week-2026-12-08",
+  "approval": "auto_owner_decision_2026-11-27",
+  "notes": "Content Creator run 2026-12-05: Reels for Tue Dec 8 (09:00 and 19:30 ET). Idea-first plan v2: the AM tip is a numbered idea list (teacher gift cookie ideas, unlinked). PM is a statement on pricing custom work. The 12:30 PM slot is a carousel (Christmas cookie box name ideas, Holiday Kit). Comment Report 12-04: one easy either/or question in the first line of the tip caption.",
+  "schedule": {
+    "start": "2026-12-08",
+    "times_et": ["09:00", "19:30"],
+    "per_day": 2
+  },
+  "posts": [
+    {
+      "id": "cc-1208-am-teacher-gifts",
+      "kind": "value",
+      "mode": "list",
+      "cta_group": "tip",
+      "clip_query": "hands wrapping cookies with ribbon",
+      "clip_backup_queries": [
+        "hands tying ribbon on gift box cookies",
+        "packing christmas cookies in box",
+        "hands holding cookie gift bag"
+      ],
+      "seconds": 7,
+      "on_screen": "7 teacher gift cookie ideas\nto add to your December menu",
+      "pointer": "Read the caption ↓",
+      "caption": "Mini box or cookie stack: which would you offer first? Teacher gifts are one of the easiest December orders to plan, because parents all need them in the same week. 7 ideas to add to your menu:\n\n1. The mini box. 4 to 6 cookies in a small window box. Small enough for a class gift budget, big enough to feel like a treat.\n\n2. The cookie stack. 3 cookies in a glassine sleeve with a ribbon. Your lowest-priced option, quick to pack in batches.\n\n3. The apple or star cookie. One simple shape with one icing colour, made in a batch of 24. It looks custom without being custom.\n\n4. The blank gift tag. Tie on a tag the child can sign. It costs pennies and parents love it.\n\n5. The class group order. One parent collects the money and you make one box per teacher, all picked up together. One order, several boxes.\n\n6. The cocoa pairing. Cookies with a sealed, store-bought cocoa packet. Check your state's cottage food rules before adding anything you didn't bake.\n\n7. The early cutoff. Close teacher gift orders the week before school breaks, so you are not baking them on the last night.\n\nPut 2 or 3 of these on your menu as a \"Teacher gifts\" section and post it this week.\n\nComment Baker for more helpful tips",
+      "tiktok_caption": "Mini box, cookie stack, star cookie, gift tag, group order. Teacher gift ideas. Comment Baker for tips",
+      "hashtags": ["teachergifts", "christmascookies", "homebakery", "cookiebusiness"],
+      "tiktok_hashtags": ["teachergifts", "homebakery"],
+      "pinterest_title": "7 teacher gift cookie ideas for your Christmas menu",
+      "pinterest_description": "Teacher gift cookie ideas for home bakers: a mini cookie box, a cookie stack in a glassine sleeve, simple apple or star sugar cookies, a blank gift tag to sign, class group orders, a cocoa pairing and an early order cutoff. Easy Christmas cookie gift ideas to add to your holiday cookie menu.",
+      "pinterest_board": "Holiday Cookie Boxes",
+      "slot": "2026-12-08T09:00",
+      "suggested_day": "Tue Dec 8",
+      "channels": ["instagram", "tiktok", "pinterest"]
+    },
+    {
+      "id": "cc-1208-pm-custom-work",
+      "kind": "value",
+      "mode": "line",
+      "cta_group": "statement",
+      "clip_query": "piping icing on cookies close up",
+      "clip_backup_queries": [
+        "decorating sugar cookies icing hands",
+        "royal icing cookie decorating",
+        "hands decorating christmas cookies"
+      ],
+      "seconds": 7,
+      "on_screen": "custom work is extra work.\nprice it that way.",
+      "caption": "\"Can you put their name on each one?\" \"Can you match the party colours?\" \"Can you do one with a reindeer?\" Every custom request sounds small in a message. At the counter it means a new icing colour mixed, a second piping bag, a test cookie, and often twice the decorating time of your regular menu.\n\nIf custom cookies cost the same as your regular ones, you are doing the extra work for free. Decide your custom add-ons before the requests arrive: a set amount per cookie for names or lettering, a set amount for a new colour, a minimum order for custom designs. Write it on your menu so you're not deciding in the DMs. Customers who want custom expect to pay for it, and the ones who don't will happily order from the menu.",
+      "tiktok_caption": "Names, new colours, special designs: each one takes extra time. Set your custom add-on prices first.",
+      "hashtags": ["cookiepricing", "homebakery", "decoratedcookies", "cookiebusiness"],
+      "tiktok_hashtags": ["cookiepricing", "homebakery", "bakingtok"],
+      "pinterest_title": "Home bakery pricing tip: custom cookies are extra work, so price them that way",
+      "pinterest_description": "Custom cookie pricing tip for home bakers: names, lettering, new icing colours and special designs take extra time. Set custom add-on prices per cookie and a minimum for custom orders before the requests arrive, and put them on your menu.",
+      "pinterest_board": "Cookie Pricing & Profit",
+      "slot": "2026-12-08T19:30",
+      "suggested_day": "Tue Dec 8",
+      "channels": ["instagram", "tiktok", "pinterest"]
+    }
+  ]
+}
