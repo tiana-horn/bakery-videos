@@ -54,11 +54,12 @@
       "kind": "value",
       "mode": "line",
       "cta_group": "statement",
-      "clip_query": "cutting cookie dough with cookie cutter",
+      "clip_query": "decorated sugar cookies",
       "clip_backup_queries": [
-        "rolling cookie dough hands",
-        "cookie dough shapes on baking tray",
-        "baking cookies close up hands"
+        "gingerbread cookies",
+        "christmas cookies",
+        "chocolate chip cookies",
+        "cookie dough"
       ],
       "seconds": 7,
       "on_screen": "custom work is extra work.\nprice it that way.",
