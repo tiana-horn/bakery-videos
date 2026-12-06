@@ -1,7 +1,7 @@
 {
   "batch_id": "week-2026-12-09",
   "approval": "auto_owner_decision_2026-11-27",
-  "notes": "Content Creator run 2026-12-06: Reels for Wed Dec 9 (09:00 and 19:30 ET). AM tip = numbered idea list (quick Christmas cookie ideas for last-minute orders, unlinked), caption opens with an easy either/or question (Comment Report 12-05). PM statement on cookie photos. 12:30 PM slot = IG/TikTok pull #4 carousel (Calculator). Re-render 12-06: AM clip 1 (ROMAN ODINTSOV croissant with pink flowers, not cookies) and PM clip 1 (Pavel Danilyuk bowl with pink heart marshmallows) rejected by eye; new searches and clip_avoid words. Re-render 12-06 (2nd): AM clip 2 (Esra Afşar chocolate fondue with banana, not cookies, possible printed box top-left) rejected; PM clip 2 KATRIN BOLOVTSOVA gingerbread-house cake 5703371 kept (checked by eye).",
+  "notes": "Content Creator run 2026-12-06: Reels for Wed Dec 9 (09:00 and 19:30 ET). AM tip = numbered idea list (quick Christmas cookie ideas for last-minute orders, unlinked), caption opens with an easy either/or question (Comment Report 12-05). PM statement on cookie photos. 12:30 PM slot = IG/TikTok pull #4 carousel (Calculator). Re-render 12-06: AM clip 1 (ROMAN ODINTSOV croissant with pink flowers, not cookies) and PM clip 1 (Pavel Danilyuk bowl with pink heart marshmallows) rejected by eye; new searches and clip_avoid words. Re-render 12-06 (2nd): AM clip 2 (Esra Afşar chocolate fondue with banana, not cookies, possible printed box top-left) rejected; PM clip 2 KATRIN BOLOVTSOVA gingerbread-house cake 5703371 kept (checked by eye). Re-render 12-06 (3rd): AM clip 3 (Thanaa Rabbaa bread buns, black gloves, red rose) rejected, not cookies.",
   "schedule": {
     "start": "2026-12-09",
     "times_et": [
@@ -16,11 +16,11 @@
       "kind": "value",
       "mode": "list",
       "cta_group": "tip",
-      "clip_query": "cookie dough balls on baking tray",
+      "clip_query": "sprinkles on sugar cookies",
       "clip_backup_queries": [
-        "sugar cookies on baking sheet",
-        "shortbread cookies close up",
-        "chocolate dipped cookies"
+        "taking cookies out of oven",
+        "christmas cookies baking tray",
+        "cookies cooling on rack"
       ],
       "seconds": 7,
       "on_screen": "6 quick Christmas cookie ideas\nfor last-minute orders",
@@ -74,7 +74,13 @@
         "pastry",
         "fondue",
         "banana",
-        "fruit"
+        "fruit",
+        "bread",
+        "bun",
+        "buns",
+        "rose",
+        "roses",
+        "dough balls"
       ]
     },
     {
