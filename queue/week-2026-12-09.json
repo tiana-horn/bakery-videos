@@ -1,0 +1,97 @@
+{
+  "batch_id": "week-2026-12-09",
+  "created": "2026-12-06T10:29:55",
+  "approval": "auto_owner_decision_2026-11-27",
+  "posts": [
+    {
+      "id": "cc-1209-am-quick-cookies",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-09/cc-1209-am-quick-cookies.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-09/cc-1209-am-quick-cookies.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Slice-and-bake or sheet-pan bars: which would you add first? The last two weeks before Christmas bring the \"are you still taking orders?\" messages. These 6 cookies bake fast, skip the icing that needs a night to dry, and still look like a gift:\n\n1. Slice-and-bake shortbread. Make the dough logs now, wrap and freeze them, then slice and bake the day you need them. Roll the logs in coarse sugar for a sparkly edge.\n\n2. Sheet-pan cookie bars. One pan, one bake, cut into 24 squares. Brown butter blondies or chocolate chip bars stack neatly in a box.\n\n3. One dough, three finishes. Bake one plain sugar cookie dough, then finish thirds with sprinkles, a chocolate dip and powdered sugar. Three \"flavors\" from one batch.\n\n4. Jam thumbprints. The jam is the decoration, and there is no icing to wait for.\n\n5. Chocolate-dipped edges. Dip half of each cookie in melted chocolate instead of piping a design. It sets in under an hour in a cool room.\n\n6. Crinkle cookies. Roll the dough balls in powdered sugar and the oven does the decorating.\n\nPut 2 or 3 of these in one \"last-minute box\" with one size and one price, and open it only when your main orders are done.\n\nComment Baker for more helpful tips\n\n🎥 Video: ROMAN ODINTSOV on Pexels\n\n#christmascookies #homebakery #cookiebusiness #holidaybaking",
+      "tiktok_caption": "Slice-and-bake, bars, one dough three finishes, thumbprints, dipped edges, crinkles. Comment Baker for tips #christmascookies #homebakery",
+      "pinterest": {
+        "title": "6 quick Christmas cookie ideas for last-minute orders",
+        "description": "Quick Christmas cookie ideas for home bakers taking last-minute holiday orders: slice-and-bake shortbread from frozen dough logs, sheet-pan cookie bars, one sugar cookie dough with three finishes, jam thumbprints, chocolate-dipped cookies and crinkle cookies. Fast holiday cookies with no icing to dry.\nVideo: ROMAN ODINTSOV on Pexels",
+        "link": null,
+        "board": "Holiday Cookie Boxes",
+        "board_service_id": "264727353035915500"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6535269.mp4",
+        "pexels_id": 6535269,
+        "pexels_page": "https://www.pexels.com/video/hands-opening-croissant-for-filling-6535269/",
+        "credit_name": "ROMAN ODINTSOV",
+        "credit_url": "https://www.pexels.com/@roman-odintsov",
+        "duration": 11,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "a-very-happy-christmas.mp3",
+        "title": "A Very Happy Christmas",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 50.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-09T09:00",
+      "suggested_day": "Wed Dec 9"
+    },
+    {
+      "id": "cc-1209-pm-photo-window",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-09/cc-1209-pm-photo-window.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-09/cc-1209-pm-photo-window.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Before anyone tastes your cookies, they see them on a small screen while scrolling past a hundred other things. That photo is doing the job a bakery window does on a busy street: it decides whether someone stops. A dark kitchen photo with a cluttered counter can make great cookies look ordinary, and that isn't fair to your baking.\n\nYou don't need a fancy camera. Take your photos near a window in daylight, turn off the kitchen lights so the colour stays true, and put the cookies on a plain board, plate or sheet of parchment. Take one photo from straight above and one close-up where you can see the texture. Wipe the crumbs, leave one cookie broken open if the inside is the best part, and use the same spot every time so your feed looks like one shop.\n\n🎥 Video: Pavel Danilyuk on Pexels\n\n#homebakery #cookiebusiness #foodphotography #bakingbusiness",
+      "tiktok_caption": "Daylight, a plain background, one close-up. Your photo sells the cookie before anyone tastes it. #homebakery #cookiebusiness #bakingtok",
+      "pinterest": {
+        "title": "Home bakery tip: your cookie photo is your shop window",
+        "description": "Cookie photography tips for home bakers: shoot near a window in daylight, turn off the kitchen lights, use a plain board or parchment, take one overhead photo and one close-up of the texture, and shoot in the same spot every time. Simple food photo ideas that help a small home bakery sell more cookies online.\nVideo: Pavel Danilyuk on Pexels",
+        "link": null,
+        "board": "Home Bakery Business Tips",
+        "board_service_id": "264727353035915484"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6570512.mp4",
+        "pexels_id": 6570512,
+        "pexels_page": "https://www.pexels.com/video/a-plate-of-cookies-and-cups-of-tea-6570512/",
+        "credit_name": "Pavel Danilyuk",
+        "credit_url": "https://www.pexels.com/@pavel-danilyuk",
+        "duration": 10,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "just-keep-walking.mp3",
+        "title": "Just Keep Walking",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 52.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-09T19:30",
+      "suggested_day": "Wed Dec 9"
+    }
+  ]
+}
