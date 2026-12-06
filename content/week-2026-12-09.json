@@ -1,0 +1,123 @@
+{
+  "batch_id": "week-2026-12-09",
+  "approval": "auto_owner_decision_2026-11-27",
+  "notes": "Content Creator run 2026-12-06: Reels for Wed Dec 9 (09:00 and 19:30 ET). AM tip = numbered idea list (quick Christmas cookie ideas for last-minute orders, unlinked), caption opens with an easy either/or question (Comment Report 12-05). PM statement on cookie photos. 12:30 PM slot = IG/TikTok pull #4 carousel (Calculator).",
+  "schedule": {
+    "start": "2026-12-09",
+    "times_et": [
+      "09:00",
+      "19:30"
+    ],
+    "per_day": 2
+  },
+  "posts": [
+    {
+      "id": "cc-1209-am-quick-cookies",
+      "kind": "value",
+      "mode": "list",
+      "cta_group": "tip",
+      "clip_query": "slicing cookie dough log",
+      "clip_backup_queries": [
+        "rolling cookie dough",
+        "cookies on baking sheet",
+        "powdered sugar cookies"
+      ],
+      "seconds": 7,
+      "on_screen": "6 quick Christmas cookie ideas\nfor last-minute orders",
+      "pointer": "Read the caption ↓",
+      "caption": "Slice-and-bake or sheet-pan bars: which would you add first? The last two weeks before Christmas bring the \"are you still taking orders?\" messages. These 6 cookies bake fast, skip the icing that needs a night to dry, and still look like a gift:\n\n1. Slice-and-bake shortbread. Make the dough logs now, wrap and freeze them, then slice and bake the day you need them. Roll the logs in coarse sugar for a sparkly edge.\n\n2. Sheet-pan cookie bars. One pan, one bake, cut into 24 squares. Brown butter blondies or chocolate chip bars stack neatly in a box.\n\n3. One dough, three finishes. Bake one plain sugar cookie dough, then finish thirds with sprinkles, a chocolate dip and powdered sugar. Three \"flavors\" from one batch.\n\n4. Jam thumbprints. The jam is the decoration, and there is no icing to wait for.\n\n5. Chocolate-dipped edges. Dip half of each cookie in melted chocolate instead of piping a design. It sets in under an hour in a cool room.\n\n6. Crinkle cookies. Roll the dough balls in powdered sugar and the oven does the decorating.\n\nPut 2 or 3 of these in one \"last-minute box\" with one size and one price, and open it only when your main orders are done.\n\nComment Baker for more helpful tips",
+      "tiktok_caption": "Slice-and-bake, bars, one dough three finishes, thumbprints, dipped edges, crinkles. Comment Baker for tips",
+      "hashtags": [
+        "christmascookies",
+        "homebakery",
+        "cookiebusiness",
+        "holidaybaking"
+      ],
+      "tiktok_hashtags": [
+        "christmascookies",
+        "homebakery"
+      ],
+      "pinterest_title": "6 quick Christmas cookie ideas for last-minute orders",
+      "pinterest_description": "Quick Christmas cookie ideas for home bakers taking last-minute holiday orders: slice-and-bake shortbread from frozen dough logs, sheet-pan cookie bars, one sugar cookie dough with three finishes, jam thumbprints, chocolate-dipped cookies and crinkle cookies. Fast holiday cookies with no icing to dry.",
+      "pinterest_board": "Holiday Cookie Boxes",
+      "slot": "2026-12-09T09:00",
+      "suggested_day": "Wed Dec 9",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "new_clip": true,
+      "clip_avoid": [
+        "valentine",
+        "valentines",
+        "love",
+        "heart",
+        "hearts",
+        "baby",
+        "shower",
+        "santa",
+        "claus",
+        "mine",
+        "halloween",
+        "easter",
+        "rainbow",
+        "pink"
+      ]
+    },
+    {
+      "id": "cc-1209-pm-photo-window",
+      "kind": "value",
+      "mode": "line",
+      "cta_group": "statement",
+      "clip_query": "cookies on plate window light",
+      "clip_backup_queries": [
+        "arranging cookies on plate",
+        "decorated cookies close up",
+        "placing cookies on tray"
+      ],
+      "seconds": 7,
+      "on_screen": "your cookie photo\nis your shop window.",
+      "caption": "Before anyone tastes your cookies, they see them on a small screen while scrolling past a hundred other things. That photo is doing the job a bakery window does on a busy street: it decides whether someone stops. A dark kitchen photo with a cluttered counter can make great cookies look ordinary, and that isn't fair to your baking.\n\nYou don't need a fancy camera. Take your photos near a window in daylight, turn off the kitchen lights so the colour stays true, and put the cookies on a plain board, plate or sheet of parchment. Take one photo from straight above and one close-up where you can see the texture. Wipe the crumbs, leave one cookie broken open if the inside is the best part, and use the same spot every time so your feed looks like one shop.",
+      "tiktok_caption": "Daylight, a plain background, one close-up. Your photo sells the cookie before anyone tastes it.",
+      "hashtags": [
+        "homebakery",
+        "cookiebusiness",
+        "foodphotography",
+        "bakingbusiness"
+      ],
+      "tiktok_hashtags": [
+        "homebakery",
+        "cookiebusiness",
+        "bakingtok"
+      ],
+      "pinterest_title": "Home bakery tip: your cookie photo is your shop window",
+      "pinterest_description": "Cookie photography tips for home bakers: shoot near a window in daylight, turn off the kitchen lights, use a plain board or parchment, take one overhead photo and one close-up of the texture, and shoot in the same spot every time. Simple food photo ideas that help a small home bakery sell more cookies online.",
+      "pinterest_board": "Home Bakery Business Tips",
+      "slot": "2026-12-09T19:30",
+      "suggested_day": "Wed Dec 9",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "new_clip": true,
+      "clip_avoid": [
+        "valentine",
+        "valentines",
+        "love",
+        "heart",
+        "hearts",
+        "baby",
+        "shower",
+        "santa",
+        "claus",
+        "mine",
+        "halloween",
+        "easter",
+        "rainbow",
+        "pink"
+      ]
+    }
+  ]
+}
