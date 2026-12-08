@@ -1,7 +1,7 @@
 {
   "batch_id": "week-2026-12-10",
   "approval": "auto_owner_decision_2026-11-27",
-  "notes": "Content Creator run 2026-12-08: Reels for Thu Dec 10 and Fri Dec 11 (09:00 and 19:30 ET). Hook-first (Manual 12-06): payoff as plain text from second 0, hands already moving. Thu AM tip = 6 neighbor Christmas cookie gift ideas; Thu PM statement = New Year start (one menu, one price list); Fri AM tip = home bakery name ideas (New Year, New Bakery from Dec 10); Fri PM statement = selling out fast is a price signal (Comment Report 12-07: pricing/hidden-cost topics drew the first comment). Tip captions open with an easy either/or question (Weekly Content Review 12-06 #4). Run 2: Thu PM searches changed (no unused clip for the kneading searches).",
+  "notes": "Content Creator run 2026-12-08: Reels for Thu Dec 10 and Fri Dec 11 (09:00 and 19:30 ET). Hook-first (Manual 12-06): payoff as plain text from second 0, hands already moving. Thu AM tip = 6 neighbor Christmas cookie gift ideas; Thu PM statement = New Year start (one menu, one price list); Fri AM tip = home bakery name ideas (New Year, New Bakery from Dec 10); Fri PM statement = selling out fast is a price signal (Comment Report 12-07: pricing/hidden-cost topics drew the first comment). Tip captions open with an easy either/or question (Weekly Content Review 12-06 #4). Run 2: Thu PM searches changed (no unused clip for the kneading searches). Re-render 12-08 (run 3): rejected by eye: Thu AM olia danilevich 6148843 (gift wrapping, not food, \"2021\" sign), Thu PM 36026838 (mug cakes on a stove, not cookies), Fri AM Angela Roma 7316099 (empty shopping bags on pink). Fri PM Olena Bohovyk donut 11190032 kept (hands and food, no faces).",
   "schedule": {
     "start": "2026-12-10",
     "times_et": [
@@ -16,11 +16,11 @@
       "kind": "value",
       "mode": "list",
       "cta_group": "tip",
-      "clip_query": "wrapping cookies in cellophane bag",
+      "clip_query": "gingerbread cookies decorating",
       "clip_backup_queries": [
-        "tying ribbon on cookie box",
-        "putting cookies in box",
-        "christmas cookies packing"
+        "christmas cookies on plate",
+        "putting cookies on plate",
+        "sugar cookies sprinkles"
       ],
       "seconds": 7,
       "on_screen": "6 neighbor gift cookie ideas\nthat sell in December",
@@ -66,25 +66,31 @@
         "menorah",
         "jewish",
         "dreidel",
+        "pizza",
         "flower",
         "flowers",
-        "coffee",
-        "tea",
-        "bread",
-        "pizza"
-      ]
+        "gift",
+        "gifts",
+        "present",
+        "presents",
+        "wrapping",
+        "bag",
+        "bags",
+        "paper",
+        "coffee"
+      ],
+      "new_clip": true
     },
     {
       "id": "cc-1210-pm-one-menu",
       "kind": "value",
       "mode": "line",
       "cta_group": "statement",
-      "clip_query": "placing cookies on baking sheet",
+      "clip_query": "cutting cookie dough with cutter",
       "clip_backup_queries": [
         "cookie cutter dough",
-        "christmas cookies baking",
-        "sugar cookies on tray",
-        "chocolate chip cookies baking"
+        "baking christmas cookies",
+        "cookies on baking tray"
       ],
       "seconds": 7,
       "on_screen": "You don't need a perfect plan\nto start a home bakery.\nYou need one menu.",
@@ -129,19 +135,32 @@
         "menorah",
         "jewish",
         "dreidel",
-        "pizza"
-      ]
+        "pizza",
+        "flower",
+        "flowers",
+        "coffee",
+        "cake",
+        "cakes",
+        "cup",
+        "cups",
+        "mug",
+        "stove",
+        "pan",
+        "bread",
+        "tea"
+      ],
+      "new_clip": true
     },
     {
       "id": "cc-1211-am-bakery-names",
       "kind": "value",
       "mode": "list",
       "cta_group": "tip",
-      "clip_query": "putting cookies in paper bag",
+      "clip_query": "decorating cookies with icing",
       "clip_backup_queries": [
-        "cookies in kraft box",
-        "hands placing cookies in box",
-        "packing baked cookies"
+        "gingerbread cookies close up",
+        "chocolate chip cookies",
+        "cookies on cooling rack"
       ],
       "seconds": 7,
       "on_screen": "7 home bakery name ideas\n(and how to pick one)",
@@ -187,17 +206,19 @@
         "menorah",
         "jewish",
         "dreidel",
+        "pizza",
         "flower",
         "flowers",
+        "bag",
+        "bags",
+        "shopping",
+        "paper",
+        "gift",
+        "present",
         "coffee",
-        "pizza",
-        "bread",
-        "bun",
-        "buns",
-        "starbucks",
-        "logo",
-        "brand"
-      ]
+        "tea"
+      ],
+      "new_clip": true
     },
     {
       "id": "cc-1211-pm-sold-out",
@@ -259,7 +280,8 @@
         "tea",
         "milk",
         "pizza"
-      ]
+      ],
+      "new_clip": false
     }
   ]
 }
