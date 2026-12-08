@@ -1,7 +1,7 @@
 {
   "batch_id": "week-2026-12-10",
   "approval": "auto_owner_decision_2026-11-27",
-  "notes": "Content Creator run 2026-12-08: Reels for Thu Dec 10 and Fri Dec 11 (09:00 and 19:30 ET). Hook-first (Manual 12-06): payoff as plain text from second 0, hands already moving. Thu AM tip = 6 neighbor Christmas cookie gift ideas; Thu PM statement = New Year start (one menu, one price list); Fri AM tip = home bakery name ideas (New Year, New Bakery from Dec 10); Fri PM statement = selling out fast is a price signal (Comment Report 12-07: pricing/hidden-cost topics drew the first comment). Tip captions open with an easy either/or question (Weekly Content Review 12-06 #4). Run 2: Thu PM searches changed (no unused clip for the kneading searches). Re-render 12-08 (run 3): rejected by eye: Thu AM olia danilevich 6148843 (gift wrapping, not food, \"2021\" sign), Thu PM 36026838 (mug cakes on a stove, not cookies), Fri AM Angela Roma 7316099 (empty shopping bags on pink). Fri PM Olena Bohovyk donut 11190032 kept (hands and food, no faces).",
+  "notes": "Content Creator run 2026-12-08: Reels for Thu Dec 10 and Fri Dec 11 (09:00 and 19:30 ET). Hook-first (Manual 12-06): payoff as plain text from second 0, hands already moving. Thu AM tip = 6 neighbor Christmas cookie gift ideas; Thu PM statement = New Year start (one menu, one price list); Fri AM tip = home bakery name ideas (New Year, New Bakery from Dec 10); Fri PM statement = selling out fast is a price signal (Comment Report 12-07: pricing/hidden-cost topics drew the first comment). Tip captions open with an easy either/or question (Weekly Content Review 12-06 #4). Run 2: Thu PM searches changed (no unused clip for the kneading searches). Re-render 12-08 (run 3): rejected by eye: Thu AM olia danilevich 6148843 (gift wrapping, not food, \"2021\" sign), Thu PM 36026838 (mug cakes on a stove, not cookies), Fri AM Angela Roma 7316099 (empty shopping bags on pink). Fri PM Olena Bohovyk donut 11190032 kept (hands and food, no faces). Run 4: Thu PM searches widened (no unused faceless clip for cookie-cutter searches).",
   "schedule": {
     "start": "2026-12-10",
     "times_et": [
@@ -20,7 +20,9 @@
       "clip_backup_queries": [
         "christmas cookies on plate",
         "putting cookies on plate",
-        "sugar cookies sprinkles"
+        "sugar cookies sprinkles",
+        "cookies on plate",
+        "christmas baking"
       ],
       "seconds": 7,
       "on_screen": "6 neighbor gift cookie ideas\nthat sell in December",
@@ -86,11 +88,13 @@
       "kind": "value",
       "mode": "line",
       "cta_group": "statement",
-      "clip_query": "cutting cookie dough with cutter",
+      "clip_query": "pouring flour into bowl",
       "clip_backup_queries": [
-        "cookie cutter dough",
-        "baking christmas cookies",
-        "cookies on baking tray"
+        "cracking egg into bowl",
+        "whisking batter",
+        "melting chocolate",
+        "sifting flour",
+        "measuring sugar"
       ],
       "seconds": 7,
       "on_screen": "You don't need a perfect plan\nto start a home bakery.\nYou need one menu.",
@@ -139,10 +143,6 @@
         "flower",
         "flowers",
         "coffee",
-        "cake",
-        "cakes",
-        "cup",
-        "cups",
         "mug",
         "stove",
         "pan",
@@ -160,7 +160,11 @@
       "clip_backup_queries": [
         "gingerbread cookies close up",
         "chocolate chip cookies",
-        "cookies on cooling rack"
+        "cookies on cooling rack",
+        "cutting brownies",
+        "sugar cookies",
+        "icing cookies close up",
+        "chocolate cookies"
       ],
       "seconds": 7,
       "on_screen": "7 home bakery name ideas\n(and how to pick one)",
