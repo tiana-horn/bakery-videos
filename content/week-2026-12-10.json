@@ -1,8 +1,15 @@
 {
   "batch_id": "week-2026-12-10",
   "approval": "auto_owner_decision_2026-11-27",
-  "notes": "Content Creator run 2026-12-08: Reels for Thu Dec 10 and Fri Dec 11 (09:00 and 19:30 ET). Hook-first (Manual 12-06): payoff as plain text from second 0, hands already moving. Thu AM tip = 6 neighbor Christmas cookie gift ideas; Thu PM statement = New Year start (one menu, one price list); Fri AM tip = home bakery name ideas (New Year, New Bakery from Dec 10); Fri PM statement = selling out fast is a price signal (Comment Report 12-07: pricing/hidden-cost topics drew the first comment). Tip captions open with an easy either/or question (Weekly Content Review 12-06 #4).",
-  "schedule": {"start": "2026-12-10", "times_et": ["09:00", "19:30"], "per_day": 2},
+  "notes": "Content Creator run 2026-12-08: Reels for Thu Dec 10 and Fri Dec 11 (09:00 and 19:30 ET). Hook-first (Manual 12-06): payoff as plain text from second 0, hands already moving. Thu AM tip = 6 neighbor Christmas cookie gift ideas; Thu PM statement = New Year start (one menu, one price list); Fri AM tip = home bakery name ideas (New Year, New Bakery from Dec 10); Fri PM statement = selling out fast is a price signal (Comment Report 12-07: pricing/hidden-cost topics drew the first comment). Tip captions open with an easy either/or question (Weekly Content Review 12-06 #4). Run 2: Thu PM searches changed (no unused clip for the kneading searches).",
+  "schedule": {
+    "start": "2026-12-10",
+    "times_et": [
+      "09:00",
+      "19:30"
+    ],
+    "per_day": 2
+  },
   "posts": [
     {
       "id": "cc-1210-am-neighbor-gifts",
@@ -10,42 +17,120 @@
       "mode": "list",
       "cta_group": "tip",
       "clip_query": "wrapping cookies in cellophane bag",
-      "clip_backup_queries": ["tying ribbon on cookie box", "putting cookies in box", "christmas cookies packing"],
+      "clip_backup_queries": [
+        "tying ribbon on cookie box",
+        "putting cookies in box",
+        "christmas cookies packing"
+      ],
       "seconds": 7,
       "on_screen": "6 neighbor gift cookie ideas\nthat sell in December",
       "pointer": "Read the caption ↓",
       "caption": "Plate or bag: which would your neighbors like more? Neighbor gifts are bought in bulk, by people who need 5 or 10 of the same small thing in the same week. That makes them one of the easiest December orders to plan:\n\n1. The plate of six. Six cookies on a paper plate, wrapped in cellophane with a ribbon. The classic, and quick to pack in a line.\n\n2. The doorstep bag. Three cookies in a clear bag with a tag that says \"from your neighbors at number 12\". The customer writes the number, you supply the tag.\n\n3. The 5-pack deal. One price for five identical bags, so one order covers the whole street.\n\n4. The cookie and cocoa pair. Two cookies tied to a sealed, store-bought cocoa packet. Check your state's cottage food rules before adding anything you didn't bake.\n\n5. The \"bake at home\" log. A wrapped log of your frozen dough with a baking card, so the neighbor gets warm cookies on their own schedule.\n\n6. The early pickup. Neighbor gifts go out the week before Christmas, so offer a pickup day before your busiest weekend.\n\nPut one or two of these on your menu under \"Neighbor gifts\" with a set price per pack.\n\nComment Baker for more helpful tips",
       "tiktok_caption": "Plate of six, doorstep bag, 5-pack, cocoa pair, dough log, early pickup. Comment Baker for tips",
-      "hashtags": ["christmascookies", "homebakery", "cookiebusiness", "neighborgifts"],
-      "tiktok_hashtags": ["christmascookies", "homebakery"],
+      "hashtags": [
+        "christmascookies",
+        "homebakery",
+        "cookiebusiness",
+        "neighborgifts"
+      ],
+      "tiktok_hashtags": [
+        "christmascookies",
+        "homebakery"
+      ],
       "pinterest_title": "Neighbor Christmas Cookie Gifts: 6 Easy Ideas to Sell",
       "pinterest_description": "Neighbor Christmas cookie gift ideas for home bakers: a wrapped plate of six, a doorstep cookie bag with a tag, a 5-pack price for the whole street, cookies with a cocoa packet, a frozen cookie dough log to bake at home, and an early pickup day before Christmas. Easy holiday cookie gifts to add to your menu.",
       "pinterest_board": "Holiday Cookie Boxes",
       "slot": "2026-12-10T09:00",
       "suggested_day": "Thu Dec 10",
-      "channels": ["instagram", "tiktok", "pinterest"],
-      "clip_avoid": ["valentine","valentines","love","heart","hearts","baby","shower","santa","claus","mine","halloween","easter","rainbow","pink","hanukkah","menorah","jewish","dreidel","flower","flowers","coffee","tea","bread","pizza"]
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "clip_avoid": [
+        "valentine",
+        "valentines",
+        "love",
+        "heart",
+        "hearts",
+        "baby",
+        "shower",
+        "santa",
+        "claus",
+        "mine",
+        "halloween",
+        "easter",
+        "rainbow",
+        "pink",
+        "hanukkah",
+        "menorah",
+        "jewish",
+        "dreidel",
+        "flower",
+        "flowers",
+        "coffee",
+        "tea",
+        "bread",
+        "pizza"
+      ]
     },
     {
       "id": "cc-1210-pm-one-menu",
       "kind": "value",
       "mode": "line",
       "cta_group": "statement",
-      "clip_query": "hands kneading cookie dough",
-      "clip_backup_queries": ["rolling out cookie dough", "cutting cookies with cookie cutter", "hands mixing dough in bowl"],
+      "clip_query": "placing cookies on baking sheet",
+      "clip_backup_queries": [
+        "cookie cutter dough",
+        "christmas cookies baking",
+        "sugar cookies on tray",
+        "chocolate chip cookies baking"
+      ],
       "seconds": 7,
       "on_screen": "You don't need a perfect plan\nto start a home bakery.\nYou need one menu.",
       "caption": "A lot of home bakers spend January planning: the logo, the name, the website, the perfect product list. Then February arrives and nothing has been sold, because the plan kept growing and the first order never had a date.\n\nThe bakeries that get going usually start much smaller. One short menu with three things you already bake well, one price list you can say out loud, one way to take orders, and one pickup day. Everything else (the logo, the packaging, the website) gets better once real customers tell you what they actually want. If 2027 is the year you start, pick your three items this week and write down a price for each. Check your state's cottage food rules before your first sale.",
       "tiktok_caption": "Three items, one price list, one pickup day. Start there and improve as you go.",
-      "hashtags": ["homebakery", "startahomebakery", "cottagefood", "bakingbusiness"],
-      "tiktok_hashtags": ["homebakery", "bakingtok"],
+      "hashtags": [
+        "homebakery",
+        "startahomebakery",
+        "cottagefood",
+        "bakingbusiness"
+      ],
+      "tiktok_hashtags": [
+        "homebakery",
+        "bakingtok"
+      ],
       "pinterest_title": "How to Start a Home Bakery in 2027: Start With One Menu",
       "pinterest_description": "How to start a home bakery in 2027 without overplanning: begin with one short menu of three items you already bake well, one price list, one way to take orders and one pickup day, then improve the logo, packaging and website once real customers order. Check your state's cottage food rules first.",
       "pinterest_board": "Bakery Organization & Planning",
       "slot": "2026-12-10T19:30",
       "suggested_day": "Thu Dec 10",
-      "channels": ["instagram", "tiktok", "pinterest"],
-      "clip_avoid": ["valentine","valentines","love","heart","hearts","baby","shower","santa","claus","mine","halloween","easter","rainbow","pink","hanukkah","menorah","jewish","dreidel","flower","flowers","pizza","bread","bun","buns","pasta","dumpling","dumplings"]
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "clip_avoid": [
+        "valentine",
+        "valentines",
+        "love",
+        "heart",
+        "hearts",
+        "baby",
+        "shower",
+        "santa",
+        "claus",
+        "mine",
+        "halloween",
+        "easter",
+        "rainbow",
+        "pink",
+        "hanukkah",
+        "menorah",
+        "jewish",
+        "dreidel",
+        "pizza"
+      ]
     },
     {
       "id": "cc-1211-am-bakery-names",
@@ -53,21 +138,66 @@
       "mode": "list",
       "cta_group": "tip",
       "clip_query": "putting cookies in paper bag",
-      "clip_backup_queries": ["cookies in kraft box", "hands placing cookies in box", "packing baked cookies"],
+      "clip_backup_queries": [
+        "cookies in kraft box",
+        "hands placing cookies in box",
+        "packing baked cookies"
+      ],
       "seconds": 7,
       "on_screen": "7 home bakery name ideas\n(and how to pick one)",
       "pointer": "Read the caption ↓",
       "caption": "Your own name or your signature bake: which would you lead with? If 2027 is the year you open your home bakery, the name is one of the first things you'll need for your menu, your labels and your social accounts. 7 ways bakers find theirs:\n\n1. Your street or town. \"Maple Lane Cookies\" tells locals you're nearby.\n\n2. Your signature bake. Lead with the thing people already ask you for: \"The Brown Butter Cookie Co.\"\n\n3. A family word. A nickname, a grandmother's saying, a kitchen joke your family uses.\n\n4. Your first name plus what you bake. Simple, personal, and easy to say: \"Jess Bakes Cookies\". (Skip it if you'd rather stay private.)\n\n5. A baking word. Crumb, Batch, Proof, Sprinkle, Rolling Pin.\n\n6. A time or a moment. \"Saturday Batch\", \"After School Cookies\", \"The Sunday Box\".\n\n7. An ingredient you love. Brown sugar, honey, cardamom, vanilla bean.\n\nThen test it: say it out loud, spell it for a friend over the phone, check the social handle is free, and look it up with your state's business name search before you print anything.\n\nComment Baker for more helpful tips",
       "tiktok_caption": "Your street, your signature bake, a family word, a baking word, an ingredient. Comment Baker for tips",
-      "hashtags": ["homebakery", "bakerynames", "startahomebakery", "cookiebusiness"],
-      "tiktok_hashtags": ["homebakery", "bakingtok"],
+      "hashtags": [
+        "homebakery",
+        "bakerynames",
+        "startahomebakery",
+        "cookiebusiness"
+      ],
+      "tiktok_hashtags": [
+        "homebakery",
+        "bakingtok"
+      ],
       "pinterest_title": "Bakery Name Ideas: 7 Ways to Name Your Home Bakery",
       "pinterest_description": "Bakery name ideas for a new home bakery: use your street or town, your signature bake, a family word, your first name plus what you bake, a baking word, a time or moment, or an ingredient you love. Then say it out loud, check the social handle and search your state's business name list before printing labels.",
       "pinterest_board": "Home Bakery Business Tips",
       "slot": "2026-12-11T09:00",
       "suggested_day": "Fri Dec 11",
-      "channels": ["instagram", "tiktok", "pinterest"],
-      "clip_avoid": ["valentine","valentines","love","heart","hearts","baby","shower","santa","claus","mine","halloween","easter","rainbow","pink","hanukkah","menorah","jewish","dreidel","flower","flowers","coffee","pizza","bread","bun","buns","starbucks","logo","brand"]
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "clip_avoid": [
+        "valentine",
+        "valentines",
+        "love",
+        "heart",
+        "hearts",
+        "baby",
+        "shower",
+        "santa",
+        "claus",
+        "mine",
+        "halloween",
+        "easter",
+        "rainbow",
+        "pink",
+        "hanukkah",
+        "menorah",
+        "jewish",
+        "dreidel",
+        "flower",
+        "flowers",
+        "coffee",
+        "pizza",
+        "bread",
+        "bun",
+        "buns",
+        "starbucks",
+        "logo",
+        "brand"
+      ]
     },
     {
       "id": "cc-1211-pm-sold-out",
@@ -75,20 +205,61 @@
       "mode": "line",
       "cta_group": "statement",
       "clip_query": "taking cookie from plate",
-      "clip_backup_queries": ["hand picking up cookie", "cookies on wooden board close up", "chocolate chip cookies plate"],
+      "clip_backup_queries": [
+        "hand picking up cookie",
+        "cookies on wooden board close up",
+        "chocolate chip cookies plate"
+      ],
       "seconds": 7,
       "on_screen": "Sold out in an hour?\nThat's not only a win.\nIt's a price signal.",
       "caption": "Selling out fast feels like proof you're doing everything right, and partly it is: people want what you bake. But if every drop or holiday menu is gone within the hour and you're still tired and barely covering costs, the market is telling you something else too. Demand is higher than your price.\n\nYou don't have to jump your prices overnight. Try a small step on your next menu: add a little to your most popular item, or offer a smaller number of boxes at the same price, and watch what happens. If it still sells out, you have room. Count your time and packaging in the cost before you decide, and give regular customers a heads-up before the new menu goes out.",
       "tiktok_caption": "If it's gone in an hour every time, demand is higher than your price. Try a small step up.",
-      "hashtags": ["cookiepricing", "homebakery", "cookiebusiness", "bakingbusiness"],
-      "tiktok_hashtags": ["cookiepricing", "homebakery"],
+      "hashtags": [
+        "cookiepricing",
+        "homebakery",
+        "cookiebusiness",
+        "bakingbusiness"
+      ],
+      "tiktok_hashtags": [
+        "cookiepricing",
+        "homebakery"
+      ],
       "pinterest_title": "Bakery Pricing Tip: Selling Out Fast Is a Price Signal",
       "pinterest_description": "Cookie pricing tip for home bakers: if every cookie drop or holiday menu sells out within the hour, demand is higher than your price. Raise your bakery prices in small steps, count your time and packaging in your costs, and tell regular customers before a price increase.",
       "pinterest_board": "Cookie Pricing & Profit",
       "slot": "2026-12-11T19:30",
       "suggested_day": "Fri Dec 11",
-      "channels": ["instagram", "tiktok", "pinterest"],
-      "clip_avoid": ["valentine","valentines","love","heart","hearts","baby","shower","santa","claus","mine","halloween","easter","rainbow","pink","hanukkah","menorah","jewish","dreidel","flower","flowers","coffee","tea","milk","pizza"]
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "clip_avoid": [
+        "valentine",
+        "valentines",
+        "love",
+        "heart",
+        "hearts",
+        "baby",
+        "shower",
+        "santa",
+        "claus",
+        "mine",
+        "halloween",
+        "easter",
+        "rainbow",
+        "pink",
+        "hanukkah",
+        "menorah",
+        "jewish",
+        "dreidel",
+        "flower",
+        "flowers",
+        "coffee",
+        "tea",
+        "milk",
+        "pizza"
+      ]
     }
   ]
 }
