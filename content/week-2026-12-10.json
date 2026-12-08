@@ -1,7 +1,7 @@
 {
   "batch_id": "week-2026-12-10",
   "approval": "auto_owner_decision_2026-11-27",
-  "notes": "Content Creator run 2026-12-08: Reels for Thu Dec 10 and Fri Dec 11 (09:00 and 19:30 ET). Hook-first (Manual 12-06): payoff as plain text from second 0, hands already moving. Thu AM tip = 6 neighbor Christmas cookie gift ideas; Thu PM statement = New Year start (one menu, one price list); Fri AM tip = home bakery name ideas (New Year, New Bakery from Dec 10); Fri PM statement = selling out fast is a price signal (Comment Report 12-07: pricing/hidden-cost topics drew the first comment). Tip captions open with an easy either/or question (Weekly Content Review 12-06 #4). Run 2: Thu PM searches changed (no unused clip for the kneading searches). Re-render 12-08 (run 3): rejected by eye: Thu AM olia danilevich 6148843 (gift wrapping, not food, \"2021\" sign), Thu PM 36026838 (mug cakes on a stove, not cookies), Fri AM Angela Roma 7316099 (empty shopping bags on pink). Fri PM Olena Bohovyk donut 11190032 kept (hands and food, no faces). Run 4: Thu PM searches widened (no unused faceless clip for cookie-cutter searches).",
+  "notes": "Content Creator run 2026-12-08: Reels for Thu Dec 10 and Fri Dec 11 (09:00 and 19:30 ET). Hook-first (Manual 12-06): payoff as plain text from second 0, hands already moving. Thu AM tip = 6 neighbor Christmas cookie gift ideas; Thu PM statement = New Year start (one menu, one price list); Fri AM tip = home bakery name ideas (New Year, New Bakery from Dec 10); Fri PM statement = selling out fast is a price signal (Comment Report 12-07: pricing/hidden-cost topics drew the first comment). Tip captions open with an easy either/or question (Weekly Content Review 12-06 #4). Run 2: Thu PM searches changed (no unused clip for the kneading searches). Re-render 12-08 (run 3): rejected by eye: Thu AM olia danilevich 6148843 (gift wrapping, not food, \"2021\" sign), Thu PM 36026838 (mug cakes on a stove, not cookies), Fri AM Angela Roma 7316099 (empty shopping bags on pink). Fri PM Olena Bohovyk donut 11190032 kept (hands and food, no faces). Run 4: Thu PM searches widened (no unused faceless clip for cookie-cutter searches). Run 5 (last try this run): Thu AM Monstera Production 7141724 (green pancakes) and Fri AM cottonbro 6654033 (cutting leather) rejected; Thu PM cottonbro 3704773 (flour into batter, hands only) kept.",
   "schedule": {
     "start": "2026-12-10",
     "times_et": [
@@ -16,13 +16,12 @@
       "kind": "value",
       "mode": "list",
       "cta_group": "tip",
-      "clip_query": "gingerbread cookies decorating",
+      "clip_query": "christmas cookies",
       "clip_backup_queries": [
-        "christmas cookies on plate",
-        "putting cookies on plate",
-        "sugar cookies sprinkles",
-        "cookies on plate",
-        "christmas baking"
+        "holiday cookies plate",
+        "decorated christmas cookies",
+        "cookies with powdered sugar",
+        "gingerbread"
       ],
       "seconds": 7,
       "on_screen": "6 neighbor gift cookie ideas\nthat sell in December",
@@ -79,7 +78,19 @@
         "bag",
         "bags",
         "paper",
-        "coffee"
+        "coffee",
+        "pancake",
+        "pancakes",
+        "green",
+        "matcha",
+        "leather",
+        "craft",
+        "sewing",
+        "fabric",
+        "donut",
+        "donuts",
+        "doughnut",
+        "strawberry"
       ],
       "new_clip": true
     },
@@ -149,22 +160,20 @@
         "bread",
         "tea"
       ],
-      "new_clip": true
+      "new_clip": false
     },
     {
       "id": "cc-1211-am-bakery-names",
       "kind": "value",
       "mode": "list",
       "cta_group": "tip",
-      "clip_query": "decorating cookies with icing",
+      "clip_query": "chocolate chip cookies",
       "clip_backup_queries": [
-        "gingerbread cookies close up",
-        "chocolate chip cookies",
-        "cookies on cooling rack",
-        "cutting brownies",
-        "sugar cookies",
-        "icing cookies close up",
-        "chocolate cookies"
+        "cookies on table",
+        "homemade cookies",
+        "cookie close up",
+        "oatmeal cookies",
+        "shortbread"
       ],
       "seconds": 7,
       "on_screen": "7 home bakery name ideas\n(and how to pick one)",
@@ -220,7 +229,19 @@
         "gift",
         "present",
         "coffee",
-        "tea"
+        "tea",
+        "pancake",
+        "pancakes",
+        "green",
+        "matcha",
+        "leather",
+        "craft",
+        "sewing",
+        "fabric",
+        "donut",
+        "donuts",
+        "doughnut",
+        "strawberry"
       ],
       "new_clip": true
     },
