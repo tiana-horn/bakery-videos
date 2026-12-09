@@ -1,7 +1,7 @@
 {
   "batch_id": "week-2026-12-11",
   "approval": "auto_owner_decision_2026-11-27",
-  "notes": "Content Creator run 2026-12-09: Fri Dec 11 19:30 (gap left when the sold-out Reel moved to Wed) and Sat Dec 12 09:00 + 19:30. Hook-first; non-cookie-cutter clip searches (pouring, melting, dusting) because cookie searches are running dry. Fri PM statement = don't test new recipes in Christmas week (seasonal do-this-now); Sat AM tip = 6 last-minute no-chill Christmas cookies (the unused quick-cookies topic); Sat PM statement = regulars pay for time (pricing/cost pain points drew the only comment).",
+  "notes": "Content Creator run 2026-12-09: Fri Dec 11 19:30 (gap left when the sold-out Reel moved to Wed) and Sat Dec 12 09:00 + 19:30. Hook-first; non-cookie-cutter clip searches (pouring, melting, dusting) because cookie searches are running dry. Fri PM statement = don't test new recipes in Christmas week (seasonal do-this-now); Sat AM tip = 6 last-minute no-chill Christmas cookies (the unused quick-cookies topic); Sat PM statement = regulars pay for time (pricing/cost pain points drew the only comment). Run 2 (12-09): rejected by eye Sat AM Micheile Henderson 7119139 (apple-rose pastries, pink flowers, no hands) and Sat PM 30285241 (milk splash, no hands); Fri PM ROMAN ODINTSOV 6092573 kept (hand pouring melted chocolate, no face).",
   "schedule": {
     "start": "2026-12-11",
     "times_et": [
@@ -84,25 +84,32 @@
         "donut",
         "donuts",
         "doughnut",
-        "strawberry"
+        "strawberry",
+        "rose",
+        "roses",
+        "apple",
+        "milk",
+        "splash",
+        "peony",
+        "peonies"
       ],
       "channels": [
         "instagram",
         "tiktok",
         "pinterest"
       ],
-      "new_clip": true
+      "new_clip": false
     },
     {
       "id": "cc-1212-am-no-chill",
       "mode": "list",
       "cta_group": "tip",
-      "clip_query": "powdered sugar dusting cookies",
+      "clip_query": "scooping cookie dough",
       "clip_backup_queries": [
-        "sugar cookies with sprinkles",
-        "thumbprint cookies jam",
-        "cutting cookie bars",
-        "cookies on baking tray"
+        "rolling dough balls in sugar",
+        "cookie dough on baking tray hands",
+        "placing cookies on baking sheet",
+        "thumbprint cookies"
       ],
       "on_screen": "6 last-minute Christmas cookies\nthat need no chilling",
       "pointer": "Read the caption ↓",
@@ -167,7 +174,14 @@
         "donut",
         "donuts",
         "doughnut",
-        "strawberry"
+        "strawberry",
+        "rose",
+        "roses",
+        "apple",
+        "milk",
+        "splash",
+        "peony",
+        "peonies"
       ],
       "channels": [
         "instagram",
@@ -180,12 +194,12 @@
       "id": "cc-1212-pm-regulars",
       "mode": "line",
       "cta_group": "statement",
-      "clip_query": "breaking cookie in half",
+      "clip_query": "hands putting cookies in box",
       "clip_backup_queries": [
-        "hand picking up cookie",
-        "cookie dipped in milk",
-        "cookies cooling on rack",
-        "chocolate chip cookies close up"
+        "hand breaking cookie",
+        "chocolate chip cookie broken in half",
+        "hand taking cookie from tray",
+        "cookies on cooling rack hands"
       ],
       "on_screen": "Your regulars aren't paying\nfor cookies.\nThey're paying for an evening\nthey didn't have to bake.",
       "caption": "It's easy to price your cookies against the grocery store, because that's what flour, butter and sugar cost there. But your regular customers aren't comparing you with a bag of supermarket cookies. They're comparing you with spending their own Saturday night creaming butter, washing trays and still ending up with a plate that doesn't look like yours.\n\nThat's what they pay for: the time back, the sure result, the box that's ready to give. When you price only the ingredients, you give that part away for free. Count your hours, your packaging and your card fees in every price, and say the total with confidence. The people who order from you every month already know what it's worth.",
@@ -249,7 +263,14 @@
         "donut",
         "donuts",
         "doughnut",
-        "strawberry"
+        "strawberry",
+        "rose",
+        "roses",
+        "apple",
+        "milk",
+        "splash",
+        "peony",
+        "peonies"
       ],
       "channels": [
         "instagram",
