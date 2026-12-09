@@ -5,7 +5,7 @@
   "posts": [
     {
       "id": "cc-1211-pm-test-recipe",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-11/cc-1211-pm-test-recipe.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-11/cc-1211-pm-test-recipe.jpg",
@@ -46,11 +46,12 @@
         "volume": 0.55
       },
       "slot": "2026-12-11T19:30",
-      "suggested_day": "Fri Dec 11"
+      "suggested_day": "Fri Dec 11",
+      "approved_at": "2026-12-09T10:37:58"
     },
     {
       "id": "cc-1212-am-no-chill",
-      "status": "pending",
+      "status": "rejected",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-11/cc-1212-am-no-chill.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-11/cc-1212-am-no-chill.jpg",
@@ -91,11 +92,13 @@
         "volume": 0.55
       },
       "slot": "2026-12-12T09:00",
-      "suggested_day": "Sat Dec 12"
+      "suggested_day": "Sat Dec 12",
+      "rejected_at": "2026-12-09T10:37:58",
+      "note": ""
     },
     {
       "id": "cc-1212-pm-regulars",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-11/cc-1212-pm-regulars.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-11/cc-1212-pm-regulars.jpg",
@@ -136,7 +139,8 @@
         "volume": 0.55
       },
       "slot": "2026-12-12T19:30",
-      "suggested_day": "Sat Dec 12"
+      "suggested_day": "Sat Dec 12",
+      "approved_at": "2026-12-09T10:37:58"
     }
   ]
 }
