@@ -5,7 +5,7 @@
   "posts": [
     {
       "id": "cc-1212-am-no-chill",
-      "status": "pending",
+      "status": "rejected",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-13/cc-1212-am-no-chill.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-13/cc-1212-am-no-chill.jpg",
@@ -46,11 +46,13 @@
         "volume": 0.55
       },
       "slot": "2026-12-12T09:00",
-      "suggested_day": "Sat Dec 12"
+      "suggested_day": "Sat Dec 12",
+      "rejected_at": "2026-12-10T10:42:34",
+      "note": ""
     },
     {
       "id": "cc-1213-am-december-numbers",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-13/cc-1213-am-december-numbers.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-13/cc-1213-am-december-numbers.jpg",
@@ -91,11 +93,12 @@
         "volume": 0.55
       },
       "slot": "2026-12-13T09:00",
-      "suggested_day": "Sun Dec 13"
+      "suggested_day": "Sun Dec 13",
+      "approved_at": "2026-12-10T10:42:34"
     },
     {
       "id": "cc-1213-pm-friends-price",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-13/cc-1213-pm-friends-price.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-13/cc-1213-pm-friends-price.jpg",
@@ -136,7 +139,8 @@
         "volume": 0.55
       },
       "slot": "2026-12-13T19:30",
-      "suggested_day": "Sun Dec 13"
+      "suggested_day": "Sun Dec 13",
+      "approved_at": "2026-12-10T10:42:34"
     }
   ]
 }

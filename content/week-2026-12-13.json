@@ -1,7 +1,7 @@
 {
  "batch_id": "week-2026-12-13",
  "approval": "auto_owner_decision_2026-11-27",
- "notes": "Content Creator run 2026-12-10: Sat Dec 12 09:00 no-chill Reel re-made with new non-cookie-dough searches (3rd attempt), plus Sun Dec 13 09:00 (tip: 6 numbers to write down before December ends; pricing/cost follow-up per Comment Report) and 19:30 (statement: friends-and-family price is still a discount). Run 1 (12-10) rejected by eye: 6216462 (bacon in a frying pan), 41259327 (oil in a frying pan), 34164461 (green cake, person's torso). Run 2: new cookie/brownie searches, frying/meat words avoided. Run 2: no unused faceless clip for cookie searches (no-chill). Run 3 (last for this run): broad hands-only baking actions.",
+ "notes": "Content Creator run 2026-12-10: Sat Dec 12 09:00 no-chill Reel re-made with new non-cookie-dough searches (3rd attempt), plus Sun Dec 13 09:00 (tip: 6 numbers to write down before December ends; pricing/cost follow-up per Comment Report) and 19:30 (statement: friends-and-family price is still a discount). Run 1 (12-10) rejected by eye: 6216462 (bacon in a frying pan), 41259327 (oil in a frying pan), 34164461 (green cake, person's torso). Run 2: new cookie/brownie searches, frying/meat words avoided. Run 2: no unused faceless clip for cookie searches (no-chill). Run 3 (last for this run): broad hands-only baking actions. Run 3 result: Sun AM (Masha Glazova 6269001, cocoa powder in a bowl) and Sun PM (Evgenij Mikhailov 34228463, gloved hand pouring chocolate) approved by eye. Sat AM rejected again (9095572: cupcakes on purple, no hands, empty first frame). cc-1212-am-no-chill dropped after 4 runs; topic stays free.",
  "schedule": {
   "start": "2026-12-12",
   "times_et": [
@@ -115,7 +115,7 @@
     "tiktok",
     "pinterest"
    ],
-   "new_clip": true
+   "new_clip": false
   },
   {
    "id": "cc-1213-pm-friends-price",
@@ -220,7 +220,7 @@
     "tiktok",
     "pinterest"
    ],
-   "new_clip": true
+   "new_clip": false
   },
   {
    "id": "cc-1212-am-no-chill",
