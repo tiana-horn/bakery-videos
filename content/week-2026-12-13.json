@@ -1,7 +1,7 @@
 {
  "batch_id": "week-2026-12-13",
  "approval": "auto_owner_decision_2026-11-27",
- "notes": "Content Creator run 2026-12-10: Sat Dec 12 09:00 no-chill Reel re-made with new non-cookie-dough searches (3rd attempt), plus Sun Dec 13 09:00 (tip: 6 numbers to write down before December ends; pricing/cost follow-up per Comment Report) and 19:30 (statement: friends-and-family price is still a discount). Run 1 (12-10) rejected by eye: 6216462 (bacon in a frying pan), 41259327 (oil in a frying pan), 34164461 (green cake, person's torso). Run 2: new cookie/brownie searches, frying/meat words avoided.",
+ "notes": "Content Creator run 2026-12-10: Sat Dec 12 09:00 no-chill Reel re-made with new non-cookie-dough searches (3rd attempt), plus Sun Dec 13 09:00 (tip: 6 numbers to write down before December ends; pricing/cost follow-up per Comment Report) and 19:30 (statement: friends-and-family price is still a discount). Run 1 (12-10) rejected by eye: 6216462 (bacon in a frying pan), 41259327 (oil in a frying pan), 34164461 (green cake, person's torso). Run 2: new cookie/brownie searches, frying/meat words avoided. Run 2: no unused faceless clip for cookie searches (no-chill). Run 3 (last for this run): broad hands-only baking actions.",
  "schedule": {
   "start": "2026-12-12",
   "times_et": [
@@ -15,12 +15,12 @@
    "id": "cc-1212-am-no-chill",
    "mode": "list",
    "cta_group": "tip",
-   "clip_query": "chocolate chip cookies on baking tray",
+   "clip_query": "sprinkles on frosting",
    "clip_backup_queries": [
-    "cookie scoop dough",
-    "sugar cookies baking sheet",
-    "powdered sugar cookies",
-    "cookies coming out of oven"
+    "decorating cupcakes hands",
+    "piping frosting",
+    "sprinkling sugar on dough",
+    "dusting cocoa powder"
    ],
    "on_screen": "6 last-minute Christmas cookies\nthat need no chilling",
    "pointer": "Read the caption ↓",
@@ -120,12 +120,13 @@
    "id": "cc-1213-am-december-numbers",
    "mode": "list",
    "cta_group": "tip",
-   "clip_query": "cookies on cooling rack",
+   "clip_query": "whisking eggs in bowl",
    "clip_backup_queries": [
-    "hand taking cookie from plate",
-    "stack of cookies",
-    "cookies in a box",
-    "icing sugar cookies"
+    "mixing batter with spatula",
+    "pouring batter into pan",
+    "stirring melted chocolate",
+    "cracking eggs into bowl",
+    "rolling pin dough"
    ],
    "on_screen": "6 numbers to write down\nbefore December ends",
    "pointer": "Read the caption ↓",
@@ -225,12 +226,13 @@
    "id": "cc-1213-pm-friends-price",
    "mode": "line",
    "cta_group": "statement",
-   "clip_query": "brownie squares",
+   "clip_query": "cutting cake slice",
    "clip_backup_queries": [
-    "cutting brownies with knife",
-    "chocolate cookie broken in half",
-    "hand holding chocolate chip cookie",
-    "chocolate dessert drizzle"
+    "slicing bread loaf",
+    "spreading butter on bread",
+    "pouring chocolate sauce",
+    "drizzling honey",
+    "cutting pie"
    ],
    "on_screen": "A friends-and-family price\nis still a discount",
    "caption": "Almost every home baker starts by selling to friends, family and coworkers, and almost every one of them knocks something off \"because it's them\". It feels generous, and it is. But the flour, the butter, the box, the ribbon and your Saturday cost exactly the same whether the box goes to a stranger or your cousin. A lower price doesn't make the order cheaper to make. It just means you pay the difference.\n\nYou can still be generous on purpose. Pick one thing: an extra cookie in the box, a free gift tag, or one discount you decide in advance and write down. Then charge everyone the same menu price, so your first customers become your first real customers, and your prices don't have to jump later.",
