@@ -1,0 +1,142 @@
+{
+  "batch_id": "week-2026-12-14",
+  "created": "2026-12-11T10:31:00",
+  "approval": "auto_owner_decision_2026-11-27",
+  "posts": [
+    {
+      "id": "cc-1212-am-set-out-tonight",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-14/cc-1212-am-set-out-tonight.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-14/cc-1212-am-set-out-tonight.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Night before or morning of: when do you get your bake day ready? On a big order day, the first hour usually goes on hunting for things. Set these out tonight and you start baking, not searching:\n\n1. Butter weighed. Weigh and cube it tonight, keep it in the fridge, and take it out when your recipe says.\n\n2. Trays lined. Parchment or mats on every tray you'll use, stacked by the oven.\n\n3. Dry ingredients measured. Flour, sugar and leaveners for each batch in their own labelled bowl or bag.\n\n4. Boxes folded. Fold and line the boxes for tomorrow's orders and stack them in pickup order.\n\n5. The order list printed. Every order, flavour, quantity and pickup time on one page, with allergy notes circled.\n\nTen minutes tonight saves the frantic hour tomorrow, and nothing gets missed when the doorbell rings.\n\nComment Baker for more helpful tips\n\n🎥 Video: Havvanur Akın on Pexels\n\n#christmascookies #homebakery #cookiebusiness #holidaybaking",
+      "tiktok_caption": "Butter weighed, trays lined, dry mix measured, boxes folded, order list printed. Comment Baker for tips #homebakery #christmascookies",
+      "pinterest": {
+        "title": "Bake Day Prep: 5 Things to Set Out the Night Before a Big Order",
+        "description": "Bake day prep for home bakers with big Christmas cookie orders: weigh and cube the butter, line every tray, measure dry ingredients per batch, fold and line the boxes in pickup order, and print one order list with allergy notes circled. Ten minutes the night before saves the first hour of bake day.\nVideo: Havvanur Akın on Pexels",
+        "link": null,
+        "board": "Home Bakery Business Tips",
+        "board_service_id": "264727353035915484"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_39488665.mp4",
+        "pexels_id": 39488665,
+        "pexels_page": "https://www.pexels.com/video/rustic-homemade-baking-dough-preparation-39488665/",
+        "credit_name": "Havvanur Akın",
+        "credit_url": "https://www.pexels.com/@vaaridat",
+        "duration": 12,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "walking-in-the-park.mp3",
+        "title": "Walking in the Park",
+        "artist": "Diego Nava",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 51.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-12T09:00",
+      "suggested_day": "Sat Dec 12"
+    },
+    {
+      "id": "cc-1214-am-orders-full",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-14/cc-1214-am-orders-full.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-14/cc-1214-am-orders-full.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Waitlist or next date: which would you offer first? When your Christmas orders are full, the post you write next decides whether those late messages turn into January customers or just go quiet. Five lines to include:\n\n1. Thank you. One short, warm line for everyone who ordered.\n\n2. Orders are closed for Christmas. Say it plainly, near the top, so nobody has to message to ask.\n\n3. What's still open. A waitlist for cancellations, or a small batch on one set day, only if you truly have room.\n\n4. When you open again. A date, or \"early January\". The people who missed out are your first January orders.\n\n5. Pickup reminders. If orders are still going out, repeat the pickup days and times for those customers.\n\nPin it to the top of your page and save it as a reply you can paste into DMs.\n\nComment Baker for more helpful tips\n\n🎥 Video: Jakub Zerdzicki on Pexels\n\n#christmascookies #homebakery #cookiebusiness #bakingbusiness",
+      "tiktok_caption": "Thank you, orders closed, waitlist, when you reopen, pickup reminders. Comment Baker for tips #homebakery #christmascookies",
+      "pinterest": {
+        "title": "Christmas Cookie Orders Full? 5 Lines for Your Orders Closed Post",
+        "description": "Christmas cookie orders full? What to post when your holiday orders are closed: a thank you, orders closed for Christmas, a waitlist or one small batch day if you have room, when you open again in January, and pickup reminders. Home bakery message ideas for the last weeks before Christmas.\nVideo: Jakub Zerdzicki on Pexels",
+        "link": null,
+        "board": "Home Bakery Business Tips",
+        "board_service_id": "264727353035915484"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_34616248.mp4",
+        "pexels_id": 34616248,
+        "pexels_page": "https://www.pexels.com/video/efficient-workspace-writing-with-pen-and-notebook-34616248/",
+        "credit_name": "Jakub Zerdzicki",
+        "credit_url": "https://www.pexels.com/@jakubzerdzicki",
+        "duration": 15,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "just-keep-walking.mp3",
+        "title": "Just Keep Walking",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 52.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-14T09:00",
+      "suggested_day": "Mon Dec 14"
+    },
+    {
+      "id": "cc-1214-pm-rush-order",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-14/cc-1214-pm-rush-order.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-14/cc-1214-pm-rush-order.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "The week before Christmas, the messages change: \"Any chance you could do two dozen by Thursday?\" It's flattering, and it's tempting to say yes at your usual price. But a squeezed-in order isn't the same order. It means another shopping trip, a later night, a batch moved, and sometimes a box bought at full price because your bulk order is already used up.\n\nYou're allowed to price that. A rush fee, a short last-minute menu, or a kind \"I'm full, but I open again in January\" are all fair answers. What you're really deciding is whether that evening is worth it to you, and your price should say so.\n\n🎥 Video: Smitha Nittur on Pexels\n\n#cookiepricing #homebakery #christmascookies #cookiebusiness",
+      "tiktok_caption": "A squeezed-in order costs more to make. A rush fee is fair. #cookiepricing #homebakery\n🎥 Video: Smitha Nittur on Pexels",
+      "pinterest": {
+        "title": "Last Minute Cookie Orders: How to Price a Rush Order",
+        "description": "How to price last minute Christmas cookie orders: a squeezed-in order costs more to make, with extra shopping, a later night and packaging bought at full price. Home bakers can add a rush fee, offer a short last-minute menu or say they're full until January.\nVideo: Smitha Nittur on Pexels",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_39512244.mp4",
+        "pexels_id": 39512244,
+        "pexels_page": "https://www.pexels.com/video/chocolatier-pouring-chocolate-on-ice-cream-39512244/",
+        "credit_name": "Smitha Nittur",
+        "credit_url": "https://www.pexels.com/@smithanittur",
+        "duration": 10,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "a-happy-child.mp3",
+        "title": "A Happy Child",
+        "artist": "Diego Nava",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 36.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-14T19:30",
+      "suggested_day": "Mon Dec 14"
+    }
+  ]
+}
