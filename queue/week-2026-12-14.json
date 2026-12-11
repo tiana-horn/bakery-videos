@@ -97,7 +97,7 @@
     },
     {
       "id": "cc-1214-pm-rush-order",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-14/cc-1214-pm-rush-order.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-14/cc-1214-pm-rush-order.jpg",
@@ -138,7 +138,8 @@
         "volume": 0.55
       },
       "slot": "2026-12-14T19:30",
-      "suggested_day": "Mon Dec 14"
+      "suggested_day": "Mon Dec 14",
+      "approved_at": "2026-12-11T10:36:42"
     }
   ]
 }

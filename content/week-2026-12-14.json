@@ -1,7 +1,7 @@
 {
  "batch_id": "week-2026-12-14",
  "approval": "auto_owner_decision_2026-11-27",
- "notes": "Content Creator run 2026-12-11: Sat Dec 12 09:00 replacement tip Reel (bake-day prep; the no-chill topic moved to a Mon photo pin) and Mon Dec 14 09:00 tip (orders closed post) + 19:30 statement (rush order). Clip searches avoid cookie-specific actions (Pexels supply exhausted) and the clip_avoid words. Run 1 (12-11): Sat AM (Havvanur Akın 39488665, hands filling dough) and Mon AM (Jakub Zerdzicki 34616248, hand writing in a notebook) approved by eye; Mon PM rejected (39512244: chef jacket with a shop logo, torso) -> new_clip.",
+ "notes": "Content Creator run 2026-12-11: Sat Dec 12 09:00 replacement tip Reel (bake-day prep; the no-chill topic moved to a Mon photo pin) and Mon Dec 14 09:00 tip (orders closed post) + 19:30 statement (rush order). Clip searches avoid cookie-specific actions (Pexels supply exhausted) and the clip_avoid words. Run 1 (12-11): Sat AM (Havvanur Akın 39488665, hands filling dough) and Mon AM (Jakub Zerdzicki 34616248, hand writing in a notebook) approved by eye; Mon PM rejected (39512244: chef jacket with a shop logo, torso) -> new_clip. Run 2: Mon PM (Click In Awe 40993452, hands rolling dough fast) approved by eye.",
  "schedule": {
   "start": "2026-12-12",
   "times_et": [
@@ -230,7 +230,7 @@
     "tiktok",
     "pinterest"
    ],
-   "new_clip": true,
+   "new_clip": false,
    "clip_avoid": [
     "apple",
     "baby",
