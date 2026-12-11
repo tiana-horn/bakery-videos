@@ -1,7 +1,7 @@
 {
  "batch_id": "week-2026-12-14",
  "approval": "auto_owner_decision_2026-11-27",
- "notes": "Content Creator run 2026-12-11: Sat Dec 12 09:00 replacement tip Reel (bake-day prep; the no-chill topic moved to a Mon photo pin) and Mon Dec 14 09:00 tip (orders closed post) + 19:30 statement (rush order). Clip searches avoid cookie-specific actions (Pexels supply exhausted) and the clip_avoid words.",
+ "notes": "Content Creator run 2026-12-11: Sat Dec 12 09:00 replacement tip Reel (bake-day prep; the no-chill topic moved to a Mon photo pin) and Mon Dec 14 09:00 tip (orders closed post) + 19:30 statement (rush order). Clip searches avoid cookie-specific actions (Pexels supply exhausted) and the clip_avoid words. Run 1 (12-11): Sat AM (Havvanur Akın 39488665, hands filling dough) and Mon AM (Jakub Zerdzicki 34616248, hand writing in a notebook) approved by eye; Mon PM rejected (39512244: chef jacket with a shop logo, torso) -> new_clip.",
  "schedule": {
   "start": "2026-12-12",
   "times_et": [
@@ -230,13 +230,15 @@
     "tiktok",
     "pinterest"
    ],
-   "new_clip": false,
+   "new_clip": true,
    "clip_avoid": [
     "apple",
     "baby",
     "bacon",
     "bag",
     "bags",
+    "chef",
+    "chocolatier",
     "claus",
     "coffee",
     "cooking",
@@ -260,8 +262,10 @@
     "hanukkah",
     "heart",
     "hearts",
+    "ice cream",
     "jewish",
     "leather",
+    "logo",
     "love",
     "matcha",
     "meat",
@@ -281,6 +285,7 @@
     "present",
     "presents",
     "rainbow",
+    "restaurant",
     "rose",
     "roses",
     "salad",
@@ -292,6 +297,7 @@
     "steak",
     "stove",
     "strawberry",
+    "uniform",
     "valentine",
     "valentines",
     "vegetable",
@@ -300,13 +306,13 @@
    "id": "cc-1214-pm-rush-order",
    "mode": "line",
    "cta_group": "statement",
-   "clip_query": "stand mixer mixing dough",
+   "clip_query": "whisking batter in glass bowl",
    "clip_backup_queries": [
-    "whisking batter fast",
-    "pouring batter into pan",
-    "spatula scraping bowl",
-    "pouring chocolate",
-    "mixing dough in bowl"
+    "mixing cookie dough with spoon",
+    "sifting flour into bowl",
+    "rolling dough with rolling pin",
+    "kneading dough hands",
+    "scooping dough"
    ],
    "on_screen": "A last-minute order\nis a rush order",
    "caption": "The week before Christmas, the messages change: \"Any chance you could do two dozen by Thursday?\" It's flattering, and it's tempting to say yes at your usual price. But a squeezed-in order isn't the same order. It means another shopping trip, a later night, a batch moved, and sometimes a box bought at full price because your bulk order is already used up.\n\nYou're allowed to price that. A rush fee, a short last-minute menu, or a kind \"I'm full, but I open again in January\" are all fair answers. What you're really deciding is whether that evening is worth it to you, and your price should say so.",
