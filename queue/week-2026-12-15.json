@@ -1,0 +1,97 @@
+{
+  "batch_id": "week-2026-12-15",
+  "created": "2026-12-12T10:28:07",
+  "approval": "auto_owner_decision_2026-11-27",
+  "posts": [
+    {
+      "id": "cc-1215-am-pack-cookies",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-15/cc-1215-am-pack-cookies.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-15/cc-1215-am-pack-cookies.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Tissue paper or crinkle paper: what's in the bottom of your boxes? A box that opens to broken cookies is the one customers remember, even if they were perfect when they left your kitchen. Six ways to get them there in one piece:\n\n1. Cool them completely. Warm cookies bend, sweat and stick together. Pack only when they're cool all the way through.\n\n2. Heaviest on the bottom. Thick, sturdy cookies first, delicate and decorated ones on top.\n\n3. Fill every gap. Crinkle paper or a folded liner stops cookies sliding around when the box tilts.\n\n4. Let icing set. Give royal icing a full day to dry hard before it touches anything.\n\n5. Separate the soft from the crisp. Soft cookies make crisp ones go soft, so bag or divide them.\n\n6. Pick the right box. A snug box beats a big one. Shake it gently once it's closed: if you hear sliding, add more filler.\n\nPack them like they'll be carried in a busy car, because they will be.\n\nComment Baker for more helpful tips\n\n🎥 Video: Anna Shvets on Pexels\n\n#christmascookies #homebakery #cookiebusiness #cookiepackaging",
+      "tiktok_caption": "Cool fully, heavy at the bottom, fill gaps, set icing, split soft and crisp, snug box. Comment Baker for tips #homebakery #christmascookies",
+      "pinterest": {
+        "title": "How to Pack Christmas Cookies: 6 Ways to Keep Cookies from Breaking",
+        "description": "How to pack Christmas cookies for orders and gifts so they arrive in one piece: cool them completely, put sturdy cookies on the bottom, fill every gap with crinkle paper, let royal icing set for a day, keep soft and crisp cookies apart, and choose a snug box. Cookie packing tips for home bakers.\nVideo: Anna Shvets on Pexels",
+        "link": null,
+        "board": "Home Bakery Business Tips",
+        "board_service_id": "264727353035915484"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5930359.mp4",
+        "pexels_id": 5930359,
+        "pexels_page": "https://www.pexels.com/video/freshly-baked-pastries-on-bakery-tray-5930359/",
+        "credit_name": "Anna Shvets",
+        "credit_url": "https://www.pexels.com/@shvetsa",
+        "duration": 12,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "magical-moment.mp3",
+        "title": "Magical moment",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 40.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-15T09:00",
+      "suggested_day": "Tue Dec 15"
+    },
+    {
+      "id": "cc-1215-pm-january-prices",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-15/cc-1215-pm-january-prices.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-15/cc-1215-pm-january-prices.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "After Christmas, the orders slow down and the doubt creeps in: \"Maybe I should run a January discount to keep things going.\" But your butter, your boxes and your hours cost the same in January as they did in December. A quiet month doesn't mean your cookies are worth less. It means people are taking a breath after the holidays.\n\nIf you want January orders, give people a reason that isn't a lower price: a small new-year menu, a set order day, or a first look for the customers who ordered in December. Keep the price you worked out. The bakers who hold their prices in January are the ones who don't have to win them back in spring.\n\n🎥 Video: Ardina Setiorini on Pexels\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
+      "tiktok_caption": "January is quiet, but butter, boxes and your hours cost the same. Keep your price. #cookiepricing #homebakery\n🎥 Video: Ardina Setiorini on Pexels",
+      "pinterest": {
+        "title": "Bakery Prices in January: Why a Quiet Month Isn't a Reason to Discount",
+        "description": "Should home bakers lower prices in January? Ingredients, packaging and your time cost the same after Christmas. Instead of a January discount, try a small new-year menu, a set order day or an early look for December customers. Pricing advice for starting 2027 with a home bakery.\nVideo: Ardina Setiorini on Pexels",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_37836393.mp4",
+        "pexels_id": 37836393,
+        "pexels_page": "https://www.pexels.com/video/close-up-of-hands-preparing-tofu-dish-37836393/",
+        "credit_name": "Ardina Setiorini",
+        "credit_url": "https://www.pexels.com/@ardinasetiorini",
+        "duration": 19,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "magical-moment.mp3",
+        "title": "Magical moment",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 40.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-15T19:30",
+      "suggested_day": "Tue Dec 15"
+    }
+  ]
+}
