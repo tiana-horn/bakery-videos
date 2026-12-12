@@ -5,7 +5,7 @@
   "posts": [
     {
       "id": "cc-1215-am-pack-cookies",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-15/cc-1215-am-pack-cookies.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-15/cc-1215-am-pack-cookies.jpg",
@@ -46,11 +46,12 @@
         "volume": 0.55
       },
       "slot": "2026-12-15T09:00",
-      "suggested_day": "Tue Dec 15"
+      "suggested_day": "Tue Dec 15",
+      "approved_at": "2026-12-12T10:37:35"
     },
     {
       "id": "cc-1215-pm-january-prices",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-15/cc-1215-pm-january-prices.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-15/cc-1215-pm-january-prices.jpg",
@@ -91,7 +92,8 @@
         "volume": 0.55
       },
       "slot": "2026-12-15T19:30",
-      "suggested_day": "Tue Dec 15"
+      "suggested_day": "Tue Dec 15",
+      "approved_at": "2026-12-12T10:37:35"
     }
   ]
 }

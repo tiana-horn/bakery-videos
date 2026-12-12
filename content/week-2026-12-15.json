@@ -1,7 +1,7 @@
 {
  "batch_id": "week-2026-12-15",
  "approval": "auto_owner_decision_2026-11-27",
- "notes": "Content Creator run 2026-12-12: Tue Dec 15 09:00 tip (packing cookies so they don't break) + 19:30 statement (don't drop prices in January). Run 1: AM approved by eye (Ardina? see queue; hands in gloves moving pastry trays, no face). PM rejected (clip showed tofu, onions and labelled sauce bottles, not baking) -> new_clip. Run 2: PM rejected (azra melek: flatbread and an empty tandoor oven, part of a person in pink) -> new_clip, last try.",
+ "notes": "Content Creator run 2026-12-12: Tue Dec 15 09:00 tip (packing cookies so they don't break) + 19:30 statement (don't drop prices in January). Run 1: AM approved by eye (Anna Shvets; hands in gloves moving pastry trays, no face). PM rejected (clip showed tofu, onions and labelled sauce bottles, not baking) -> new_clip. Run 2: PM rejected (azra melek: flatbread and an empty tandoor oven, part of a person in pink) -> new_clip, last try. Run 3: PM approved by eye (Felicity Tai, hands shaping dough balls, apron, no face).",
  "schedule": {
   "start": "2026-12-15",
   "times_et": [
@@ -134,7 +134,7 @@
     "tiktok",
     "pinterest"
    ],
-   "new_clip": true,
+   "new_clip": false,
    "clip_avoid": [
     "apple",
     "baby",
