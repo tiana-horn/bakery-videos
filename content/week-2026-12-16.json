@@ -1,7 +1,7 @@
 {
  "batch_id": "week-2026-12-16",
  "approval": "auto_owner_decision_2026-11-27",
- "notes": "Content Creator run 2026-12-13: Wed Dec 16 09:00 tip (bad-weather pickup plan, 6 ideas) + 19:30 statement (no day off = a pricing problem). Run 1: AM approved by eye (Talha Kuğu 41617606, hands rolling dough with a long rolling pin, tattooed forearm, no face). PM rejected (Gizem Gökce 36066271: hot chocolate poured into a cup, no hands, not baking; on-screen line wrapped badly) -> new_clip + shorter on-screen text.",
+ "notes": "Content Creator run 2026-12-13: Wed Dec 16 09:00 tip (bad-weather pickup plan, 6 ideas) + 19:30 statement (no day off = a pricing problem). Run 1: AM approved by eye (Talha Kuğu 41617606, hands rolling dough with a long rolling pin, tattooed forearm, no face). PM rejected (Gizem Gökce 36066271: hot chocolate poured into a cup, no hands, not baking; on-screen line wrapped badly) -> new_clip + shorter on-screen text. Run 2 (dispatch): failed, no unused faceless clip for dough searches -> new searches (icing, frosting, brownies, chocolate), last try.",
  "schedule": {
   "start": "2026-12-16",
   "times_et": [
@@ -167,7 +167,6 @@
     "coffee",
     "cooking",
     "craft",
-    "cup",
     "cutting",
     "donut",
     "donuts",
@@ -223,7 +222,6 @@
     "pistachio",
     "pita",
     "pizza",
-    "pouring",
     "present",
     "presents",
     "rainbow",
@@ -256,13 +254,14 @@
    "id": "cc-1216-pm-day-off",
    "mode": "line",
    "cta_group": "statement",
-   "clip_query": "hands rolling cookie dough balls",
+   "clip_query": "piping icing on cookies",
    "clip_backup_queries": [
-    "hands kneading dough close up",
-    "hands cutting cookie dough with cutter",
-    "cookie dough balls on baking tray",
-    "hands shaping dough",
-    "whisking batter in bowl"
+    "spreading frosting on cake",
+    "cutting brownies into squares",
+    "stirring melted chocolate",
+    "dusting cocoa powder",
+    "chocolate chips into bowl",
+    "measuring flour"
    ],
    "on_screen": "No day off in December?\nYour price is too low",
    "caption": "December can turn into one long bake day: orders in the morning, boxes at night, messages in between. If your calendar has no day off from now to Christmas, that's not only a scheduling problem. It's usually a pricing one. When every order earns too little, the only way to make the month worth it is to take more of them.\n\nA price that covers your time gives you room to say no to one more order, close one day a week and still come out ahead. Look at your calendar for next December now, while this one is fresh, and write in your days off first. Then set your prices and your order cap so the month works with those days in it.",
