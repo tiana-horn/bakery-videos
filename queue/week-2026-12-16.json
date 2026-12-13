@@ -5,7 +5,7 @@
   "posts": [
     {
       "id": "cc-1216-am-weather-pickup",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-16/cc-1216-am-weather-pickup.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-16/cc-1216-am-weather-pickup.jpg",
@@ -46,7 +46,8 @@
         "volume": 0.55
       },
       "slot": "2026-12-16T09:00",
-      "suggested_day": "Wed Dec 16"
+      "suggested_day": "Wed Dec 16",
+      "approved_at": "2026-12-13T10:29:38"
     },
     {
       "id": "cc-1216-pm-day-off",
