@@ -1,0 +1,97 @@
+{
+  "batch_id": "week-2026-12-16",
+  "created": "2026-12-13T10:27:59",
+  "approval": "auto_owner_decision_2026-11-27",
+  "posts": [
+    {
+      "id": "cc-1216-am-weather-pickup",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-16/cc-1216-am-weather-pickup.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-16/cc-1216-am-weather-pickup.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Snow, ice or a storm warning on pickup day: do you text first or wait for them to ask? December weather doesn't care about your pickup schedule, and a customer stuck at home with a box waiting on your counter is stress for both of you. Six ideas to have ready before it happens:\n\n1. Send one message by noon. If the forecast turns, tell every customer for that day what's happening, before they start asking.\n\n2. Hold a backup pickup window. Pick one spare time, like the next morning, that anyone can move to.\n\n3. Label every box with a name. If pickups shift around, nothing gets mixed up.\n\n4. Set up a covered porch spot. A lidded bin or a cooler by the door keeps boxes dry for no-contact pickup.\n\n5. Decide on delivery ahead of time. If you'd ever drop boxes off yourself, set the area and the fee now, not in the snow.\n\n6. Add one weather line to your order policy. Something like \"If weather closes the roads, we'll move your pickup to the next open day.\"\n\nWrite the message tonight and save it, so a snowy morning takes you two minutes, not twenty.\n\nComment Baker for more helpful tips\n\n🎥 Video: Talha Kuğu on Pexels\n\n#christmascookies #homebakery #cookiebusiness #bakingbusiness",
+      "tiktok_caption": "Text by noon, backup window, name labels, porch bin, delivery rule, weather line. Comment Baker for tips #homebakery #christmascookies",
+      "pinterest": {
+        "title": "Christmas Cookie Pickup in Bad Weather: 6 Ideas for Home Bakers",
+        "description": "Bad weather on cookie pickup day? Six ideas for home bakers: send one message by noon, keep a backup pickup window, label every box with a name, set up a covered porch bin for no-contact pickup, decide on delivery ahead of time and add a weather line to your order policy. Holiday order tips for a calmer Christmas week.\nVideo: Talha Kuğu on Pexels",
+        "link": null,
+        "board": "Home Bakery Business Tips",
+        "board_service_id": "264727353035915484"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_41617606.mp4",
+        "pexels_id": 41617606,
+        "pexels_page": "https://www.pexels.com/video/rolling-dough-with-wooden-rolling-pin-41617606/",
+        "credit_name": "Talha Kuğu",
+        "credit_url": "https://www.pexels.com/@talha-kugu-2160759144",
+        "duration": 9,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "a-very-happy-christmas.mp3",
+        "title": "A Very Happy Christmas",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 50.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-16T09:00",
+      "suggested_day": "Wed Dec 16"
+    },
+    {
+      "id": "cc-1216-pm-day-off",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-16/cc-1216-pm-day-off.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-16/cc-1216-pm-day-off.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "December can turn into one long bake day: orders in the morning, boxes at night, messages in between. If your calendar has no day off from now to Christmas, that's not only a scheduling problem. It's usually a pricing one. When every order earns too little, the only way to make the month worth it is to take more of them.\n\nA price that covers your time gives you room to say no to one more order, close one day a week and still come out ahead. Look at your calendar for next December now, while this one is fresh, and write in your days off first. Then set your prices and your order cap so the month works with those days in it.\n\n🎥 Video: Gizem Gökce on Pexels\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
+      "tiktok_caption": "If December has no day off, your price is doing too little. Price for your time, not more orders. #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "Cookie Pricing for Home Bakers: Price So December Has Days Off",
+        "description": "Home bakery pricing tip: if your December calendar has no day off, your prices are probably too low. A price that covers your time lets you cap orders, close one day a week and still make the month worth it. Plan next year's days off first, then set prices and an order cap around them.\nVideo: Gizem Gökce on Pexels",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_36066271.mp4",
+        "pexels_id": 36066271,
+        "pexels_page": "https://www.pexels.com/video/pouring-hot-chocolate-into-a-cup-36066271/",
+        "credit_name": "Gizem Gökce",
+        "credit_url": "https://www.pexels.com/@gizem-gokce-1072613075",
+        "duration": 13,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "a-very-happy-christmas.mp3",
+        "title": "A Very Happy Christmas",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 50.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-16T19:30",
+      "suggested_day": "Wed Dec 16"
+    }
+  ]
+}
