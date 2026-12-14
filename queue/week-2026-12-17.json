@@ -1,6 +1,6 @@
 {
   "batch_id": "week-2026-12-17",
-  "created": "2026-12-14T10:31:42",
+  "created": "2026-12-14T10:33:29",
   "approval": "auto_owner_decision_2026-11-27",
   "posts": [
     {
@@ -28,12 +28,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_29526265.mp4",
-        "pexels_id": 29526265,
-        "pexels_page": "https://www.pexels.com/video/hand-opening-decorative-candy-tin-29526265/",
-        "credit_name": "Ummu",
-        "credit_url": "https://www.pexels.com/@ummu-48170344",
-        "duration": 27,
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_7583170.mp4",
+        "pexels_id": 7583170,
+        "pexels_page": "https://www.pexels.com/video/cupcakes-and-a-cake-7583170/",
+        "credit_name": "Vlada Karpovich",
+        "credit_url": "https://www.pexels.com/@vlada-karpovich",
+        "duration": 11,
         "face_check": "passed"
       },
       "music": {
