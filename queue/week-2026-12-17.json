@@ -1,0 +1,97 @@
+{
+  "batch_id": "week-2026-12-17",
+  "created": "2026-12-14T10:28:43",
+  "approval": "auto_owner_decision_2026-11-27",
+  "posts": [
+    {
+      "id": "cc-1217-am-deposit-policy",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-17/cc-1217-am-deposit-policy.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-17/cc-1217-am-deposit-policy.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Deposit or pay at pickup: which do you ask for? A deposit is the simplest way to stop no-shows and last-minute cancellations from eating your ingredients and your evening. Five rules for a simple deposit policy:\n\n1. Ask for it when you confirm the order. The order is booked when the deposit arrives, not when the message comes in.\n\n2. Pick one rule and keep it simple. For example: half up front, or the full price for small orders. Easy rules are easy to say yes to.\n\n3. Say what it covers. The deposit pays for the ingredients and packaging you buy for their order, so customers see it's not a penalty.\n\n4. Decide when it's refundable. For example: refundable until a set number of days before pickup, then not. Choose the cutoff now, not when someone cancels.\n\n5. Send the balance reminder with the pickup reminder. One message the day before: pickup time, what's left to pay and how to pay.\n\nPut the policy on your order form and in your confirmation message, so nobody hears about it for the first time at pickup.\n\nComment Baker for more helpful tips\n\n#homebakery #cookiebusiness #bakingbusiness #bakerytips",
+      "tiktok_caption": "Ask at confirmation, one simple rule, say what it covers, a refund cutoff, balance with the pickup reminder. Comment Baker for tips #homebakery",
+      "pinterest": {
+        "title": "Bakery Deposit Policy: 5 Simple Rules for Home Bakers",
+        "description": "Bakery deposit policy ideas for home bakers: ask for a deposit when you confirm the order, keep one simple rule, say what the deposit covers, set a refund cutoff and send the balance reminder with the pickup reminder. A simple way to stop no-shows and last-minute cancellations.",
+        "link": null,
+        "board": "Home Bakery Business Tips",
+        "board_service_id": "264727353035915484"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_31229404.mp4",
+        "pexels_id": 31229404,
+        "pexels_page": "https://www.pexels.com/video/elegant-eid-cupcakes-with-white-frosting-31229404/",
+        "credit_name": "Studio Layana",
+        "credit_url": "https://www.pexels.com/@studio-layana-11679970",
+        "duration": 8,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "just-keep-walking.mp3",
+        "title": "Just Keep Walking",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 52.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-17T09:00",
+      "suggested_day": "Thu Dec 17"
+    },
+    {
+      "id": "cc-1217-pm-too-expensive",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-17/cc-1217-pm-too-expensive.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-17/cc-1217-pm-too-expensive.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Someone will always say your cookies are too expensive. Often it's someone who was never going to order. One comment like that can make you want to take a little off every price on your menu, but it tells you very little about whether your price is right.\n\nYour price is right when it covers your ingredients, your packaging, your time and a margin, and when the people you actually bake for keep coming back. Listen to the customers who reorder, not the one who scrolled past. If you're not sure your numbers cover everything, check them before you change them, not after one message.\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
+      "tiktok_caption": "One “too expensive” comment isn't data. Check your costs, then keep the price your regulars pay. #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "Cookie Pricing Tip: Don't Lower Your Price for One “Too Expensive”",
+        "description": "Home bakery pricing mindset: one customer saying your cookies are too expensive is not a reason to lower your prices. Check that your price covers ingredients, packaging, your time and a margin, then listen to the customers who reorder. Cookie pricing for home bakers in 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_41530897.mp4",
+        "pexels_id": 41530897,
+        "pexels_page": "https://www.pexels.com/video/cozy-christmas-tree-with-ornaments-and-cookies-41530897/",
+        "credit_name": "Efrem  Efre",
+        "credit_url": "https://www.pexels.com/@efrem-efre-2786187",
+        "duration": 16,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "feeling-happy.mp3",
+        "title": "Feeling Happy",
+        "artist": "Ahjay Stelino",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 44.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-17T19:30",
+      "suggested_day": "Thu Dec 17"
+    }
+  ]
+}
