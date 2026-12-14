@@ -41,7 +41,7 @@
     "default_seconds": 7,
     "warm_grade": true
   },
-  "credit_in_caption": true,
+  "credit_in_caption": false,
   "max_hashtags": 5,
   "buffer_free_slots_per_channel": 10,
   "default_style": "plain",
@@ -75,9 +75,9 @@
     "note": "Plain text on a bright clip gets a soft edgeless shade behind it. bright_from is the clip brightness (0-255) behind the text where the shade starts; the shade gets darker up to max_shade (0-255 opacity) on a white frame."
   },
   "cta_lines": {
-    "product": "Comment \"Baker\" for a link",
+    "product": "Link in bio",
     "tip": "Read the caption ↓",
     "statement": null,
-    "note": "On-screen call to action per post group (content cta_group). No 'link in bio' anywhere."
+    "note": "On-screen call to action per post group (content cta_group). Owner decision Dec 14 2026: product posts point to the link in bio; no Pexels credit in captions."
   }
 }
