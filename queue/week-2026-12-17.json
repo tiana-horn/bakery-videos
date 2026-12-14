@@ -1,6 +1,6 @@
 {
   "batch_id": "week-2026-12-17",
-  "created": "2026-12-14T10:28:43",
+  "created": "2026-12-14T10:31:42",
   "approval": "auto_owner_decision_2026-11-27",
   "posts": [
     {
@@ -28,12 +28,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_31229404.mp4",
-        "pexels_id": 31229404,
-        "pexels_page": "https://www.pexels.com/video/elegant-eid-cupcakes-with-white-frosting-31229404/",
-        "credit_name": "Studio Layana",
-        "credit_url": "https://www.pexels.com/@studio-layana-11679970",
-        "duration": 8,
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_29526265.mp4",
+        "pexels_id": 29526265,
+        "pexels_page": "https://www.pexels.com/video/hand-opening-decorative-candy-tin-29526265/",
+        "credit_name": "Ummu",
+        "credit_url": "https://www.pexels.com/@ummu-48170344",
+        "duration": 27,
         "face_check": "passed"
       },
       "music": {
@@ -73,12 +73,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_41530897.mp4",
-        "pexels_id": 41530897,
-        "pexels_page": "https://www.pexels.com/video/cozy-christmas-tree-with-ornaments-and-cookies-41530897/",
-        "credit_name": "Efrem  Efre",
-        "credit_url": "https://www.pexels.com/@efrem-efre-2786187",
-        "duration": 16,
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6112832.mp4",
+        "pexels_id": 6112832,
+        "pexels_page": "https://www.pexels.com/video/putting-chocolate-glue-on-a-chocolate-6112832/",
+        "credit_name": "Anna Tarazevich",
+        "credit_url": "https://www.pexels.com/@anntarazevich",
+        "duration": 7,
         "face_check": "passed"
       },
       "music": {
