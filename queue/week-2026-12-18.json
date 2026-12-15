@@ -1,0 +1,97 @@
+{
+  "batch_id": "week-2026-12-18",
+  "created": "2026-12-15T10:30:14",
+  "approval": "auto_owner_decision_2026-11-27",
+  "posts": [
+    {
+      "id": "cc-1218-am-christmas-eve-box",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-18/cc-1218-am-christmas-eve-box.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-18/cc-1218-am-christmas-eve-box.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Mixed box or one kind: which sells better for Christmas Eve? For most home bakers it's a small mixed box, because people buy it to share after dinner or leave out on the night. Six cookies that make a Christmas Eve box feel full without making your bake day longer:\n\n1. One sturdy favourite. A chocolate chip or shortbread that you already bake every week goes on the bottom.\n\n2. One iced cookie. A single decorated star or tree makes the whole box look special.\n\n3. One soft cookie. A gingerbread or molasses cookie adds a different bite.\n\n4. One dipped cookie. Half-dip something you already bake in chocolate: quick, and it looks finished.\n\n5. One small bite. A thumbprint or a crinkle cookie fills the gaps.\n\n6. One cookie for the morning. A spiced or orange cookie that goes with coffee on Christmas Day.\n\nUse doughs you know, not new recipes, and bake the sturdy ones first so the iced ones have a full day to set.\n\nComment Baker for more helpful tips\n\n#christmascookies #homebakery #cookiebox #cookiebusiness",
+      "tiktok_caption": "Sturdy favourite, iced cookie, soft cookie, dipped cookie, small bite, a morning cookie. Comment Baker for tips #christmascookies #homebakery",
+      "pinterest": {
+        "title": "Christmas Eve Cookie Box Ideas: 6 Cookies for a Mixed Box",
+        "description": "Christmas Eve cookie box ideas for home bakers: a sturdy favourite, one iced cookie, a soft gingerbread or molasses cookie, a chocolate dipped cookie, a small bite like a thumbprint, and a spiced cookie for Christmas morning. Easy mixed cookie box ideas to sell for Christmas Eve.",
+        "link": null,
+        "board": "Holiday Cookie Boxes",
+        "board_service_id": "264727353035915500"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_9215612.mp4",
+        "pexels_id": 9215612,
+        "pexels_page": "https://www.pexels.com/video/gender-reveal-cookies-and-props-9215612/",
+        "credit_name": "RDNE Stock project",
+        "credit_url": "https://www.pexels.com/@rdne",
+        "duration": 8,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "a-very-happy-christmas.mp3",
+        "title": "A Very Happy Christmas",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 50.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-18T09:00",
+      "suggested_day": "Fri Dec 18"
+    },
+    {
+      "id": "cc-1218-pm-free-extras",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-18/cc-1218-pm-free-extras.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-18/cc-1218-pm-free-extras.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "The extra cookie in every box, the free gift tag, the free drop-off because they're \"on your way\". Each one feels small and kind. Add them up over a December of orders and they're a discount you never decided to give, paid for with your butter, your boxes and your evenings.\n\nIt's fine to add something extra. Just make it a choice, not a habit. Put the extra into your price, or keep it for your regulars as a real thank-you, and write down what it costs you. Being generous works best when you know what it costs.\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
+      "tiktok_caption": "The extra cookie, free tag, free drop-off: small kindnesses that add up to a discount you never chose. #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "Cookie Pricing for Home Bakers: Free Extras Are Still a Discount",
+        "description": "Home bakery pricing tip: the free extra cookie, free gift tags and free delivery add up to a discount you never planned. Put extras into your cookie price or keep them as a real thank-you for regulars. Cookie pricing mindset for home bakers going into 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_7964606.mp4",
+        "pexels_id": 7964606,
+        "pexels_page": "https://www.pexels.com/video/high-angle-shot-of-a-flour-in-a-cup-7964606/",
+        "credit_name": "Felicity Tai",
+        "credit_url": "https://www.pexels.com/@felicity-tai",
+        "duration": 7,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "summers-here.mp3",
+        "title": "Summer's Here",
+        "artist": "Ahjay Stelino",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 43.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-18T19:30",
+      "suggested_day": "Fri Dec 18"
+    }
+  ]
+}
