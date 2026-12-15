@@ -1,7 +1,7 @@
 {
  "batch_id": "week-2026-12-18",
  "approval": "auto_owner_decision_2026-11-27",
- "notes": "Content Creator run 2026-12-15: Fri Dec 18 09:00 tip (Christmas Eve mixed box, 6 cookies; either/or opener) + 19:30 pricing statement (free extras are a price cut). No product Reels (brand.json cta_lines.product still 'Link in bio', unresolved, so product posts stay carousels).",
+ "notes": "Content Creator run 2026-12-15: Fri Dec 18 09:00 tip (Christmas Eve mixed box, 6 cookies; either/or opener) + 19:30 pricing statement (free extras are a price cut). No product Reels (brand.json cta_lines.product still 'Link in bio', unresolved, so product posts stay carousels). Run 1 failed: no unused clip for the PM icing searches (supply exhausted); run 2 uses wider PM searches.",
  "schedule": {
   "start": "2026-12-18",
   "times_et": [
@@ -284,13 +284,14 @@
    "id": "cc-1218-pm-free-extras",
    "mode": "line",
    "cta_group": "statement",
-   "clip_query": "hands piping icing on cookies",
+   "clip_query": "cookies on cooling rack",
    "clip_backup_queries": [
-    "hands decorating sugar cookies with icing",
-    "hands dusting powdered sugar on cookies",
-    "hands dipping cookies in chocolate",
-    "hands frosting cupcakes",
-    "hands sprinkling sugar on cookies"
+    "chocolate chip cookies close up",
+    "rolling cookie dough",
+    "scooping cookie dough",
+    "whisking batter in bowl",
+    "sifting flour into bowl",
+    "baking cookies tray"
    ],
    "on_screen": "A free extra cookie\nis still a price cut",
    "caption": "The extra cookie in every box, the free gift tag, the free drop-off because they're \"on your way\". Each one feels small and kind. Add them up over a December of orders and they're a discount you never decided to give, paid for with your butter, your boxes and your evenings.\n\nIt's fine to add something extra. Just make it a choice, not a habit. Put the extra into your price, or keep it for your regulars as a real thank-you, and write down what it costs you. Being generous works best when you know what it costs.",
