@@ -50,7 +50,7 @@
     },
     {
       "id": "cc-1218-pm-free-extras",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-18/cc-1218-pm-free-extras.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-18/cc-1218-pm-free-extras.jpg",
@@ -91,7 +91,8 @@
         "volume": 0.55
       },
       "slot": "2026-12-18T19:30",
-      "suggested_day": "Fri Dec 18"
+      "suggested_day": "Fri Dec 18",
+      "approved_at": "2026-12-15T10:31:05"
     }
   ]
 }

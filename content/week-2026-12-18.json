@@ -1,7 +1,7 @@
 {
  "batch_id": "week-2026-12-18",
  "approval": "auto_owner_decision_2026-11-27",
- "notes": "Content Creator run 2026-12-15: Fri Dec 18 09:00 tip (Christmas Eve mixed box, 6 cookies; either/or opener) + 19:30 pricing statement (free extras are a price cut). No product Reels (brand.json cta_lines.product still 'Link in bio', unresolved, so product posts stay carousels). Run 1 failed: no unused clip for the PM icing searches (supply exhausted); run 2 uses wider PM searches.",
+ "notes": "Content Creator run 2026-12-15: Fri Dec 18 09:00 tip (Christmas Eve mixed box, 6 cookies; either/or opener) + 19:30 pricing statement (free extras are a price cut). No product Reels (brand.json cta_lines.product still 'Link in bio', unresolved, so product posts stay carousels). Run 1 failed: no unused clip for the PM icing searches (supply exhausted); run 2 uses wider PM searches. Run 2: PM approved by eye (Felicity Tai 7964606, flour bowls and a hand, no face). AM rejected (RDNE 9215612: gender-reveal baby cookies, blue/pink heart patches, not Christmas) -> run 3 dispatch, AM only, Christmas cookie searches.",
  "schedule": {
   "start": "2026-12-18",
   "times_et": [
@@ -26,6 +26,8 @@
     "bag",
     "bags",
     "bear",
+    "birthday",
+    "blue",
     "bottle",
     "bread",
     "candle",
@@ -54,6 +56,7 @@
     "flowers",
     "fry",
     "frying",
+    "gender",
     "gift",
     "gifts",
     "green",
@@ -87,6 +90,7 @@
     "pancake",
     "pancakes",
     "paper",
+    "patch",
     "peonies",
     "peony",
     "person",
@@ -97,9 +101,11 @@
     "plush",
     "present",
     "presents",
+    "props",
     "rainbow",
     "ramadan",
     "restaurant",
+    "reveal",
     "rose",
     "roses",
     "salad",
@@ -133,13 +139,14 @@
    "id": "cc-1218-am-christmas-eve-box",
    "mode": "list",
    "cta_group": "tip",
-   "clip_query": "hands placing cookies in a box",
+   "clip_query": "christmas cookies on plate",
    "clip_backup_queries": [
-    "hands arranging christmas cookies",
-    "hands packing cookies close up",
-    "hands decorating christmas cookies",
-    "sprinkles on frosted cookies close up",
-    "hands placing cookies on baking tray"
+    "gingerbread cookies close up",
+    "decorated christmas cookies",
+    "shortbread cookies close up",
+    "chocolate chip cookies close up",
+    "hands arranging cookies on plate",
+    "star shaped cookies"
    ],
    "on_screen": "Mixed box or one kind?\n6 cookies for a Christmas Eve box",
    "pointer": "Read the caption ↓",
@@ -169,7 +176,7 @@
     "tiktok",
     "pinterest"
    ],
-   "new_clip": true,
+   "new_clip": false,
    "clip_avoid": [
     "apple",
     "baby",
