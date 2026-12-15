@@ -5,7 +5,7 @@
   "posts": [
     {
       "id": "cc-1218-am-christmas-eve-box",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-18/cc-1218-am-christmas-eve-box.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-18/cc-1218-am-christmas-eve-box.jpg",
@@ -46,7 +46,8 @@
         "volume": 0.55
       },
       "slot": "2026-12-18T09:00",
-      "suggested_day": "Fri Dec 18"
+      "suggested_day": "Fri Dec 18",
+      "approved_at": "2026-12-15T10:35:23"
     },
     {
       "id": "cc-1218-pm-free-extras",

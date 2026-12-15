@@ -1,7 +1,7 @@
 {
  "batch_id": "week-2026-12-18",
  "approval": "auto_owner_decision_2026-11-27",
- "notes": "Content Creator run 2026-12-15: Fri Dec 18 09:00 tip (Christmas Eve mixed box, 6 cookies; either/or opener) + 19:30 pricing statement (free extras are a price cut). No product Reels (brand.json cta_lines.product still 'Link in bio', unresolved, so product posts stay carousels). Run 1 failed: no unused clip for the PM icing searches (supply exhausted); run 2 uses wider PM searches. Run 2: PM approved by eye (Felicity Tai 7964606, flour bowls and a hand, no face). AM rejected (RDNE 9215612: gender-reveal baby cookies, blue/pink heart patches, not Christmas) -> run 3 dispatch, AM only, Christmas cookie searches. Run 3 (dispatch) failed: no unused clip for Christmas cookie searches. Run 4 (dispatch, AM only, last try): wider searches.",
+ "notes": "Content Creator run 2026-12-15: Fri Dec 18 09:00 tip (Christmas Eve mixed box, 6 cookies; either/or opener) + 19:30 pricing statement (free extras are a price cut). No product Reels (brand.json cta_lines.product still 'Link in bio', unresolved, so product posts stay carousels). Run 1 failed: no unused clip for the PM icing searches (supply exhausted); run 2 uses wider PM searches. Run 2: PM approved by eye (Felicity Tai 7964606, flour bowls and a hand, no face). AM rejected (RDNE 9215612: gender-reveal baby cookies, blue/pink heart patches, not Christmas) -> run 3 dispatch, AM only, Christmas cookie searches. Run 3 (dispatch) failed: no unused clip for Christmas cookie searches. Run 4 (dispatch, AM only, last try): wider searches. Run 4: AM approved by eye, weak match (cottonbro studio 3996902: gloved hands melting chocolate in a dark bowl, stainless kitchen; background figure blurred, no face visible).",
  "schedule": {
   "start": "2026-12-18",
   "times_et": [
@@ -18,7 +18,7 @@
     "tiktok",
     "pinterest"
    ],
-   "new_clip": true,
+   "new_clip": false,
    "clip_avoid": [
     "apple",
     "baby",
