@@ -1,7 +1,7 @@
 {
  "batch_id": "week-2026-12-19",
  "approval": "auto_owner_decision_2026-11-27",
- "notes": "Content Creator run 2026-12-16: Sat Dec 19 09:00 tip (finish a plain box, either/or opener) + 19:30 pricing statement (busy is not profitable). Captions follow the owner decision of 12-14 (link in bio; no Pexels credit). Clip searches: ingredient, mixing, packing and table scenes (icing/Christmas cookie supply exhausted).",
+ "notes": "Content Creator run 2026-12-16: Sat Dec 19 09:00 tip (finish a plain box, either/or opener) + 19:30 pricing statement (busy is not profitable). Captions follow the owner decision of 12-14 (link in bio; no Pexels credit). Clip searches: ingredient, mixing, packing and table scenes (icing/Christmas cookie supply exhausted). Run 1: PM approved by eye (MART PRODUCTION 8107678: ingredients on a white table, no people). AM rejected (Pavel Danilyuk 7119929: pink cake and pink/mint ribbons, off-brand colours) -> run 2 new AM clip.",
  "schedule": {
   "start": "2026-12-19",
   "times_et": [
@@ -18,7 +18,7 @@
     "tiktok",
     "pinterest"
    ],
-   "new_clip": false,
+   "new_clip": true,
    "clip_avoid": [
     "apple",
     "baby",
@@ -131,19 +131,21 @@
     "vegetable",
     "vegetables",
     "woman",
-    "wrapping"
+    "wrapping",
+    "cake",
+    "ribbon"
    ],
    "id": "cc-1219-am-plain-box",
    "mode": "list",
    "cta_group": "tip",
-   "clip_query": "cookies in box close up",
+   "clip_query": "hands packing cookies into box",
    "clip_backup_queries": [
-    "packing cookies into box",
-    "cookies on wooden table",
+    "cookies in cardboard box",
+    "putting cookies in box",
+    "chocolate chip cookies on wooden table",
+    "hands placing cookies on plate",
     "stack of cookies close up",
-    "placing cookies on tray",
-    "chocolate chip cookies on parchment",
-    "oatmeal cookies close up"
+    "cookies on baking tray close up"
    ],
    "on_screen": "Ribbon or sticker?\n5 ways to make a plain box look finished",
    "pointer": "Read the caption ↓",
