@@ -1,6 +1,6 @@
 {
   "batch_id": "week-2026-12-19",
-  "created": "2026-12-16T10:30:07",
+  "created": "2026-12-16T10:32:28",
   "approval": "auto_owner_decision_2026-11-27",
   "posts": [
     {
@@ -28,12 +28,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_7119929.mp4",
-        "pexels_id": 7119929,
-        "pexels_page": "https://www.pexels.com/video/a-cake-and-pastries-on-the-table-7119929/",
-        "credit_name": "Pavel Danilyuk",
-        "credit_url": "https://www.pexels.com/@pavel-danilyuk",
-        "duration": 23,
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6169419.mp4",
+        "pexels_id": 6169419,
+        "pexels_page": "https://www.pexels.com/video/a-box-on-top-of-a-table-6169419/",
+        "credit_name": "Tima Miroshnichenko",
+        "credit_url": "https://www.pexels.com/@tima-miroshnichenko",
+        "duration": 10,
         "face_check": "passed"
       },
       "music": {
@@ -79,7 +79,7 @@
         "credit_name": "MART  PRODUCTION",
         "credit_url": "https://www.pexels.com/@mart-production",
         "duration": 24,
-        "face_check": "passed"
+        "face_check": "kept from the last render"
       },
       "music": {
         "file": "a-very-happy-christmas.mp3",
