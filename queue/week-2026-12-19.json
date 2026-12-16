@@ -5,7 +5,7 @@
   "posts": [
     {
       "id": "cc-1219-am-plain-box",
-      "status": "pending",
+      "status": "rejected",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-19/cc-1219-am-plain-box.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-19/cc-1219-am-plain-box.jpg",
@@ -46,11 +46,13 @@
         "volume": 0.55
       },
       "slot": "2026-12-19T09:00",
-      "suggested_day": "Sat Dec 19"
+      "suggested_day": "Sat Dec 19",
+      "rejected_at": "2026-12-16T10:34:34",
+      "note": ""
     },
     {
       "id": "cc-1219-pm-busy-not-profitable",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-19/cc-1219-pm-busy-not-profitable.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-19/cc-1219-pm-busy-not-profitable.jpg",
@@ -91,7 +93,8 @@
         "volume": 0.55
       },
       "slot": "2026-12-19T19:30",
-      "suggested_day": "Sat Dec 19"
+      "suggested_day": "Sat Dec 19",
+      "approved_at": "2026-12-16T10:34:34"
     }
   ]
 }
