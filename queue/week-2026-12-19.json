@@ -1,6 +1,6 @@
 {
   "batch_id": "week-2026-12-19",
-  "created": "2026-12-16T10:32:28",
+  "created": "2026-12-16T10:34:14",
   "approval": "auto_owner_decision_2026-11-27",
   "posts": [
     {
@@ -28,12 +28,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6169419.mp4",
-        "pexels_id": 6169419,
-        "pexels_page": "https://www.pexels.com/video/a-box-on-top-of-a-table-6169419/",
-        "credit_name": "Tima Miroshnichenko",
-        "credit_url": "https://www.pexels.com/@tima-miroshnichenko",
-        "duration": 10,
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_40888365.mp4",
+        "pexels_id": 40888365,
+        "pexels_page": "https://www.pexels.com/video/close-up-of-plate-restoration-process-40888365/",
+        "credit_name": "Berna",
+        "credit_url": "https://www.pexels.com/@mibernaa",
+        "duration": 13,
         "face_check": "passed"
       },
       "music": {
