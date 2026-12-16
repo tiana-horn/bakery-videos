@@ -1,0 +1,97 @@
+{
+  "batch_id": "week-2026-12-19",
+  "created": "2026-12-16T10:30:07",
+  "approval": "auto_owner_decision_2026-11-27",
+  "posts": [
+    {
+      "id": "cc-1219-am-plain-box",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-19/cc-1219-am-plain-box.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-19/cc-1219-am-plain-box.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Ribbon or sticker: which do you reach for when a plain white box looks a bit bare? You don't need printed boxes to make an order feel special. Five small finishes that cost little and take seconds per box:\n\n1. A round sticker on the seal. One sticker with your bakery name closes the lid and brands the box at the same time.\n\n2. Parchment or tissue inside. A square of parchment under the cookies hides crumbs and makes the first look neater.\n\n3. One strip of twine or ribbon. A single colour, tied the same way every time, looks deliberate rather than rushed.\n\n4. A small flavour card. List what's inside, so the customer knows which cookie is which and remembers the one they liked.\n\n5. Cookies in rows, not a pile. Line them up by flavour, with the prettiest cookie on top in the middle.\n\nPick two of these and do them on every box, every time. Doing the same two things every time makes your boxes easy to recognise.\n\nFree cookie pricing cheat sheet at the link in my bio\n\n#cookiebox #homebakery #cookiebusiness #bakingbusiness",
+      "tiktok_caption": "Sticker on the seal, parchment inside, one ribbon, a flavour card, cookies in rows. Free cheat sheet at the link in my bio #cookiebox #homebakery",
+      "pinterest": {
+        "title": "Cookie Box Packaging Ideas: 5 Ways to Make a Plain Box Look Finished",
+        "description": "Cookie box packaging ideas for home bakers on a budget: a round bakery sticker on the seal, parchment or tissue inside, one strip of twine or ribbon, a small flavour card and cookies lined up in rows. Simple ways to make plain white cookie boxes look finished and recognisable.",
+        "link": null,
+        "board": "Holiday Cookie Boxes",
+        "board_service_id": "264727353035915500"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_7119929.mp4",
+        "pexels_id": 7119929,
+        "pexels_page": "https://www.pexels.com/video/a-cake-and-pastries-on-the-table-7119929/",
+        "credit_name": "Pavel Danilyuk",
+        "credit_url": "https://www.pexels.com/@pavel-danilyuk",
+        "duration": 23,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "just-keep-walking.mp3",
+        "title": "Just Keep Walking",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 52.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-19T09:00",
+      "suggested_day": "Sat Dec 19"
+    },
+    {
+      "id": "cc-1219-pm-busy-not-profitable",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-19/cc-1219-pm-busy-not-profitable.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-19/cc-1219-pm-busy-not-profitable.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "December can be the month with the most orders and still the month that pays you the least per hour. Every slot is booked, the oven never cools down, and at the end of it the money left over is smaller than all that work suggests. That's usually not a sales problem. It's a price that was set for a quiet month and never changed for a busy one.\n\nBefore the year ends, take one order you made this week and price it again from scratch: ingredients, packaging, card fees, the hours you actually spent and a margin on top. If the answer is higher than what you charged, that gap is your 2027 price change. A full calendar should pay for itself.\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
+      "tiktok_caption": "A full calendar should pay you. If December was packed but the profit was thin, your price was set for a quiet month. #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "Cookie Pricing for Home Bakers: Busy Is Not the Same as Profitable",
+        "description": "Home bakery pricing tip: a fully booked December can still pay little per hour. Re-price one recent cookie order from scratch with ingredients, packaging, card fees, your real hours and a margin, and use the gap to set your cookie prices for 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_8107678.mp4",
+        "pexels_id": 8107678,
+        "pexels_page": "https://www.pexels.com/video/close-up-of-ingredients-on-a-table-8107678/",
+        "credit_name": "MART  PRODUCTION",
+        "credit_url": "https://www.pexels.com/@mart-production",
+        "duration": 24,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "a-very-happy-christmas.mp3",
+        "title": "A Very Happy Christmas",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 50.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-19T19:30",
+      "suggested_day": "Sat Dec 19"
+    }
+  ]
+}
