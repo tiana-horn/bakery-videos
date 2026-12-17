@@ -1,7 +1,7 @@
 {
  "batch_id": "week-2026-12-20",
  "approval": "auto_owner_decision_2026-11-27",
- "notes": "Content Creator run 2026-12-17: Sat Dec 19 09:00 replacement tip (scale or cups, weigh when you sell; replaces cc-1219-am-plain-box, which had no usable clip after 3 tries) + Sun Dec 20 09:00 tip (keep cookies fresh until pickup) + 19:30 pricing statement (your time is an ingredient). Captions follow the owner decision of 12-14 (link in bio; no Pexels credit). Clip searches: flour/scale, cooling racks, dough mixing (icing/Christmas cookie clip supply exhausted).",
+ "notes": "Content Creator run 2026-12-17: Sat Dec 19 09:00 replacement tip (scale or cups, weigh when you sell; replaces cc-1219-am-plain-box, which had no usable clip after 3 tries) + Sun Dec 20 09:00 tip (keep cookies fresh until pickup) + 19:30 pricing statement (your time is an ingredient). Captions follow the owner decision of 12-14 (link in bio; no Pexels credit). Clip searches: flour/scale, cooling racks, dough mixing (icing/Christmas cookie clip supply exhausted). Run 2 (12-17): weigh approved (Antonius Ferret 6211534, water on a digital scale, hand only, weak match); time-ingredient approved (Talha Kuğu 41617605, hands rolling dough, no face); keep-fresh rejected (Artem Podrez 7235028, blank white surface) -> run 3 keep-fresh only, cookie close-up searches, last try.",
  "schedule": {
   "start": "2026-12-19",
   "times_et": [
@@ -18,7 +18,7 @@
     "tiktok",
     "pinterest"
    ],
-   "new_clip": true,
+   "new_clip": false,
    "clip_avoid": [
     "apple",
     "baby",
@@ -185,8 +185,10 @@
    ],
    "new_clip": true,
    "clip_avoid": [
+    "abstract",
     "apple",
     "baby",
+    "background",
     "bacon",
     "bag",
     "bags",
@@ -242,6 +244,7 @@
     "logo",
     "love",
     "man",
+    "marble",
     "matcha",
     "meat",
     "menorah",
@@ -267,6 +270,7 @@
     "pistachio",
     "pita",
     "pizza",
+    "plaster",
     "plate restoration",
     "plush",
     "present",
@@ -290,9 +294,11 @@
     "steak",
     "stove",
     "strawberry",
+    "surface",
     "tandoor",
     "tea",
     "teddy",
+    "texture",
     "tofu",
     "topper",
     "toppers",
@@ -304,6 +310,7 @@
     "valentines",
     "vegetable",
     "vegetables",
+    "wall",
     "warehouse",
     "woman",
     "wrapping"
@@ -311,14 +318,14 @@
    "id": "cc-1220-am-keep-fresh",
    "mode": "list",
    "cta_group": "tip",
-   "clip_query": "cookies cooling on wire rack",
+   "clip_query": "chocolate chip cookies close up",
    "clip_backup_queries": [
-    "chocolate chip cookies on cooling rack",
-    "hands placing cookies in container",
-    "stack of cookies close up",
-    "cookies on parchment paper close up",
-    "hands taking cookies from baking tray",
-    "oatmeal cookies on rack"
+    "cookies on baking tray close up",
+    "stack of chocolate chip cookies",
+    "hands breaking cookie",
+    "cookies on plate close up",
+    "oatmeal cookies close up",
+    "shortbread cookies close up"
    ],
    "on_screen": "Crisp or chewy?\n5 ways to keep cookies fresh until pickup",
    "pointer": "Read the caption ↓",
@@ -348,7 +355,7 @@
     "tiktok",
     "pinterest"
    ],
-   "new_clip": true,
+   "new_clip": false,
    "clip_avoid": [
     "apple",
     "baby",
