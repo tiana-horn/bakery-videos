@@ -51,7 +51,7 @@
     },
     {
       "id": "cc-1220-am-keep-fresh",
-      "status": "pending",
+      "status": "rejected",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-20/cc-1220-am-keep-fresh.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-20/cc-1220-am-keep-fresh.jpg",
@@ -92,7 +92,9 @@
         "volume": 0.55
       },
       "slot": "2026-12-20T09:00",
-      "suggested_day": "Sun Dec 20"
+      "suggested_day": "Sun Dec 20",
+      "rejected_at": "2026-12-17T10:33:44",
+      "note": "rejected 12-17 run 3: bread stack with a wheat stalk and a moving worm-like object, no cookies (Marina Leonova 7599971). Stopped; Sun 9 AM Reel not made."
     },
     {
       "id": "cc-1220-pm-time-ingredient",
