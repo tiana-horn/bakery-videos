@@ -1,0 +1,142 @@
+{
+  "batch_id": "week-2026-12-20",
+  "created": "2026-12-17T10:31:17",
+  "approval": "auto_owner_decision_2026-11-27",
+  "posts": [
+    {
+      "id": "cc-1219-am-weigh",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-20/cc-1219-am-weigh.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-20/cc-1219-am-weigh.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Scale or cups: which do you bake with? At home, cups are fine. When you sell, a kitchen scale pays for itself fast. Five reasons to weigh:\n\n1. Every batch comes out the same. A cup of flour can vary a lot depending on how you scoop it. Grams don't.\n\n2. Your cost per cookie is real. When you know a batch uses a set weight of butter and flour, you can work out exactly what each cookie costs you.\n\n3. Cookies come out the same size. Weigh the dough balls too, so a box of 4 looks even and every customer gets the same cookie.\n\n4. Scaling up is simple. Doubling or tripling a recipe for a big order is just multiplication, no guessing with half cups.\n\n5. Fewer dishes. Pour straight into the bowl on the scale and press zero between ingredients.\n\nStart with your best seller: weigh it once, write the grams on the recipe card and use them every time.\n\nFree cookie pricing cheat sheet at the link in my bio\n\n#homebakery #cookiebusiness #bakingtips #bakingbusiness",
+      "tiktok_caption": "Same batch every time, real cost per cookie, even sizes, easy scaling. Weigh it. Free cheat sheet at the link in my bio #homebakery #bakingtips",
+      "pinterest": {
+        "title": "Baking by Weight for Home Bakers: 5 Reasons to Use a Kitchen Scale",
+        "description": "Why home bakers who sell cookies weigh their ingredients: consistent batches, a real cost per cookie, even cookie sizes for boxes, easy recipe scaling for big orders and fewer dishes. A simple baking tip for a home bakery business.",
+        "link": null,
+        "board": "Home Bakery Business Tips",
+        "board_service_id": "264727353035915484"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6211534.mp4",
+        "pexels_id": 6211534,
+        "pexels_page": "https://www.pexels.com/video/pouring-water-into-a-glass-on-digital-scale-6211534/",
+        "credit_name": "Antonius Ferret",
+        "credit_url": "https://www.pexels.com/@antonius-ferret",
+        "duration": 14,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "feeling-happy.mp3",
+        "title": "Feeling Happy",
+        "artist": "Ahjay Stelino",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 44.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-19T09:00",
+      "suggested_day": "Sat Dec 19"
+    },
+    {
+      "id": "cc-1220-am-keep-fresh",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-20/cc-1220-am-keep-fresh.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-20/cc-1220-am-keep-fresh.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Crisp or chewy: which kind is harder to keep fresh in your kitchen? Christmas week means baking a day or two before pickup, so storage matters as much as the recipe. Five ways to keep cookies tasting just-baked:\n\n1. Cool them all the way. Packing warm cookies traps steam, and soft tops and soggy bottoms follow.\n\n2. Keep crisp and soft apart. Stored together, crisp cookies pick up moisture and go soft. Give each type its own container.\n\n3. Airtight, not just covered. A lidded tin or container beats a plate under foil every time.\n\n4. Hold the icing until it's set. Let iced cookies dry fully before stacking, with parchment between the layers.\n\n5. Bake the sturdy ones first. Shortbread and spiced cookies keep well, so bake them early and save delicate ones for the day before.\n\nWrite a short storage line on your flavour card too, so customers know how to keep them fresh at home.\n\nFree cookie pricing cheat sheet at the link in my bio\n\n#christmascookies #homebakery #cookiebusiness #bakingtips",
+      "tiktok_caption": "Cool fully, crisp and soft apart, airtight tins, let icing set. Free cheat sheet at the link in my bio #christmascookies #homebakery",
+      "pinterest": {
+        "title": "How to Keep Cookies Fresh Before Pickup: 5 Storage Tips for Home Bakers",
+        "description": "Christmas cookie storage tips for home bakers: cool cookies fully, keep crisp and soft cookies apart, use airtight tins, let royal icing set before stacking and bake sturdy cookies first. Keep holiday cookie orders fresh until pickup day.",
+        "link": null,
+        "board": "Holiday Cookie Boxes",
+        "board_service_id": "264727353035915500"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_7235028.mp4",
+        "pexels_id": 7235028,
+        "pexels_page": "https://www.pexels.com/video/uneven-white-surface-7235028/",
+        "credit_name": "Artem Podrez",
+        "credit_url": "https://www.pexels.com/@artempodrez",
+        "duration": 14,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "feeling-happy.mp3",
+        "title": "Feeling Happy",
+        "artist": "Ahjay Stelino",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 44.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-20T09:00",
+      "suggested_day": "Sun Dec 20"
+    },
+    {
+      "id": "cc-1220-pm-time-ingredient",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-20/cc-1220-pm-time-ingredient.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-20/cc-1220-pm-time-ingredient.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Most home bakers can tell you what the butter cost. Far fewer can tell you what the afternoon cost. Mixing, chilling, baking, decorating, packing, answering messages and waiting for a pickup are all part of the order, and when they're left out of the price, you're paying for the customer's cookies with your own hours.\n\nYour time belongs on the ingredient list. Pick an hourly rate you'd accept for any other job, time one batch from start to finish, and add it to your cost before you add a margin. If the price that comes out feels high, that's a sign of how much you've been giving away, not a sign that the number is wrong.\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
+      "tiktok_caption": "Butter has a price. So does your afternoon. Time one batch, put your hours in the cost, then add a margin. #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "How to Price Cookies: Your Time Is an Ingredient",
+        "description": "Cookie pricing tip for home bakers: your hours belong in the price. Time one batch from mixing to pickup, pick an hourly rate, add it to ingredient and packaging costs, then add a margin. A simple way to price homemade cookies for 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_41617605.mp4",
+        "pexels_id": 41617605,
+        "pexels_page": "https://www.pexels.com/video/rolling-dough-on-marble-kitchen-counter-41617605/",
+        "credit_name": "Talha Kuğu",
+        "credit_url": "https://www.pexels.com/@talha-kugu-2160759144",
+        "duration": 12,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "magical-moment.mp3",
+        "title": "Magical moment",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 40.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-20T19:30",
+      "suggested_day": "Sun Dec 20"
+    }
+  ]
+}
