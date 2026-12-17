@@ -1,6 +1,6 @@
 {
   "batch_id": "week-2026-12-20",
-  "created": "2026-12-17T10:31:17",
+  "created": "2026-12-17T10:33:17",
   "approval": "auto_owner_decision_2026-11-27",
   "posts": [
     {
@@ -51,7 +51,7 @@
     },
     {
       "id": "cc-1220-am-keep-fresh",
-      "status": "rejected",
+      "status": "pending",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-20/cc-1220-am-keep-fresh.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-20/cc-1220-am-keep-fresh.jpg",
@@ -74,12 +74,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_7235028.mp4",
-        "pexels_id": 7235028,
-        "pexels_page": "https://www.pexels.com/video/uneven-white-surface-7235028/",
-        "credit_name": "Artem Podrez",
-        "credit_url": "https://www.pexels.com/@artempodrez",
-        "duration": 14,
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_7599971.mp4",
+        "pexels_id": 7599971,
+        "pexels_page": "https://www.pexels.com/video/stack-of-breads-and-a-stalk-of-a-wild-grass-7599971/",
+        "credit_name": "Marina Leonova",
+        "credit_url": "https://www.pexels.com/@marina-zasorina",
+        "duration": 11,
         "face_check": "passed"
       },
       "music": {
@@ -92,9 +92,7 @@
         "volume": 0.55
       },
       "slot": "2026-12-20T09:00",
-      "suggested_day": "Sun Dec 20",
-      "rejected_at": "2026-12-17T10:32:11",
-      "note": "rejected 12-17: blank white surface, no food (Artem Podrez 7235028)"
+      "suggested_day": "Sun Dec 20"
     },
     {
       "id": "cc-1220-pm-time-ingredient",
