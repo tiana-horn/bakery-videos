@@ -1,7 +1,7 @@
 {
  "batch_id": "week-2026-12-21",
  "approval": "auto_owner_decision_2026-11-27",
- "notes": "Content Creator run 2026-12-18: Sun Dec 20 09:00 keep-fresh tip retried with packing/icing clip searches (cc-1220-am-keep-fresh-v2; v1 had no usable clip) + Mon Dec 21 09:00 tip (payment rules before January) + 19:30 pricing statement (friends-and-family price is still a discount). Captions follow the owner decision of 12-14 (link in bio; no Pexels credit).",
+ "notes": "Content Creator run 2026-12-18: Sun Dec 20 09:00 keep-fresh tip retried with packing/icing clip searches (cc-1220-am-keep-fresh-v2; v1 had no usable clip) + Mon Dec 21 09:00 tip (payment rules before January) + 19:30 pricing statement (friends-and-family price is still a discount). Captions follow the owner decision of 12-14 (link in bio; no Pexels credit). Run 1 failed: no unused clip for the friends-family dough searches; run 2 uses sugar/chocolate/icing searches.",
  "schedule": {
   "start": "2026-12-20",
   "times_et": [
@@ -487,14 +487,15 @@
    "id": "cc-1221-pm-friends-family",
    "mode": "line",
    "cta_group": "statement",
-   "clip_query": "hands kneading dough on table",
+   "clip_query": "dusting powdered sugar on cookies",
    "clip_backup_queries": [
-    "hands rolling dough with rolling pin",
-    "flour dusting on dough close up",
-    "hands shaping cookie dough balls",
-    "butter and sugar creaming in bowl",
-    "hands mixing dough in bowl",
-    "sifting flour close up"
+    "dipping cookie in melted chocolate",
+    "chocolate chips falling into dough",
+    "sprinkles falling on cookies",
+    "hands holding chocolate chip cookie",
+    "cookies cooling on wire rack",
+    "hands breaking cookie in half",
+    "piping icing on sugar cookies"
    ],
    "on_screen": "A friends-and-family price\nis still a discount.\nChoose it on purpose.",
    "caption": "Christmas week brings the messages that start with \"since it's me…\". A cousin, a neighbour, a friend from church, and each one hopes for a little off. Saying yes every time feels kind, but every unplanned discount is paid for with your butter, your boxes and your evenings, at the busiest time of the year.\n\nYou can still be generous. Just decide it once, before anyone asks: who gets a friends-and-family price, how much off, and on what. Write it down. Then the answer is the same for everyone, it never feels personal, and the cookies you give away are the ones you chose to give.",
