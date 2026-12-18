@@ -5,7 +5,7 @@
   "posts": [
     {
       "id": "cc-1220-am-keep-fresh-v2",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-21/cc-1220-am-keep-fresh-v2.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-21/cc-1220-am-keep-fresh-v2.jpg",
@@ -46,11 +46,12 @@
         "volume": 0.55
       },
       "slot": "2026-12-20T09:00",
-      "suggested_day": "Sun Dec 20"
+      "suggested_day": "Sun Dec 20",
+      "approved_at": "2026-12-18T10:33:04"
     },
     {
       "id": "cc-1221-am-payment-rules",
-      "status": "pending",
+      "status": "rejected",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-21/cc-1221-am-payment-rules.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-21/cc-1221-am-payment-rules.jpg",
@@ -91,11 +92,13 @@
         "volume": 0.55
       },
       "slot": "2026-12-21T09:00",
-      "suggested_day": "Mon Dec 21"
+      "suggested_day": "Mon Dec 21",
+      "rejected_at": "2026-12-18T10:33:04",
+      "note": "rejected 12-18 run 2: payment = black-gloved hand sprinkling green spice (Eric Bernath 33213564); friends-family = pink/red foil heart chocolates (Michelle Leman 6761631)"
     },
     {
       "id": "cc-1221-pm-friends-family",
-      "status": "pending",
+      "status": "rejected",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-21/cc-1221-pm-friends-family.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-21/cc-1221-pm-friends-family.jpg",
@@ -136,7 +139,9 @@
         "volume": 0.55
       },
       "slot": "2026-12-21T19:30",
-      "suggested_day": "Mon Dec 21"
+      "suggested_day": "Mon Dec 21",
+      "rejected_at": "2026-12-18T10:33:04",
+      "note": "rejected 12-18 run 2: payment = black-gloved hand sprinkling green spice (Eric Bernath 33213564); friends-family = pink/red foil heart chocolates (Michelle Leman 6761631)"
     }
   ]
 }
