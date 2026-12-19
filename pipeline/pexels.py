@@ -120,7 +120,7 @@ def find_clip(queries, cache_dir, min_seconds=6, key=None, allow_reuse=False, ex
     for q in queries:
         searches = [q] if "hand" in q.lower() else [f"{q} hands close up", q]
         for sq in searches:
-            params = urllib.parse.urlencode({"query": sq, "orientation": "portrait", "size": "medium", "per_page": 40})
+            params = urllib.parse.urlencode({"query": sq, "orientation": "portrait", "size": "medium", "per_page": 80})
             for v in _get(f"{API}?{params}", key).get("videos", []):
                 if v["id"] not in seen:
                     seen.add(v["id"])

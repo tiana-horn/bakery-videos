@@ -490,9 +490,14 @@ def main():
             source = {"type": "pexels", **info}
         else:
             from pexels import find_clip
-            info = find_clip([post["clip_query"], *post.get("clip_backup_queries", [])], ROOT / "clips",
-                             min_seconds=seconds, exclude=post.get("clip_exclude", []),
-                             start=post.get("clip_start", 0.0), avoid=post.get("clip_avoid", []))
+            try:
+                info = find_clip([post["clip_query"], *post.get("clip_backup_queries", [])], ROOT / "clips",
+                                 min_seconds=seconds, exclude=post.get("clip_exclude", []),
+                                 start=post.get("clip_start", 0.0), avoid=post.get("clip_avoid", []))
+            except RuntimeError as e:
+                # one post without a clip no longer stops the rest of the batch
+                print(f"SKIPPED {post['id']}: {e}")
+                continue
             clip, credit = info["path"], info["credit_name"]
             source = {"type": "pexels", **info}
 
