@@ -70,6 +70,7 @@ jobs:
           if [ -f clips/used_clips.json ]; then git add clips/used_clips.json; fi
           if [ -f clips/blocked_clips.json ]; then git add clips/blocked_clips.json; fi
           git commit -m "Render ${{ steps.pick.outputs.batch }} (pending approval)" || echo "nothing to commit"
+          git pull --rebase origin main || true
           git push
 
       - name: Publish the batch for review
