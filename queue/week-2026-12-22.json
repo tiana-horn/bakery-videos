@@ -1,6 +1,6 @@
 {
   "batch_id": "week-2026-12-22",
-  "created": "2026-12-19T10:37:09",
+  "created": "2026-12-19T10:41:50",
   "approval": "auto_owner_decision_2026-11-27",
   "posts": [
     {
@@ -97,7 +97,7 @@
     },
     {
       "id": "cc-1222-am-pickup",
-      "status": "rejected",
+      "status": "pending",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1222-am-pickup.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1222-am-pickup.jpg",
@@ -120,12 +120,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5924998.mp4",
-        "pexels_id": 5924998,
-        "pexels_page": "https://www.pexels.com/video/vertical-video-of-a-hand-holding-a-card-and-a-pastel-color-paper-bag-5924998/",
-        "credit_name": "Sora Shimazaki",
-        "credit_url": "https://www.pexels.com/@sora-shimazaki",
-        "duration": 11,
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_8342391.mp4",
+        "pexels_id": 8342391,
+        "pexels_page": "https://www.pexels.com/video/wooden-item-with-message-and-a-paper-bag-8342391/",
+        "credit_name": "RDNE Stock project",
+        "credit_url": "https://www.pexels.com/@rdne",
+        "duration": 8,
         "face_check": "passed"
       },
       "music": {
@@ -138,9 +138,7 @@
         "volume": 0.55
       },
       "slot": "2026-12-22T09:00",
-      "suggested_day": "Tue Dec 22",
-      "rejected_at": "2026-12-19T10:38:10",
-      "note": "pink background / rainbow pancakes"
+      "suggested_day": "Tue Dec 22"
     },
     {
       "id": "cc-1222-pm-quiet-january",
@@ -188,6 +186,51 @@
       "suggested_day": "Tue Dec 22",
       "rejected_at": "2026-12-19T10:38:10",
       "note": "pink background / rainbow pancakes"
+    },
+    {
+      "id": "cc-1222-pm-own-price",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1222-pm-own-price.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1222-pm-own-price.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "It's tempting to look up what the bakery down the road charges and match it. It feels safe: if they can sell at that price, so can you. But their price was built on their butter, their boxes, their oven, their hours and their goals. You don't know any of those numbers, and they don't know yours.\n\nUse other prices as a reality check, not as your starting point. Start with what one batch really costs you, add your time and a margin, and then look around. If you land higher than the bakery down the road, that's not a problem to fix. It's information about what your cookies cost to make.\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
+      "tiktok_caption": "Their price was built on their costs. Start from yours: batch cost, your time, a margin. Then look around. #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "How to Price Cookies: Don't Copy Another Bakery's Prices",
+        "description": "Cookie pricing tip for home bakers: matching another bakery's price copies their costs, not yours. Start from your own batch cost, add your time and a margin, then use other prices only as a reality check. Set profitable cookie prices for 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_8845214.mp4",
+        "pexels_id": 8845214,
+        "pexels_page": "https://www.pexels.com/video/chocolate-and-lettuce-together-8845214/",
+        "credit_name": "Yaroslav Shuraev",
+        "credit_url": "https://www.pexels.com/@yaroslav-shuraev",
+        "duration": 12,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "magical-moment.mp3",
+        "title": "Magical moment",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 40.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-22T19:30",
+      "suggested_day": "Tue Dec 22"
     }
   ]
 }
