@@ -97,7 +97,7 @@
     },
     {
       "id": "cc-1222-am-pickup",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1222-am-pickup.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1222-am-pickup.jpg",
@@ -138,7 +138,8 @@
         "volume": 0.55
       },
       "slot": "2026-12-22T09:00",
-      "suggested_day": "Tue Dec 22"
+      "suggested_day": "Tue Dec 22",
+      "approved_at": "2026-12-20T10:34:10"
     },
     {
       "id": "cc-1222-pm-quiet-january",
