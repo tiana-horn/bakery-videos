@@ -1,6 +1,6 @@
 {
   "batch_id": "week-2026-12-22",
-  "created": "2026-12-20T10:30:13",
+  "created": "2026-12-20T10:32:58",
   "approval": "auto_owner_decision_2026-11-27",
   "posts": [
     {
@@ -97,7 +97,7 @@
     },
     {
       "id": "cc-1222-am-pickup",
-      "status": "rejected",
+      "status": "pending",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1222-am-pickup.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1222-am-pickup.jpg",
@@ -120,12 +120,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_3927380.mp4",
-        "pexels_id": 3927380,
-        "pexels_page": "https://www.pexels.com/video/hands-hand-pattern-gift-3927380/",
-        "credit_name": "cottonbro studio",
-        "credit_url": "https://www.pexels.com/@cottonbro",
-        "duration": 8,
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_31561017.mp4",
+        "pexels_id": 31561017,
+        "pexels_page": "https://www.pexels.com/video/delicious-chocolate-cake-with-ice-cream-topping-31561017/",
+        "credit_name": "Nadin Sh",
+        "credit_url": "https://www.pexels.com/@nadin-sh-78971847",
+        "duration": 15,
         "face_check": "passed"
       },
       "music": {
@@ -138,9 +138,7 @@
         "volume": 0.55
       },
       "slot": "2026-12-22T09:00",
-      "suggested_day": "Tue Dec 22",
-      "rejected_at": "2026-12-20T10:31:36",
-      "note": "12-20: clip = gift box with pink ribbon on grey, no food"
+      "suggested_day": "Tue Dec 22"
     },
     {
       "id": "cc-1222-pm-quiet-january",
