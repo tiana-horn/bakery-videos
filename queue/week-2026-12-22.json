@@ -97,7 +97,7 @@
     },
     {
       "id": "cc-1222-am-pickup",
-      "status": "pending",
+      "status": "rejected",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1222-am-pickup.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1222-am-pickup.jpg",
@@ -138,7 +138,9 @@
         "volume": 0.55
       },
       "slot": "2026-12-22T09:00",
-      "suggested_day": "Tue Dec 22"
+      "suggested_day": "Tue Dec 22",
+      "rejected_at": "2026-12-20T10:31:36",
+      "note": "12-20: clip = gift box with pink ribbon on grey, no food"
     },
     {
       "id": "cc-1222-pm-quiet-january",
@@ -189,7 +191,7 @@
     },
     {
       "id": "cc-1222-pm-own-price",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1222-pm-own-price.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1222-pm-own-price.jpg",
@@ -230,11 +232,12 @@
         "volume": 0.55
       },
       "slot": "2026-12-22T19:30",
-      "suggested_day": "Tue Dec 22"
+      "suggested_day": "Tue Dec 22",
+      "approved_at": "2026-12-20T10:31:36"
     },
     {
       "id": "cc-1223-am-order-form",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1223-am-order-form.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1223-am-order-form.jpg",
@@ -275,11 +278,12 @@
         "volume": 0.55
       },
       "slot": "2026-12-23T09:00",
-      "suggested_day": "Wed Dec 23"
+      "suggested_day": "Wed Dec 23",
+      "approved_at": "2026-12-20T10:31:36"
     },
     {
       "id": "cc-1223-pm-round-down",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1223-pm-round-down.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1223-pm-round-down.jpg",
@@ -320,7 +324,8 @@
         "volume": 0.55
       },
       "slot": "2026-12-23T19:30",
-      "suggested_day": "Wed Dec 23"
+      "suggested_day": "Wed Dec 23",
+      "approved_at": "2026-12-20T10:31:36"
     }
   ]
 }

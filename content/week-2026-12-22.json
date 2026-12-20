@@ -1,7 +1,7 @@
 {
  "batch_id": "week-2026-12-22",
  "approval": "auto_owner_decision_2026-11-27",
- "notes": "Content Creator run 2026-12-19: Mon Dec 21 Reels retried (v2) with a trimmed clip_avoid list (brand/holiday words only) and baking-action clip searches; Tue Dec 22 09:00 pickup-day tip + 19:30 quiet-January pricing statement. Captions follow the owner decision of 12-14 (link in bio; no Pexels credit). make_videos.py now skips a post with no clip instead of failing the whole batch; Pexels search per_page 80. Run 1 (12-19): Mon payment-rules v2 (batter through a sieve, Cansu Hangül) and friends-family v2 (chocolate sauce over profiteroles, Talha Kuğu) approved by eye; Tue pickup (pink background, card) and quiet-January (rainbow pancakes) rejected -> re-render with cookie searches (last try this run). Run 2 cancelled before render: quiet-January statement was a 14-day repeat (posted Tue Dec 15) -> replaced by cc-1222-pm-own-price (copying another bakery's price). Run 2 (only Tue): pickup clip = Father's Day gift bag with printed text, own-price clip = green backdrop + lettuce + pink sleeve -> both rejected by eye. Stopped (2 renders this run). Next run: re-render cc-1222-am-pickup and cc-1222-pm-own-price with 'only' (content and captions ready). Run 12-20: Tue clips re-searched (third try, new queries); Wed Dec 23 added: 09:00 order-form tip (cc-1223-am-order-form), 19:30 round-up pricing statement (cc-1223-pm-round-down).",
+ "notes": "Content Creator run 2026-12-19: Mon Dec 21 Reels retried (v2) with a trimmed clip_avoid list (brand/holiday words only) and baking-action clip searches; Tue Dec 22 09:00 pickup-day tip + 19:30 quiet-January pricing statement. Captions follow the owner decision of 12-14 (link in bio; no Pexels credit). make_videos.py now skips a post with no clip instead of failing the whole batch; Pexels search per_page 80. Run 1 (12-19): Mon payment-rules v2 (batter through a sieve, Cansu Hangül) and friends-family v2 (chocolate sauce over profiteroles, Talha Kuğu) approved by eye; Tue pickup (pink background, card) and quiet-January (rainbow pancakes) rejected -> re-render with cookie searches (last try this run). Run 2 cancelled before render: quiet-January statement was a 14-day repeat (posted Tue Dec 15) -> replaced by cc-1222-pm-own-price (copying another bakery's price). Run 2 (only Tue): pickup clip = Father's Day gift bag with printed text, own-price clip = green backdrop + lettuce + pink sleeve -> both rejected by eye. Stopped (2 renders this run). Next run: re-render cc-1222-am-pickup and cc-1222-pm-own-price with 'only' (content and captions ready). Run 12-20: Tue clips re-searched (third try, new queries); Wed Dec 23 added: 09:00 order-form tip (cc-1223-am-order-form), 19:30 round-up pricing statement (cc-1223-pm-round-down). Run 12-20 render 1: own-price (whipped cream piped onto hot chocolate), order-form (hand writing in notebook), round-down (hands, molten chocolate pudding) approved; pickup (gift box with pink ribbon, no food) rejected -> one last try with cookie-handling clips.",
  "schedule": {
   "start": "2026-12-21",
   "times_et": [
@@ -244,14 +244,14 @@
    "id": "cc-1222-am-pickup",
    "mode": "list",
    "cta_group": "tip",
-   "clip_query": "cookies in a box",
+   "clip_query": "hands holding chocolate chip cookie",
    "clip_backup_queries": [
-    "placing cookies in box",
-    "packing cookies",
-    "closing a cookie box",
-    "cookie box overhead",
-    "hands holding cookie box",
-    "stacking cookies"
+    "chocolate chip cookies on tray",
+    "cookies cooling on rack",
+    "shortbread cookies close up",
+    "oatmeal cookies on tray",
+    "scooping cookie dough",
+    "breaking a cookie in half"
    ],
    "on_screen": "Porch or door?\n5 ways to make Christmas pickup day smooth",
    "pointer": "Read the caption ↓",
