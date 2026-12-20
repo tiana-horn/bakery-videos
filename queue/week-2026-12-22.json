@@ -1,6 +1,6 @@
 {
   "batch_id": "week-2026-12-22",
-  "created": "2026-12-19T10:41:50",
+  "created": "2026-12-20T10:30:13",
   "approval": "auto_owner_decision_2026-11-27",
   "posts": [
     {
@@ -97,7 +97,7 @@
     },
     {
       "id": "cc-1222-am-pickup",
-      "status": "rejected",
+      "status": "pending",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1222-am-pickup.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1222-am-pickup.jpg",
@@ -120,11 +120,11 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_8342391.mp4",
-        "pexels_id": 8342391,
-        "pexels_page": "https://www.pexels.com/video/wooden-item-with-message-and-a-paper-bag-8342391/",
-        "credit_name": "RDNE Stock project",
-        "credit_url": "https://www.pexels.com/@rdne",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_3927380.mp4",
+        "pexels_id": 3927380,
+        "pexels_page": "https://www.pexels.com/video/hands-hand-pattern-gift-3927380/",
+        "credit_name": "cottonbro studio",
+        "credit_url": "https://www.pexels.com/@cottonbro",
         "duration": 8,
         "face_check": "passed"
       },
@@ -138,9 +138,7 @@
         "volume": 0.55
       },
       "slot": "2026-12-22T09:00",
-      "suggested_day": "Tue Dec 22",
-      "rejected_at": "2026-12-19T10:42:22",
-      "note": "12-19 run 2: Father's Day gift bag with text / green-tinted backdrop, lettuce, pink sleeve"
+      "suggested_day": "Tue Dec 22"
     },
     {
       "id": "cc-1222-pm-quiet-january",
@@ -191,7 +189,7 @@
     },
     {
       "id": "cc-1222-pm-own-price",
-      "status": "rejected",
+      "status": "pending",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1222-pm-own-price.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1222-pm-own-price.jpg",
@@ -214,12 +212,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_8845214.mp4",
-        "pexels_id": 8845214,
-        "pexels_page": "https://www.pexels.com/video/chocolate-and-lettuce-together-8845214/",
-        "credit_name": "Yaroslav Shuraev",
-        "credit_url": "https://www.pexels.com/@yaroslav-shuraev",
-        "duration": 12,
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_30781979.mp4",
+        "pexels_id": 30781979,
+        "pexels_page": "https://www.pexels.com/video/whipped-cream-topping-on-chocolate-milkshake-30781979/",
+        "credit_name": "aksinfo7 universe",
+        "credit_url": "https://www.pexels.com/@aksinfo7",
+        "duration": 66,
         "face_check": "passed"
       },
       "music": {
@@ -232,9 +230,97 @@
         "volume": 0.55
       },
       "slot": "2026-12-22T19:30",
-      "suggested_day": "Tue Dec 22",
-      "rejected_at": "2026-12-19T10:42:22",
-      "note": "12-19 run 2: Father's Day gift bag with text / green-tinted backdrop, lettuce, pink sleeve"
+      "suggested_day": "Tue Dec 22"
+    },
+    {
+      "id": "cc-1223-am-order-form",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1223-am-order-form.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1223-am-order-form.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "DM or form: how do most of your orders arrive? Orders that come in by message usually take five or six replies before you know what, how many, when and how they'll pay. A simple order form does that work for you. Five ways to set one up before January:\n\n1. Use one link for every order. Put it on your menu, your profile and your reply to every \"how do I order?\" message.\n\n2. Make the key questions required. Name, phone or email, cookies and quantities, pickup or delivery date. No blank answers to chase.\n\n3. Offer pickup windows to choose from. People pick from your times instead of asking for theirs.\n\n4. Put the payment step on the form. Say how to pay and when the order counts as confirmed, for example once the deposit is in.\n\n5. Send the same short reply to every form. \"Got it, here's your total and pickup window\" saves you writing it from scratch each time.\n\nA form doesn't make you less friendly. It means the friendly part of the chat isn't buried under order details.\n\nFree cookie pricing cheat sheet at the link in my bio\n\n#homebakery #cookiebusiness #bakingbusiness #cookieorders",
+      "tiktok_caption": "One link, required questions, pickup windows, a payment step, one short reply. Free cheat sheet at the link in my bio #homebakery #cookiebusiness",
+      "pinterest": {
+        "title": "Cookie Order Form Tips: 5 Ways to Take Orders Without the Back-and-Forth",
+        "description": "Home bakery order form tips: use one order link, make name, contact, cookies, quantities and pickup date required, offer pickup windows, add the payment and deposit step, and send one short confirmation reply. Set up your cookie business order system for 2027.",
+        "link": null,
+        "board": "Home Bakery Business Tips",
+        "board_service_id": "264727353035915484"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_32421244.mp4",
+        "pexels_id": 32421244,
+        "pexels_page": "https://www.pexels.com/video/close-up-of-hand-writing-in-notebook-at-desk-32421244/",
+        "credit_name": "Jakub Zerdzicki",
+        "credit_url": "https://www.pexels.com/@jakubzerdzicki",
+        "duration": 19,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "magical-moment.mp3",
+        "title": "Magical moment",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 40.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-23T09:00",
+      "suggested_day": "Wed Dec 23"
+    },
+    {
+      "id": "cc-1223-pm-round-down",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1223-pm-round-down.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1223-pm-round-down.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "It happens on almost every menu. The numbers say a cookie should be 3.80, and it goes on the menu at 3.50 because that looks nicer, feels kinder or matches what you charged last year. Thirty cents doesn't sound like much. But it comes off every single cookie, on every order, all year, and nobody asked for it. (EXAMPLE NUMBERS.)\n\nWhen your cost math lands on an awkward number, round up to the next clean price, not down. 3.80 becomes 4.00, and the extra covers the costs you forgot to count: the broken cookie, the extra box, the message you answered at 10 PM. Customers rarely notice a friendly number. You'll notice the difference by March.\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
+      "tiktok_caption": "Your math says 3.80, the menu says 3.50? That's a discount on every cookie. Round up to a clean price, not down. #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "How to Price Cookies: Round Your Price Up, Not Down",
+        "description": "Cookie pricing tip for home bakers: rounding your price down to look friendlier is a discount on every cookie. When your cost math lands on an awkward number, round up to the next clean price. Example numbers only. Set profitable cookie prices for 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_37751740.mp4",
+        "pexels_id": 37751740,
+        "pexels_page": "https://www.pexels.com/video/delicious-chocolate-dessert-in-clay-pot-37751740/",
+        "credit_name": "Gizem Gökce",
+        "credit_url": "https://www.pexels.com/@gizem-gokce-1072613075",
+        "duration": 11,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "a-very-happy-christmas.mp3",
+        "title": "A Very Happy Christmas",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 50.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-23T19:30",
+      "suggested_day": "Wed Dec 23"
     }
   ]
 }
