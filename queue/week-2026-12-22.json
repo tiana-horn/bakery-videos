@@ -1,6 +1,6 @@
 {
   "batch_id": "week-2026-12-22",
-  "created": "2026-12-21T10:34:31",
+  "created": "2026-12-21T10:37:35",
   "approval": "auto_owner_decision_2026-11-27",
   "posts": [
     {
@@ -328,7 +328,7 @@
     },
     {
       "id": "cc-1224-am-round-up-kindly",
-      "status": "rejected",
+      "status": "pending",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1224-am-round-up-kindly.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1224-am-round-up-kindly.jpg",
@@ -351,12 +351,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_30243559.mp4",
-        "pexels_id": 30243559,
-        "pexels_page": "https://www.pexels.com/video/close-up-peeling-fruit-with-peeler-in-monochrome-30243559/",
-        "credit_name": "Sergei Starostin",
-        "credit_url": "https://www.pexels.com/@sejio402",
-        "duration": 23,
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_18904819.mp4",
+        "pexels_id": 18904819,
+        "pexels_page": "https://www.pexels.com/video/preparing-keto-back-ribs-meal-18904819/",
+        "credit_name": "Abdulrahman Mobaraki",
+        "credit_url": "https://www.pexels.com/@d7me1999",
+        "duration": 7,
         "face_check": "passed"
       },
       "music": {
@@ -369,13 +369,11 @@
         "volume": 0.55
       },
       "slot": "2026-12-24T09:00",
-      "suggested_day": "Thu Dec 24",
-      "rejected_at": "2026-12-21T10:35:31",
-      "note": ""
+      "suggested_day": "Thu Dec 24"
     },
     {
       "id": "cc-1224-pm-not-every-too-expensive",
-      "status": "rejected",
+      "status": "pending",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1224-pm-not-every-too-expensive.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1224-pm-not-every-too-expensive.jpg",
@@ -398,12 +396,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_10397172.mp4",
-        "pexels_id": 10397172,
-        "pexels_page": "https://www.pexels.com/video/close-up-of-a-stack-of-saucers-10397172/",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_10568460.mp4",
+        "pexels_id": 10568460,
+        "pexels_page": "https://www.pexels.com/video/close-up-of-a-stack-of-plates-10568460/",
         "credit_name": "Ron Lach",
         "credit_url": "https://www.pexels.com/@ron-lach",
-        "duration": 13,
+        "duration": 18,
         "face_check": "passed"
       },
       "music": {
@@ -416,9 +414,7 @@
         "volume": 0.55
       },
       "slot": "2026-12-24T19:30",
-      "suggested_day": "Thu Dec 24",
-      "rejected_at": "2026-12-21T10:35:31",
-      "note": ""
+      "suggested_day": "Thu Dec 24"
     }
   ]
 }
