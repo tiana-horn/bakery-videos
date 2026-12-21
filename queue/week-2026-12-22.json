@@ -1,6 +1,6 @@
 {
   "batch_id": "week-2026-12-22",
-  "created": "2026-12-20T10:32:58",
+  "created": "2026-12-21T10:34:31",
   "approval": "auto_owner_decision_2026-11-27",
   "posts": [
     {
@@ -325,6 +325,96 @@
       "slot": "2026-12-23T19:30",
       "suggested_day": "Wed Dec 23",
       "approved_at": "2026-12-20T10:31:36"
+    },
+    {
+      "id": "cc-1224-am-round-up-kindly",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1224-am-round-up-kindly.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1224-am-round-up-kindly.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Afraid customers will say it's too much if you round up? Most never notice a clean price. What they notice is a nervous one. Five calm ways to round your price up (EXAMPLE NUMBERS):\n\n1. Round to the next clean number, always up. If your math lands on 3.80, the menu says 4.00. Decide this rule once and stop debating every cookie.\n\n2. Price the box, not only the cookie. A box of 6 at 24.00 reads easier than 6 cookies at 3.80 each, and people compare boxes, not single cookies.\n\n3. Write the price once, plainly. No \"only\", no \"sorry it went up\", no smaller font. A calm price looks like a fair price.\n\n4. Have one short reply ready for \"that's a lot\". For example: \"That covers the butter, the boxes and the hours. Happy to suggest a smaller box if that helps.\"\n\n5. Offer a smaller size instead of a smaller price. A box of 4 keeps your price per cookie the same and still gives them a yes.\n\nRounding up isn't greedy. It's the cost you forgot to count, finally on the menu.\n\nFree cookie pricing cheat sheet at the link in my bio\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
+      "tiktok_caption": "Round up, price the box, say it plainly, one reply ready, a smaller box. Free cheat sheet at the link in my bio #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "How to Raise Cookie Prices Without Losing Customers: 5 Calm Ways to Round Up",
+        "description": "Cookie pricing tips for home bakers: round your price up to the next clean number, price the box instead of the single cookie, write the price plainly, keep one short reply ready for price questions and offer a smaller box instead of a smaller price. Example numbers only. Profitable cookie prices for 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_30243559.mp4",
+        "pexels_id": 30243559,
+        "pexels_page": "https://www.pexels.com/video/close-up-peeling-fruit-with-peeler-in-monochrome-30243559/",
+        "credit_name": "Sergei Starostin",
+        "credit_url": "https://www.pexels.com/@sejio402",
+        "duration": 23,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "summers-here.mp3",
+        "title": "Summer's Here",
+        "artist": "Ahjay Stelino",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 43.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-24T09:00",
+      "suggested_day": "Thu Dec 24"
+    },
+    {
+      "id": "cc-1224-pm-not-every-too-expensive",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1224-pm-not-every-too-expensive.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1224-pm-not-every-too-expensive.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Every home baker hears it sooner or later: \"that's too expensive.\" The first instinct is to fix it, to knock something off, to explain every cost, to promise it won't happen again. But a comment about price is not a bill you have to pay. Sometimes it's a person checking. Sometimes it's someone who was never going to order. And sometimes it's simply a budget that doesn't match your box this week.\n\nNone of those are solved by a cheaper cookie. Your price covers your butter, your boxes and your hours, and it was set before anyone asked. A calm \"I understand, the smaller box might suit you better\" keeps the door open without taking money off every order that comes after it. The people who value what you bake will come back. Price for them.\n\n#cookiepricing #homebakery #cookiebusiness #smallbusinesstips",
+      "tiktok_caption": "\"Too expensive\" is a comment, not a bill. Keep your price, offer a smaller box, keep the door open. #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "Customer Says Your Cookies Are Too Expensive? Keep Your Price",
+        "description": "Pricing mindset for home bakers: not every \"too expensive\" comment needs a cheaper price. Your cookie price covers ingredients, packaging and your time. Offer a smaller box instead of a discount and keep your bakery prices profitable for 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_10397172.mp4",
+        "pexels_id": 10397172,
+        "pexels_page": "https://www.pexels.com/video/close-up-of-a-stack-of-saucers-10397172/",
+        "credit_name": "Ron Lach",
+        "credit_url": "https://www.pexels.com/@ron-lach",
+        "duration": 13,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "feeling-happy.mp3",
+        "title": "Feeling Happy",
+        "artist": "Ahjay Stelino",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 44.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-24T19:30",
+      "suggested_day": "Thu Dec 24"
     }
   ]
 }
