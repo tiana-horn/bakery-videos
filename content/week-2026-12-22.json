@@ -1,7 +1,7 @@
 {
  "batch_id": "week-2026-12-22",
  "approval": "auto_owner_decision_2026-11-27",
- "notes": "Content Creator run 2026-12-19: Mon Dec 21 Reels retried (v2) with a trimmed clip_avoid list (brand/holiday words only) and baking-action clip searches; Tue Dec 22 09:00 pickup-day tip + 19:30 quiet-January pricing statement. Captions follow the owner decision of 12-14 (link in bio; no Pexels credit). make_videos.py now skips a post with no clip instead of failing the whole batch; Pexels search per_page 80. Run 1 (12-19): Mon payment-rules v2 (batter through a sieve, Cansu Hangül) and friends-family v2 (chocolate sauce over profiteroles, Talha Kuğu) approved by eye; Tue pickup (pink background, card) and quiet-January (rainbow pancakes) rejected -> re-render with cookie searches (last try this run). Run 2 cancelled before render: quiet-January statement was a 14-day repeat (posted Tue Dec 15) -> replaced by cc-1222-pm-own-price (copying another bakery's price). Run 2 (only Tue): pickup clip = Father's Day gift bag with printed text, own-price clip = green backdrop + lettuce + pink sleeve -> both rejected by eye. Stopped (2 renders this run). Next run: re-render cc-1222-am-pickup and cc-1222-pm-own-price with 'only' (content and captions ready). Run 12-20: Tue clips re-searched (third try, new queries); Wed Dec 23 added: 09:00 order-form tip (cc-1223-am-order-form), 19:30 round-up pricing statement (cc-1223-pm-round-down). Run 12-20 render 1: own-price (whipped cream piped onto hot chocolate), order-form (hand writing in notebook), round-down (hands, molten chocolate pudding) approved; pickup (gift box with pink ribbon, no food) rejected -> one last try with cookie-handling clips. Run 12-21: Thu Dec 24 added: 09:00 Objection->Answer tip (cc-1224-am-round-up-kindly, answers Wed round-down statement) and 19:30 'too expensive' variant statement (cc-1224-pm-not-every-too-expensive).",
+ "notes": "Content Creator run 2026-12-19: Mon Dec 21 Reels retried (v2) with a trimmed clip_avoid list (brand/holiday words only) and baking-action clip searches; Tue Dec 22 09:00 pickup-day tip + 19:30 quiet-January pricing statement. Captions follow the owner decision of 12-14 (link in bio; no Pexels credit). make_videos.py now skips a post with no clip instead of failing the whole batch; Pexels search per_page 80. Run 1 (12-19): Mon payment-rules v2 (batter through a sieve, Cansu Hangül) and friends-family v2 (chocolate sauce over profiteroles, Talha Kuğu) approved by eye; Tue pickup (pink background, card) and quiet-January (rainbow pancakes) rejected -> re-render with cookie searches (last try this run). Run 2 cancelled before render: quiet-January statement was a 14-day repeat (posted Tue Dec 15) -> replaced by cc-1222-pm-own-price (copying another bakery's price). Run 2 (only Tue): pickup clip = Father's Day gift bag with printed text, own-price clip = green backdrop + lettuce + pink sleeve -> both rejected by eye. Stopped (2 renders this run). Next run: re-render cc-1222-am-pickup and cc-1222-pm-own-price with 'only' (content and captions ready). Run 12-20: Tue clips re-searched (third try, new queries); Wed Dec 23 added: 09:00 order-form tip (cc-1223-am-order-form), 19:30 round-up pricing statement (cc-1223-pm-round-down). Run 12-20 render 1: own-price (whipped cream piped onto hot chocolate), order-form (hand writing in notebook), round-down (hands, molten chocolate pudding) approved; pickup (gift box with pink ribbon, no food) rejected -> one last try with cookie-handling clips. Run 12-21: Thu Dec 24 added: 09:00 Objection->Answer tip (cc-1224-am-round-up-kindly, answers Wed round-down statement) and 19:30 'too expensive' variant statement (cc-1224-pm-not-every-too-expensive). Run 12-21 render 1: Thu AM clip (monochrome fruit peeling) and Thu PM clip (saucers, pink floral wallpaper, no food) rejected -> one retry with cookie searches.",
  "schedule": {
   "start": "2026-12-21",
   "times_et": [
@@ -637,21 +637,27 @@
     "valentine",
     "vegetable",
     "waffle",
-    "wine"
+    "wine",
+    "floral",
+    "wallpaper",
+    "monochrome",
+    "black and white",
+    "peeling",
+    "fruit"
    ],
    "id": "cc-1224-am-round-up-kindly",
    "mode": "list",
    "cta_group": "tip",
-   "clip_query": "cutting cookie dough with cookie cutter",
+   "clip_query": "scooping cookie dough onto baking sheet",
    "clip_backup_queries": [
-    "placing cookies on baking tray",
-    "sprinkling sugar on cookies",
-    "rolling cookie dough",
-    "cookies cooling on rack",
-    "shortbread cookies close up",
-    "piping icing on cookies"
+    "placing cookie dough balls on tray",
+    "taking cookies out of oven",
+    "chocolate chip cookies baking",
+    "hands packing cookies in box",
+    "cookies on baking tray",
+    "icing sugar cookies"
    ],
-   "on_screen": "Afraid they'll say it's too much?\n5 calm ways to round your price up",
+   "on_screen": "Afraid it's too much?\n5 calm ways to round your price up",
    "pointer": "Read the caption ↓",
    "caption": "Afraid customers will say it's too much if you round up? Most never notice a clean price. What they notice is a nervous one. Five calm ways to round your price up (EXAMPLE NUMBERS):\n\n1. Round to the next clean number, always up. If your math lands on 3.80, the menu says 4.00. Decide this rule once and stop debating every cookie.\n\n2. Price the box, not only the cookie. A box of 6 at 24.00 reads easier than 6 cookies at 3.80 each, and people compare boxes, not single cookies.\n\n3. Write the price once, plainly. No \"only\", no \"sorry it went up\", no smaller font. A calm price looks like a fair price.\n\n4. Have one short reply ready for \"that's a lot\". For example: \"That covers the butter, the boxes and the hours. Happy to suggest a smaller box if that helps.\"\n\n5. Offer a smaller size instead of a smaller price. A box of 4 keeps your price per cookie the same and still gives them a yes.\n\nRounding up isn't greedy. It's the cost you forgot to count, finally on the menu.\n\nFree cookie pricing cheat sheet at the link in my bio",
    "tiktok_caption": "Round up, price the box, say it plainly, one reply ready, a smaller box. Free cheat sheet at the link in my bio",
@@ -737,19 +743,27 @@
     "valentine",
     "vegetable",
     "waffle",
-    "wine"
+    "wine",
+    "floral",
+    "wallpaper",
+    "saucer",
+    "saucers",
+    "teapot",
+    "monochrome",
+    "black and white",
+    "fruit"
    ],
    "id": "cc-1224-pm-not-every-too-expensive",
    "mode": "line",
    "cta_group": "statement",
-   "clip_query": "breaking chocolate chip cookie in half",
+   "clip_query": "breaking a chocolate chip cookie",
    "clip_backup_queries": [
-    "dipping cookie in milk",
-    "stack of cookies close up",
-    "chocolate chip cookies on tray",
-    "pouring chocolate on cookies",
-    "dusting powdered sugar on cookies",
-    "cookies on plate close up"
+    "chocolate chip cookies close up",
+    "stack of cookies",
+    "dunking cookie in milk",
+    "cookie dough mixing bowl",
+    "cookies cooling rack",
+    "drizzling chocolate on cookies"
    ],
    "on_screen": "Not every \"too expensive\"\nneeds a cheaper price.",
    "caption": "Every home baker hears it sooner or later: \"that's too expensive.\" The first instinct is to fix it, to knock something off, to explain every cost, to promise it won't happen again. But a comment about price is not a bill you have to pay. Sometimes it's a person checking. Sometimes it's someone who was never going to order. And sometimes it's simply a budget that doesn't match your box this week.\n\nNone of those are solved by a cheaper cookie. Your price covers your butter, your boxes and your hours, and it was set before anyone asked. A calm \"I understand, the smaller box might suit you better\" keeps the door open without taking money off every order that comes after it. The people who value what you bake will come back. Price for them.",
