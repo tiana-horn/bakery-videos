@@ -493,7 +493,8 @@ def main():
             try:
                 info = find_clip([post["clip_query"], *post.get("clip_backup_queries", [])], ROOT / "clips",
                                  min_seconds=seconds, exclude=post.get("clip_exclude", []),
-                                 start=post.get("clip_start", 0.0), avoid=post.get("clip_avoid", []))
+                                 start=post.get("clip_start", 0.0), avoid=post.get("clip_avoid", []),
+                                 require=post.get("clip_require", []))
             except RuntimeError as e:
                 # one post without a clip no longer stops the rest of the batch
                 print(f"SKIPPED {post['id']}: {e}")

@@ -86,7 +86,7 @@ def _thumbs_have_face(video, tmp_dir):
     return False
 
 
-def find_clip(queries, cache_dir, min_seconds=6, key=None, allow_reuse=False, exclude=(), start=0.0, avoid=()):
+def find_clip(queries, cache_dir, min_seconds=6, key=None, allow_reuse=False, exclude=(), start=0.0, avoid=(), require=()):
     """Return dict(path, credit_name, credit_url, pexels_id, duration, face_check) for a fresh, faceless clip.
 
     queries: one search, or a list tried in order (e.g. the post's clip_query then its backups).
@@ -127,6 +127,7 @@ def find_clip(queries, cache_dir, min_seconds=6, key=None, allow_reuse=False, ex
                     candidates.append(v)
     topic = frozenset(x for q in queries for x in q.lower().split() if x not in STOP)
     avoid_words = OFF_TOPIC | {a.lower() for a in avoid}
+    require_words = {r.lower() for r in require}
     candidates.sort(key=lambda v: _score(v, topic), reverse=True)   # stable: keeps Pexels' order within a score
 
     with tempfile.TemporaryDirectory() as tmp:
@@ -138,6 +139,8 @@ def find_clip(queries, cache_dir, min_seconds=6, key=None, allow_reuse=False, ex
                 continue
             if _slug_words(v) & (PERSON_WORDS | avoid_words):
                 continue
+            if require_words and not (_slug_words(v) & require_words):
+                continue   # post asked for an on-topic title word (e.g. cookie, dough, chocolate)
             if check and _thumbs_have_face(v, tmp):
                 block(vid, "face in preview frames")
                 continue
