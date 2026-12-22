@@ -1,6 +1,6 @@
 {
   "batch_id": "week-2026-12-22",
-  "created": "2026-12-22T10:29:15",
+  "created": "2026-12-22T10:33:10",
   "approval": "auto_owner_decision_2026-11-27",
   "posts": [
     {
@@ -374,7 +374,7 @@
     },
     {
       "id": "cc-1224-pm-not-every-too-expensive",
-      "status": "rejected",
+      "status": "pending",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1224-pm-not-every-too-expensive.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1224-pm-not-every-too-expensive.jpg",
@@ -397,12 +397,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_8943204.mp4",
-        "pexels_id": 8943204,
-        "pexels_page": "https://www.pexels.com/video/melted-chocolate-in-a-bowl-and-a-burning-incense-8943204/",
-        "credit_name": "Leeloo The First",
-        "credit_url": "https://www.pexels.com/@leeloothefirst",
-        "duration": 18,
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_34164558.mp4",
+        "pexels_id": 34164558,
+        "pexels_page": "https://www.pexels.com/video/delicious-slice-of-avocado-chocolate-cake-in-a-cafe-34164558/",
+        "credit_name": "Airam Dato-on",
+        "credit_url": "https://www.pexels.com/@airamdphoto",
+        "duration": 10,
         "face_check": "passed"
       },
       "music": {
@@ -415,9 +415,97 @@
         "volume": 0.55
       },
       "slot": "2026-12-24T19:30",
-      "suggested_day": "Thu Dec 24",
-      "rejected_at": "2026-12-22T10:30:22",
-      "note": "incense burner, not baking"
+      "suggested_day": "Thu Dec 24"
+    },
+    {
+      "id": "cc-1225-am-too-expensive-replies",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1225-am-too-expensive-replies.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1225-am-too-expensive-replies.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Someone said your cookies are too expensive? It stings, especially after a long week of baking. But you don't need a discount or a long explanation. You need one calm sentence you've already decided on. Five replies to keep ready:\n\n1. \"Thank you for asking! That price covers good butter, the box and the hours it takes to bake and decorate.\" Short, friendly, no apology.\n\n2. \"I have a smaller box that might suit you better.\" Offer less cookie, not a lower price per cookie.\n\n3. \"My prices are the same for everyone, so every order gets the same care.\" Useful when it's a friend or a regular.\n\n4. \"No problem at all, I hope I can bake for you another time.\" Let the conversation end kindly. Not every message has to become an order.\n\n5. Say nothing extra. Answer the question they actually asked (price, size, pickup) and stop. Over-explaining makes a fair price sound shaky.\n\nSave these in your phone notes now, so the next \"that's a lot\" gets a calm answer instead of a discount.\n\nFree cookie pricing cheat sheet at the link in my bio\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
+      "tiktok_caption": "Thank them, offer a smaller box, one price for all, end kindly, don't over-explain. Free cheat sheet at the link in my bio #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "What to Say When Customers Say Your Cookies Are Too Expensive: 5 Calm Replies",
+        "description": "How to respond to price objections as a home baker: thank them and name what the price covers, offer a smaller box instead of a discount, keep one price for everyone, end the conversation kindly and don't over-explain. Calm replies for bakery price questions in 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_7119886.mp4",
+        "pexels_id": 7119886,
+        "pexels_page": "https://www.pexels.com/video/close-up-video-of-a-cake-7119886/",
+        "credit_name": "Pavel Danilyuk",
+        "credit_url": "https://www.pexels.com/@pavel-danilyuk",
+        "duration": 14,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "magical-moment.mp3",
+        "title": "Magical moment",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 40.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-25T09:00",
+      "suggested_day": "Fri Dec 25"
+    },
+    {
+      "id": "cc-1225-pm-grocery-dozen",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1225-pm-grocery-dozen.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-22/cc-1225-pm-grocery-dozen.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Sooner or later someone says it: \"I can get a dozen at the store for less.\" And they can. A factory bakes thousands at a time, buys butter by the ton and never writes anyone's name on a box. Trying to match that price means paying for the difference yourself, in ingredients, hours and evenings.\n\nYour customers aren't buying the cheapest dozen in town. They're buying cookies baked this week, by someone they know, for their table. That's a different product, and it gets a different price. Let the store be the store. Price for the people who came to you on purpose.\n\n#cookiepricing #homebakery #cookiebusiness #smallbusinesstips",
+      "tiktok_caption": "The store bakes thousands. You bake for someone by name. Different product, different price. #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "Homemade Cookies vs Store-Bought: Why Your Cookie Prices Can Be Higher",
+        "description": "Pricing mindset for home bakers: a grocery store dozen isn't your competition. Homemade cookies baked this week for a customer by name are a different product with a different price. Price your home bakery cookies for 2027 with confidence.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_37331203.mp4",
+        "pexels_id": 37331203,
+        "pexels_page": "https://www.pexels.com/video/delicious-turkish-baklava-dessert-close-up-37331203/",
+        "credit_name": "Murat Bilgin",
+        "credit_url": "https://www.pexels.com/@murat-bilgin-2160976514",
+        "duration": 16,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "summers-here.mp3",
+        "title": "Summer's Here",
+        "artist": "Ahjay Stelino",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 43.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-25T19:30",
+      "suggested_day": "Fri Dec 25"
     }
   ]
 }
