@@ -1,24 +1,24 @@
 {
   "batch_id": "week-2026-12-25",
-  "created": "2026-12-23T10:29:55",
+  "created": "2026-12-23T10:43:49",
   "approval": "auto_owner_decision_2026-11-27",
   "posts": [
     {
-      "id": "cc-1226-am-store-dozen-replies",
+      "id": "cc-1225-am-too-expensive-replies",
       "status": "pending",
       "preview_only": false,
-      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-25/cc-1226-am-store-dozen-replies.mp4",
-      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-25/cc-1226-am-store-dozen-replies.jpg",
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-25/cc-1225-am-too-expensive-replies.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-25/cc-1225-am-too-expensive-replies.jpg",
       "channels": [
         "instagram",
         "tiktok",
         "pinterest"
       ],
-      "instagram_caption": "\"I can get a dozen at the store for less.\" It's true, and you don't have to argue with it. You just need an answer you've already decided on, so the message doesn't turn into a discount. Five calm answers to keep ready:\n\n1. Agree, then name the difference. \"You're right, the store is cheaper. Mine are baked this week, for your order.\" No apology needed.\n\n2. Point to what they actually asked for. Custom colours, a name on the box, a Saturday pickup: those are things the store can't do.\n\n3. Offer a smaller order, not a smaller price. \"A box of 4 might be perfect for this one.\" The price per cookie stays the same.\n\n4. Keep one price for everyone. Changing it for one message means changing it for the next one too.\n\n5. Let it go kindly. \"No problem at all, I hope I can bake for you another time.\" Some people are shopping for the cheapest dozen in town. That's fine. They're not your customer this time.\n\nSave these in your phone notes, so the next store comparison gets a calm answer instead of a discount.\n\nFree cookie pricing cheat sheet at the link in my bio\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
-      "tiktok_caption": "Agree, name the difference, offer a smaller box, one price for all, let it go. Free cheat sheet at the link in my bio #cookiepricing #homebakery",
+      "instagram_caption": "Someone said your cookies are too expensive? It stings, especially after a long week of baking. But you don't need a discount or a long explanation. You need one calm sentence you've already decided on. Five replies to keep ready:\n\n1. \"Thank you for asking! That price covers good butter, the box and the hours it takes to bake and decorate.\" Short, friendly, no apology.\n\n2. \"I have a smaller box that might suit you better.\" Offer less cookie, not a lower price per cookie.\n\n3. \"My prices are the same for everyone, so every order gets the same care.\" Useful when it's a friend or a regular.\n\n4. \"No problem at all, I hope I can bake for you another time.\" Let the conversation end kindly. Not every message has to become an order.\n\n5. Say nothing extra. Answer the question they actually asked (price, size, pickup) and stop. Over-explaining makes a fair price sound shaky.\n\nSave these in your phone notes now, so the next \"that's a lot\" gets a calm answer instead of a discount.\n\nFree cookie pricing cheat sheet at the link in my bio\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
+      "tiktok_caption": "Thank them, offer a smaller box, one price for all, end kindly, don't over-explain. Free cheat sheet at the link in my bio #cookiepricing #homebakery",
       "pinterest": {
-        "title": "Homemade vs Store-Bought Cookies: What to Say When Customers Compare Prices",
-        "description": "What to say when a customer says the grocery store sells cookies for less: agree and name the difference, point to what the store can't do, offer a smaller box instead of a discount, keep one price for everyone and let it go kindly. Calm replies to bakery price objections for home bakers in 2027.",
+        "title": "What to Say When Customers Say Your Cookies Are Too Expensive: 5 Calm Replies",
+        "description": "How to respond to price objections as a home baker: thank them and name what the price covers, offer a smaller box instead of a discount, keep one price for everyone, end the conversation kindly and don't over-explain. Calm replies for bakery price questions in 2027.",
         "link": null,
         "board": "Cookie Pricing & Profit",
         "board_service_id": "264727353035915489"
@@ -28,11 +28,56 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_12058560.mp4",
-        "pexels_id": 12058560,
-        "pexels_page": "https://www.pexels.com/video/mixing-flour-on-frying-pan-12058560/",
-        "credit_name": "宇航 钱",
-        "credit_url": "https://www.pexels.com/@3525678",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_19895560.mp4",
+        "pexels_id": 19895560,
+        "pexels_page": "https://www.pexels.com/video/cutting-rolls-19895560/",
+        "credit_name": "Sergei Garenko",
+        "credit_url": "https://www.pexels.com/@sergei-garenko-897386755",
+        "duration": 12,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "magical-moment.mp3",
+        "title": "Magical moment",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 40.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-25T09:00",
+      "suggested_day": "Fri Dec 25"
+    },
+    {
+      "id": "cc-1225-pm-grocery-dozen",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-25/cc-1225-pm-grocery-dozen.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-25/cc-1225-pm-grocery-dozen.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "Sooner or later someone says it: \"I can get a dozen at the store for less.\" And they can. A factory bakes thousands at a time, buys butter by the ton and never writes anyone's name on a box. Trying to match that price means paying for the difference yourself, in ingredients, hours and evenings.\n\nYour customers aren't buying the cheapest dozen in town. They're buying cookies baked this week, by someone they know, for their table. That's a different product, and it gets a different price. Let the store be the store. Price for the people who came to you on purpose.\n\n#cookiepricing #homebakery #cookiebusiness #smallbusinesstips",
+      "tiktok_caption": "The store bakes thousands. You bake for someone by name. Different product, different price. #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "Homemade Cookies vs Store-Bought: Why Your Cookie Prices Can Be Higher",
+        "description": "Pricing mindset for home bakers: a grocery store dozen isn't your competition. Homemade cookies baked this week for a customer by name are a different product with a different price. Price your home bakery cookies for 2027 with confidence.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_7964880.mp4",
+        "pexels_id": 7964880,
+        "pexels_page": "https://www.pexels.com/video/cupcake-with-berry-and-cherry-toppings-7964880/",
+        "credit_name": "Felicity Tai",
+        "credit_url": "https://www.pexels.com/@felicity-tai",
         "duration": 10,
         "face_check": "passed"
       },
@@ -45,8 +90,8 @@
         "start": 43.0,
         "volume": 0.55
       },
-      "slot": "2026-12-26T09:00",
-      "suggested_day": "Sat Dec 26"
+      "slot": "2026-12-25T19:30",
+      "suggested_day": "Fri Dec 25"
     },
     {
       "id": "cc-1226-pm-price-catch-up",
@@ -73,12 +118,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_13726182.mp4",
-        "pexels_id": 13726182,
-        "pexels_page": "https://www.pexels.com/video/placing-dough-in-oven-13726182/",
-        "credit_name": "✨",
-        "credit_url": "https://www.pexels.com/@instssara",
-        "duration": 12,
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5430721.mp4",
+        "pexels_id": 5430721,
+        "pexels_page": "https://www.pexels.com/video/dipping-cinnamon-roll-to-the-cold-coffee-5430721/",
+        "credit_name": "Polina ⠀",
+        "credit_url": "https://www.pexels.com/@polina-kovaleva",
+        "duration": 8,
         "face_check": "passed"
       },
       "music": {
