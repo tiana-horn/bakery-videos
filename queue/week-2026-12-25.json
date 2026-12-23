@@ -5,7 +5,7 @@
   "posts": [
     {
       "id": "cc-1225-am-too-expensive-replies",
-      "status": "pending",
+      "status": "rejected",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-25/cc-1225-am-too-expensive-replies.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-25/cc-1225-am-too-expensive-replies.jpg",
@@ -46,11 +46,13 @@
         "volume": 0.55
       },
       "slot": "2026-12-25T09:00",
-      "suggested_day": "Fri Dec 25"
+      "suggested_day": "Fri Dec 25",
+      "rejected_at": "2026-12-23T10:44:44",
+      "note": ""
     },
     {
       "id": "cc-1225-pm-grocery-dozen",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-25/cc-1225-pm-grocery-dozen.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-25/cc-1225-pm-grocery-dozen.jpg",
@@ -91,11 +93,12 @@
         "volume": 0.55
       },
       "slot": "2026-12-25T19:30",
-      "suggested_day": "Fri Dec 25"
+      "suggested_day": "Fri Dec 25",
+      "approved_at": "2026-12-23T10:44:44"
     },
     {
       "id": "cc-1226-pm-price-catch-up",
-      "status": "pending",
+      "status": "rejected",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-25/cc-1226-pm-price-catch-up.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-25/cc-1226-pm-price-catch-up.jpg",
@@ -136,7 +139,9 @@
         "volume": 0.55
       },
       "slot": "2026-12-26T19:30",
-      "suggested_day": "Sat Dec 26"
+      "suggested_day": "Sat Dec 26",
+      "rejected_at": "2026-12-23T10:44:44",
+      "note": ""
     }
   ]
 }
