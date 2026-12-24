@@ -5,7 +5,7 @@
   "posts": [
     {
       "id": "cc-1226-pm-price-catch-up",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-26/cc-1226-pm-price-catch-up.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-26/cc-1226-pm-price-catch-up.jpg",
@@ -46,11 +46,12 @@
         "volume": 0.55
       },
       "slot": "2026-12-26T19:30",
-      "suggested_day": "Sat Dec 26"
+      "suggested_day": "Sat Dec 26",
+      "approved_at": "2026-12-24T10:34:35"
     },
     {
       "id": "cc-1227-am-why-price-up",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-26/cc-1227-am-why-price-up.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-26/cc-1227-am-why-price-up.jpg",
@@ -91,11 +92,12 @@
         "volume": 0.55
       },
       "slot": "2026-12-27T09:00",
-      "suggested_day": "Sun Dec 27"
+      "suggested_day": "Sun Dec 27",
+      "approved_at": "2026-12-24T10:34:35"
     },
     {
       "id": "cc-1227-pm-price-date",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-26/cc-1227-pm-price-date.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-26/cc-1227-pm-price-date.jpg",
@@ -136,7 +138,8 @@
         "volume": 0.55
       },
       "slot": "2026-12-27T19:30",
-      "suggested_day": "Sun Dec 27"
+      "suggested_day": "Sun Dec 27",
+      "approved_at": "2026-12-24T10:34:35"
     }
   ]
 }
