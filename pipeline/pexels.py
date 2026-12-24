@@ -86,7 +86,7 @@ def _thumbs_have_face(video, tmp_dir):
     return False
 
 
-def find_clip(queries, cache_dir, min_seconds=6, key=None, allow_reuse=False, exclude=(), start=0.0, avoid=(), require=()):
+def find_clip(queries, cache_dir, min_seconds=6, key=None, allow_reuse=False, exclude=(), start=0.0, avoid=(), require=(), orientations=("portrait",)):
     """Return dict(path, credit_name, credit_url, pexels_id, duration, face_check) for a fresh, faceless clip.
 
     queries: one search, or a list tried in order (e.g. the post's clip_query then its backups).
@@ -119,8 +119,9 @@ def find_clip(queries, cache_dir, min_seconds=6, key=None, allow_reuse=False, ex
     seen, candidates = set(), []
     for q in queries:
         searches = [q] if "hand" in q.lower() else [f"{q} hands close up", q]
-        for sq in searches:
-            params = urllib.parse.urlencode({"query": sq, "orientation": "portrait", "size": "medium", "per_page": 80})
+        for sq, ori in [(a, o) for o in orientations for a in searches]:
+            # landscape clips are centre-cropped to 9:16 by make_videos.py (scale ... increase, crop)
+            params = urllib.parse.urlencode({"query": sq, "orientation": ori, "size": "medium", "per_page": 80})
             for v in _get(f"{API}?{params}", key).get("videos", []):
                 if v["id"] not in seen:
                     seen.add(v["id"])
