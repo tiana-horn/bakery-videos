@@ -1,0 +1,97 @@
+{
+  "batch_id": "week-2026-12-28",
+  "created": "2026-12-25T10:30:48",
+  "approval": "auto_owner_decision_2026-11-27",
+  "posts": [
+    {
+      "id": "cc-1228-am-price-countdown",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-28/cc-1228-am-price-countdown.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-28/cc-1228-am-price-countdown.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "New prices on January 15? Give your regulars a clear, calm runway and the change will feel fair instead of sudden. A 5-step countdown:\n\n1. Today: work out the new price first. Re-check your batch costs, boxes and card fees, then add your time. Decide the number before you write a single word.\n\n2. Three weeks out: tell your best regulars yourself. A short personal message: \"From January 15 my prices change. I wanted you to hear it from me first.\"\n\n3. Two weeks out: post it once, clearly. The new menu, the start date and one line on why: \"My costs went up this year, so my prices did too.\"\n\n4. One week out: remind, don't apologise. \"Last week to order at the old prices.\" Many regulars order once more, which gives you a busy week before the change.\n\n5. January 15: update your menu everywhere. Order form, bio, price list and saved replies. Then stop explaining and keep baking.\n\nSave this and put the dates in your calendar today.\n\nFree cookie pricing cheat sheet at the link in my bio\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
+      "tiktok_caption": "Price first, tell regulars, post once, remind, update. Free cheat sheet at the link in my bio #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "Bakery Price Increase Timeline: A 5-Step Countdown for January",
+        "description": "How to tell customers about a price increase at your home bakery: decide the new price first, tell your regulars three weeks ahead, post once two weeks ahead, remind them a week before and update your menu on the start date. A calm price increase plan for raising bakery prices in January 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5309782.mp4",
+        "pexels_id": 5309782,
+        "pexels_page": "https://www.pexels.com/video/freshly-baked-cookies-in-a-baking-tray-5309782/",
+        "credit_name": "Pavel Danilyuk",
+        "credit_url": "https://www.pexels.com/@pavel-danilyuk",
+        "duration": 12,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "magical-moment.mp3",
+        "title": "Magical moment",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 40.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-28T09:00",
+      "suggested_day": "Mon Dec 28"
+    },
+    {
+      "id": "cc-1228-pm-shout-out",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-28/cc-1228-pm-shout-out.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-28/cc-1228-pm-shout-out.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "\"Can I get a discount if I share your page?\" It sounds like a fair trade. But a share costs them a tap, and the cookies cost you butter, flour, boxes and an evening. One of those is paid for at the grocery store, and it isn't the shout-out.\n\nYou can still say thank you for sharing. Thank them warmly, tag them back, maybe slip in a note. Just keep the price the same for everyone. Word of mouth is wonderful, and it grows best when every order also covers your costs.\n\n#cookiepricing #homebakery #cookiebusiness #smallbusinesstips",
+      "tiktok_caption": "A share costs them a tap. The cookies cost you butter and an evening. Keep one price. #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "Should You Give a Discount for a Shout-Out? Pricing Tips for Home Bakers",
+        "description": "Customers asking for a discount in exchange for sharing your page? A shout-out is kind, but it doesn't cover ingredients, boxes or your time. How home bakers can say thank you for word of mouth and still keep one price for everyone in 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_4589097.mp4",
+        "pexels_id": 4589097,
+        "pexels_page": "https://www.pexels.com/video/close-up-video-of-a-chocolate-brownies-4589097/",
+        "credit_name": "Lukas",
+        "credit_url": "https://www.pexels.com/@lukas-2303529",
+        "duration": 35,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "magical-moment.mp3",
+        "title": "Magical moment",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 40.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-28T19:30",
+      "suggested_day": "Mon Dec 28"
+    }
+  ]
+}
