@@ -5,7 +5,7 @@
   "posts": [
     {
       "id": "cc-1229-am-shout-out-replies",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-29/cc-1229-am-shout-out-replies.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-29/cc-1229-am-shout-out-replies.jpg",
@@ -46,11 +46,12 @@
         "volume": 0.55
       },
       "slot": "2026-12-29T09:00",
-      "suggested_day": "Tue Dec 29"
+      "suggested_day": "Tue Dec 29",
+      "approved_at": "2026-12-26T10:40:21"
     },
     {
       "id": "cc-1229-pm-just-cookies",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-29/cc-1229-pm-just-cookies.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-29/cc-1229-pm-just-cookies.jpg",
@@ -91,7 +92,8 @@
         "volume": 0.55
       },
       "slot": "2026-12-29T19:30",
-      "suggested_day": "Tue Dec 29"
+      "suggested_day": "Tue Dec 29",
+      "approved_at": "2026-12-26T10:40:21"
     }
   ]
 }
