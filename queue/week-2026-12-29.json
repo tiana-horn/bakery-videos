@@ -1,6 +1,6 @@
 {
   "batch_id": "week-2026-12-29",
-  "created": "2026-12-26T10:33:27",
+  "created": "2026-12-26T10:38:45",
   "approval": "auto_owner_decision_2026-11-27",
   "posts": [
     {
@@ -28,12 +28,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6137981.mp4",
-        "pexels_id": 6137981,
-        "pexels_page": "https://www.pexels.com/video/decorating-chocolate-brownies-for-christmas-6137981/",
-        "credit_name": "Nicole Michalou",
-        "credit_url": "https://www.pexels.com/@nicole-michalou",
-        "duration": 15,
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5666027.mp4",
+        "pexels_id": 5666027,
+        "pexels_page": "https://www.pexels.com/video/breaking-chocolate-tablet-into-bits-5666027/",
+        "credit_name": "ROMAN ODINTSOV",
+        "credit_url": "https://www.pexels.com/@roman-odintsov",
+        "duration": 28,
         "face_check": "passed"
       },
       "music": {
@@ -73,12 +73,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_27818226.mp4",
-        "pexels_id": 27818226,
-        "pexels_page": "https://www.pexels.com/video/a-baking-sheet-with-cookies-on-it-in-the-kitchen-27818226/",
-        "credit_name": "Image Hunter",
-        "credit_url": "https://www.pexels.com/@image-hunter-281453274",
-        "duration": 11,
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6138253.mp4",
+        "pexels_id": 6138253,
+        "pexels_page": "https://www.pexels.com/video/flattening-a-chocolate-dough-with-a-rolling-pin-6138253/",
+        "credit_name": "Nicole Michalou",
+        "credit_url": "https://www.pexels.com/@nicole-michalou",
+        "duration": 18,
         "face_check": "passed"
       },
       "music": {
