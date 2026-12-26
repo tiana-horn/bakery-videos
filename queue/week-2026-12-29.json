@@ -1,0 +1,97 @@
+{
+  "batch_id": "week-2026-12-29",
+  "created": "2026-12-26T10:33:27",
+  "approval": "auto_owner_decision_2026-11-27",
+  "posts": [
+    {
+      "id": "cc-1229-am-shout-out-replies",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-29/cc-1229-am-shout-out-replies.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-29/cc-1229-am-shout-out-replies.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "\"Can I get a discount if I share your page?\" A share is kind, but it doesn't pay for butter. You can say a real thank you without changing your price. Five kind replies to keep ready:\n\n1. Thank them first. \"That's so kind of you to offer to share, thank you!\" Start warm: they meant well.\n\n2. Keep one price for everyone. \"My prices are the same for everyone, so every order is fair.\" Nothing to explain or undo later.\n\n3. Offer a thank-you you control. \"I'd love to tag you back and tuck a little note in your box.\" A small gesture, not a discount.\n\n4. Ask for the share that helps most. \"The best shout-out is a photo when you pick up. I'd love to repost it.\" Let word of mouth be word of mouth.\n\n5. Close kindly and get back to the order. \"Which day works for you? I'll hold a box.\" Warm, short, done.\n\nSave these in your phone notes for the next time someone asks.\n\nFree cookie pricing cheat sheet at the link in my bio\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
+      "tiktok_caption": "Thank them, one price, a little note, ask for a pickup photo, back to the order. Free cheat sheet at the link in my bio #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "Customer Wants a Discount for a Shout-Out? 5 Kind Replies for Home Bakers",
+        "description": "What to say when a customer asks for a discount in exchange for sharing your page: thank them, keep one price for everyone, offer a thank-you you control, ask for a pickup photo and get back to the order. Kind replies to discount requests for home bakers in 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6137981.mp4",
+        "pexels_id": 6137981,
+        "pexels_page": "https://www.pexels.com/video/decorating-chocolate-brownies-for-christmas-6137981/",
+        "credit_name": "Nicole Michalou",
+        "credit_url": "https://www.pexels.com/@nicole-michalou",
+        "duration": 15,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "a-very-happy-christmas.mp3",
+        "title": "A Very Happy Christmas",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 50.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-29T09:00",
+      "suggested_day": "Tue Dec 29"
+    },
+    {
+      "id": "cc-1229-pm-just-cookies",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-29/cc-1229-pm-just-cookies.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-29/cc-1229-pm-just-cookies.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "\"It's just cookies\" usually comes right before \"so can it be cheaper?\" But a dozen cookies is a shopping trip, a mixing bowl, an oven running for hours, a sink full of trays, a box, a label and the Saturday you spent on all of it.\n\nYou don't have to argue with the word \"just\". You only have to price the whole thing: ingredients, packaging and the hours. The people who value it will pay for it, and the ones who don't were never going to be your regulars.\n\n#cookiepricing #homebakery #cookiebusiness #smallbusinesstips",
+      "tiktok_caption": "Just cookies? It's also your Saturday, your oven and your butter. Price the whole thing. #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "\"It's Just Cookies\": How Home Bakers Can Think About Pricing Their Time",
+        "description": "When a customer says it's just cookies, remember what a dozen really takes: ingredients, packaging, hours of baking and your weekend. A cookie pricing mindset for home bakers: price ingredients, packaging and time so every order pays you in 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_27818226.mp4",
+        "pexels_id": 27818226,
+        "pexels_page": "https://www.pexels.com/video/a-baking-sheet-with-cookies-on-it-in-the-kitchen-27818226/",
+        "credit_name": "Image Hunter",
+        "credit_url": "https://www.pexels.com/@image-hunter-281453274",
+        "duration": 11,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "a-very-happy-christmas.mp3",
+        "title": "A Very Happy Christmas",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 50.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-29T19:30",
+      "suggested_day": "Tue Dec 29"
+    }
+  ]
+}
