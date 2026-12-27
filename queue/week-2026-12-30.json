@@ -1,6 +1,6 @@
 {
   "batch_id": "week-2026-12-30",
-  "created": "2026-12-27T10:31:32",
+  "created": "2026-12-27T10:34:38",
   "approval": "auto_owner_decision_2026-11-27",
   "posts": [
     {
@@ -73,12 +73,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6138437.mp4",
-        "pexels_id": 6138437,
-        "pexels_page": "https://www.pexels.com/video/putting-powdered-sugar-on-cookies-6138437/",
-        "credit_name": "Nicole Michalou",
-        "credit_url": "https://www.pexels.com/@nicole-michalou",
-        "duration": 14,
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_4056710.mp4",
+        "pexels_id": 4056710,
+        "pexels_page": "https://www.pexels.com/video/cake-designer-piping-icing-on-a-cake-4056710/",
+        "credit_name": "Amin Sani",
+        "credit_url": "https://www.pexels.com/@amin-sani-2328532",
+        "duration": 39,
         "face_check": "passed"
       },
       "music": {
