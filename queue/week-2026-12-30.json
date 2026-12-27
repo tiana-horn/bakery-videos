@@ -1,0 +1,97 @@
+{
+  "batch_id": "week-2026-12-30",
+  "created": "2026-12-27T10:31:32",
+  "approval": "auto_owner_decision_2026-11-27",
+  "posts": [
+    {
+      "id": "cc-1230-am-just-cookies-replies",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-30/cc-1230-am-just-cookies-replies.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-30/cc-1230-am-just-cookies-replies.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "\"It's just cookies, can it be cheaper?\" You don't need to argue with the word \"just\". A calm, short reply keeps the conversation kind and keeps your price. Five replies to keep ready:\n\n1. Agree with the simple part. \"They are just cookies, and I love making them!\" No defending, no lecture. It takes the sting out.\n\n2. Name what goes into one dozen. \"Each dozen is real butter, a few hours of baking, a box and a label.\" One line, said once.\n\n3. Offer a smaller option, not a lower price. \"If a dozen is more than you need, a box of 6 is a great way to try them.\" Same price per cookie, smaller total.\n\n4. Keep one price for everyone. \"My prices are the same for every order, so it stays fair for everyone.\" Nothing to undo later.\n\n5. Let it go warmly. \"No worries at all! The menu is always there if you change your mind.\" Not every person is your customer, and that's okay.\n\nSave these in your phone notes for the next time someone says \"just\".\n\nFree cookie pricing cheat sheet at the link in my bio\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
+      "tiktok_caption": "Agree, one line on what's in it, a box of 6, one price, let it go. Free cheat sheet at the link in my bio #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "Customer Says \"It's Just Cookies\"? 5 Calm Replies for Home Bakers",
+        "description": "What to say when a customer says it's just cookies and asks for a lower price: agree kindly, name what goes into a dozen in one line, offer a box of 6 instead of a discount, keep one price for everyone and let it go. How to respond to price objections at your home bakery in 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6138529.mp4",
+        "pexels_id": 6138529,
+        "pexels_page": "https://www.pexels.com/video/rolling-two-colored-dough-into-layers-6138529/",
+        "credit_name": "Nicole Michalou",
+        "credit_url": "https://www.pexels.com/@nicole-michalou",
+        "duration": 10,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "walking-in-the-park.mp3",
+        "title": "Walking in the Park",
+        "artist": "Diego Nava",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 51.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-30T09:00",
+      "suggested_day": "Wed Dec 30"
+    },
+    {
+      "id": "cc-1230-pm-make-myself",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-30/cc-1230-pm-make-myself.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-30/cc-1230-pm-make-myself.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "\"I could make these myself\" is usually true. Most people could, with a free afternoon, a full pantry, the right pans, a few test batches and the clean-up after. What they're really buying from you is all of that, already done, boxed and ready on the day they need it.\n\nSo you don't have to prove they couldn't. You just keep your price for the version where they don't have to. The customers who want their afternoon back will happily pay it.\n\n#cookiepricing #homebakery #cookiebusiness #smallbusinesstips",
+      "tiktok_caption": "\"I could make these myself.\" You could. They're paying for the afternoon they get back. #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "\"I Could Make These Myself\": How Home Bakers Can Think About Their Prices",
+        "description": "When a customer says they could make your cookies themselves, remember what they're buying: the shopping, the baking, the test batches, the clean-up and a finished box on the day they need it. A cookie pricing mindset for home bakers: charge for the time you save your customers in 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6138437.mp4",
+        "pexels_id": 6138437,
+        "pexels_page": "https://www.pexels.com/video/putting-powdered-sugar-on-cookies-6138437/",
+        "credit_name": "Nicole Michalou",
+        "credit_url": "https://www.pexels.com/@nicole-michalou",
+        "duration": 14,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "just-keep-walking.mp3",
+        "title": "Just Keep Walking",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 52.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-30T19:30",
+      "suggested_day": "Wed Dec 30"
+    }
+  ]
+}
