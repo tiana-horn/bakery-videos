@@ -51,7 +51,7 @@
     },
     {
       "id": "cc-1231-pm-extra-icing",
-      "status": "pending",
+      "status": "rejected",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-31/cc-1231-pm-extra-icing.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-31/cc-1231-pm-extra-icing.jpg",
@@ -92,7 +92,9 @@
         "volume": 0.55
       },
       "slot": "2026-12-31T19:30",
-      "suggested_day": "Thu Dec 31"
+      "suggested_day": "Thu Dec 31",
+      "rejected_at": "2026-12-28T10:39:40",
+      "note": "2nd clip 5703316 rejected by eye: Christmas tree shape, lights and gingerbread men in background. Next run: re-render once with 'only'."
     }
   ]
 }
