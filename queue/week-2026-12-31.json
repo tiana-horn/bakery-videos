@@ -1,6 +1,6 @@
 {
   "batch_id": "week-2026-12-31",
-  "created": "2026-12-28T10:31:43",
+  "created": "2026-12-28T10:36:01",
   "approval": "auto_owner_decision_2026-11-27",
   "posts": [
     {
@@ -28,12 +28,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5900018.mp4",
-        "pexels_id": 5900018,
-        "pexels_page": "https://www.pexels.com/video/gringerbread-cookies-dough-5900018/",
-        "credit_name": "olia danilevich",
-        "credit_url": "https://www.pexels.com/@olia-danilevich",
-        "duration": 11,
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_4458662.mp4",
+        "pexels_id": 4458662,
+        "pexels_page": "https://www.pexels.com/video/a-close-up-video-of-a-chocolate-mixing-on-a-machine-4458662/",
+        "credit_name": "Kelly",
+        "credit_url": "https://www.pexels.com/@kelly",
+        "duration": 19,
         "face_check": "passed"
       },
       "music": {
@@ -73,12 +73,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5791982.mp4",
-        "pexels_id": 5791982,
-        "pexels_page": "https://www.pexels.com/video/decorating-ginger-cookies-5791982/",
-        "credit_name": "Leeloo The First",
-        "credit_url": "https://www.pexels.com/@leeloothefirst",
-        "duration": 46,
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6942582.mp4",
+        "pexels_id": 6942582,
+        "pexels_page": "https://www.pexels.com/video/making-cake-icing-6942582/",
+        "credit_name": "Pavel Danilyuk",
+        "credit_url": "https://www.pexels.com/@pavel-danilyuk",
+        "duration": 15,
         "face_check": "passed"
       },
       "music": {
