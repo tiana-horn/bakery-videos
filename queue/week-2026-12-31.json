@@ -1,0 +1,97 @@
+{
+  "batch_id": "week-2026-12-31",
+  "created": "2026-12-28T10:31:43",
+  "approval": "auto_owner_decision_2026-11-27",
+  "posts": [
+    {
+      "id": "cc-1231-am-make-myself-replies",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-31/cc-1231-am-make-myself-replies.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-31/cc-1231-am-make-myself-replies.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "\"I could make these myself.\" It can sting, but it's usually said out loud, not meant as a challenge. You don't need to prove they can't. A calm reply keeps the door open and keeps your price. Five replies to keep ready:\n\n1. Agree warmly. \"You totally could! Baking at home is the best.\" No argument, no defending. It's true, and saying so takes the heat out.\n\n2. Name what they skip. \"With mine you skip the shopping, the test batch and the dishes.\" One line about time, not about skill.\n\n3. Offer the easy option. \"If you'd like a night off, a box of 6 is ready on Friday.\" A small, clear next step, same price per cookie.\n\n4. Keep one price. \"My price is the same for everyone, so every order is fair.\" No special deal to undo later.\n\n5. Share something useful. \"If you bake them, chill the dough first, it really helps!\" Generous replies get remembered, and people come back when they're busy.\n\nSave these in your phone notes for the next time you hear it.\n\nFree cookie pricing cheat sheet at the link in my bio\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
+      "tiktok_caption": "Agree, name what they skip, offer a box of 6, one price, share a tip. Free cheat sheet at the link in my bio #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "Customer Says \"I Could Make These Myself\"? 5 Calm Replies for Home Bakers",
+        "description": "What to say when a customer says they could make your cookies themselves: agree warmly, name the shopping, test batch and dishes they skip, offer a small ready box, keep one price for everyone and share a baking tip. How to respond to price objections at your home bakery in 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5900018.mp4",
+        "pexels_id": 5900018,
+        "pexels_page": "https://www.pexels.com/video/gringerbread-cookies-dough-5900018/",
+        "credit_name": "olia danilevich",
+        "credit_url": "https://www.pexels.com/@olia-danilevich",
+        "duration": 11,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "summers-here.mp3",
+        "title": "Summer's Here",
+        "artist": "Ahjay Stelino",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 43.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-31T09:00",
+      "suggested_day": "Thu Dec 31"
+    },
+    {
+      "id": "cc-1231-pm-extra-icing",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-31/cc-1231-pm-extra-icing.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-31/cc-1231-pm-extra-icing.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "\"Can you add a little more icing?\" sounds small. But more icing is more powdered sugar, more colour, more piping bags, and usually another hour at the counter with a steady hand and a cooling rack you can't use for anything else.\n\nYou don't have to say no to extra detail. You just give it its own line on the price: a little more decoration, a little more on the total. The customers who love the detail will be glad to pay for it.\n\n#cookiepricing #homebakery #cookiebusiness #smallbusinesstips",
+      "tiktok_caption": "\"Can you add a little more icing?\" Icing has a price. So does the hour it takes to pipe it. #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "Custom Cookie Pricing: Why Extra Icing and Detail Cost More",
+        "description": "Pricing decorated cookies for your home bakery: extra icing means more sugar, colour, piping bags and another hour of decorating. How to price custom cookie designs and add-ons as their own line in 2027, instead of giving the extra detail away for free.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5791982.mp4",
+        "pexels_id": 5791982,
+        "pexels_page": "https://www.pexels.com/video/decorating-ginger-cookies-5791982/",
+        "credit_name": "Leeloo The First",
+        "credit_url": "https://www.pexels.com/@leeloothefirst",
+        "duration": 46,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "a-very-happy-christmas.mp3",
+        "title": "A Very Happy Christmas",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 50.0,
+        "volume": 0.55
+      },
+      "slot": "2026-12-31T19:30",
+      "suggested_day": "Thu Dec 31"
+    }
+  ]
+}
