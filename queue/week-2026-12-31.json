@@ -1,6 +1,6 @@
 {
   "batch_id": "week-2026-12-31",
-  "created": "2026-12-28T10:36:01",
+  "created": "2026-12-28T10:39:00",
   "approval": "auto_owner_decision_2026-11-27",
   "posts": [
     {
@@ -51,7 +51,7 @@
     },
     {
       "id": "cc-1231-pm-extra-icing",
-      "status": "rejected",
+      "status": "pending",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-31/cc-1231-pm-extra-icing.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-31/cc-1231-pm-extra-icing.jpg",
@@ -74,12 +74,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6942582.mp4",
-        "pexels_id": 6942582,
-        "pexels_page": "https://www.pexels.com/video/making-cake-icing-6942582/",
-        "credit_name": "Pavel Danilyuk",
-        "credit_url": "https://www.pexels.com/@pavel-danilyuk",
-        "duration": 15,
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5703316.mp4",
+        "pexels_id": 5703316,
+        "pexels_page": "https://www.pexels.com/video/applying-frosting-and-decorations-on-cupcakes-5703316/",
+        "credit_name": "KATRIN  BOLOVTSOVA",
+        "credit_url": "https://www.pexels.com/@ekaterina-bolovtsova",
+        "duration": 29,
         "face_check": "passed"
       },
       "music": {
@@ -92,9 +92,7 @@
         "volume": 0.55
       },
       "slot": "2026-12-31T19:30",
-      "suggested_day": "Thu Dec 31",
-      "rejected_at": "2026-12-28T10:36:49",
-      "note": "clip 6942582 blurry out-of-focus mixer close-up; re-render once"
+      "suggested_day": "Thu Dec 31"
     }
   ]
 }
