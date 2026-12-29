@@ -1,6 +1,6 @@
 {
   "batch_id": "week-2026-12-31",
-  "created": "2026-12-28T10:39:00",
+  "created": "2026-12-29T10:28:45",
   "approval": "auto_owner_decision_2026-11-27",
   "posts": [
     {
@@ -51,7 +51,7 @@
     },
     {
       "id": "cc-1231-pm-extra-icing",
-      "status": "rejected",
+      "status": "pending",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-31/cc-1231-pm-extra-icing.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-31/cc-1231-pm-extra-icing.jpg",
@@ -74,12 +74,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5703316.mp4",
-        "pexels_id": 5703316,
-        "pexels_page": "https://www.pexels.com/video/applying-frosting-and-decorations-on-cupcakes-5703316/",
-        "credit_name": "KATRIN  BOLOVTSOVA",
-        "credit_url": "https://www.pexels.com/@ekaterina-bolovtsova",
-        "duration": 29,
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5930368.mp4",
+        "pexels_id": 5930368,
+        "pexels_page": "https://www.pexels.com/video/preparation-of-a-chocolate-cake-5930368/",
+        "credit_name": "Anna Shvets",
+        "credit_url": "https://www.pexels.com/@shvetsa",
+        "duration": 19,
         "face_check": "passed"
       },
       "music": {
@@ -92,9 +92,7 @@
         "volume": 0.55
       },
       "slot": "2026-12-31T19:30",
-      "suggested_day": "Thu Dec 31",
-      "rejected_at": "2026-12-28T10:39:40",
-      "note": "2nd clip 5703316 rejected by eye: Christmas tree shape, lights and gingerbread men in background. Next run: re-render once with 'only'."
+      "suggested_day": "Thu Dec 31"
     }
   ]
 }
