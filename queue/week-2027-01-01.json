@@ -1,0 +1,97 @@
+{
+  "batch_id": "week-2027-01-01",
+  "created": "2026-12-29T10:34:43",
+  "approval": "auto_owner_decision_2026-11-27",
+  "posts": [
+    {
+      "id": "cc-0101-am-more-icing-replies",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-01/cc-0101-am-more-icing-replies.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-01/cc-0101-am-more-icing-replies.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "\"Can you add a little more icing?\" is usually a compliment: they love the detail. You don't have to say no, and you don't have to give it away. A short, kind reply keeps the order happy and keeps your price. Five replies to keep ready:\n\n1. Say yes to the idea. \"I'd love to make them extra pretty!\" Start warm: they're excited about your work.\n\n2. Name it as an add-on. \"Extra icing and detail is an add-on, it takes me about another hour per dozen.\" One calm line about time, no apology.\n\n3. Give one clear price. \"It's an extra [your add-on price] per dozen.\" Decide that number before anyone asks, so you never make it up on the spot.\n\n4. Offer a simpler choice. \"Or I can do my classic design at the regular price, it's lovely too.\" Two clear options, and they choose.\n\n5. Put it on your menu. \"I've added it to my order form so it's easy next time.\" A listed add-on stops feeling like a favour you have to negotiate.\n\nSave these in your phone notes for the next order.\n\nFree cookie pricing cheat sheet at the link in my bio\n\n#cookiepricing #homebakery #decoratedcookies #cookiebusiness",
+      "tiktok_caption": "Yes to the idea, call it an add-on, one price, offer the classic. Free cheat sheet at the link in my bio #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "Customer Wants Extra Icing? 5 Kind Replies for Pricing Custom Cookie Add-Ons",
+        "description": "What to say when a customer asks for a little more icing or extra detail on decorated cookies: say yes to the idea, call it an add-on, give one clear add-on price, offer your classic design at the regular price and list add-ons on your order form. Custom cookie pricing for home bakers in 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_4458588.mp4",
+        "pexels_id": 4458588,
+        "pexels_page": "https://www.pexels.com/video/pouring-chocolate-into-the-molder-4458588/",
+        "credit_name": "Kelly",
+        "credit_url": "https://www.pexels.com/@kelly",
+        "duration": 18,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "feeling-happy.mp3",
+        "title": "Feeling Happy",
+        "artist": "Ahjay Stelino",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 44.0,
+        "volume": 0.55
+      },
+      "slot": "2027-01-01T09:00",
+      "suggested_day": "Fri Jan 1"
+    },
+    {
+      "id": "cc-0101-pm-rush-tomorrow",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-01/cc-0101-pm-rush-tomorrow.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-01/cc-0101-pm-rush-tomorrow.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "\"Can you have them by tomorrow?\" sounds like a small favour. But a dozen by tomorrow means tonight: the evening you'd planned, a quick trip for butter, the oven on late and cookies cooling while everyone else is asleep.\n\nYou can say yes to rush orders. Just give the rush its own line on the price, the same way you'd price any extra. The customers who really need them tomorrow will understand, and the ones who can wait a few days will happily book ahead.\n\n#cookiepricing #homebakery #cookiebusiness #smallbusinesstips",
+      "tiktok_caption": "\"Can you have them by tomorrow?\" Sure. Tonight has a price too. Give rush orders their own line. #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "Rush Order Fee for Home Bakers: Why Next-Day Cookies Cost More",
+        "description": "Rush order fee ideas for your home bakery: a next-day dozen means an evening of baking, a late oven and a last-minute shopping trip. How to price rush cookie orders as their own line in 2027 and when to ask customers to book ahead.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6138525.mp4",
+        "pexels_id": 6138525,
+        "pexels_page": "https://www.pexels.com/video/rolling-a-pin-over-the-dough-covered-in-wax-paper-6138525/",
+        "credit_name": "Nicole Michalou",
+        "credit_url": "https://www.pexels.com/@nicole-michalou",
+        "duration": 11,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "a-very-happy-christmas.mp3",
+        "title": "A Very Happy Christmas",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 50.0,
+        "volume": 0.55
+      },
+      "slot": "2027-01-01T19:30",
+      "suggested_day": "Fri Jan 1"
+    }
+  ]
+}
