@@ -1,6 +1,6 @@
 {
   "batch_id": "week-2026-12-31",
-  "created": "2026-12-29T10:28:45",
+  "created": "2026-12-29T10:36:05",
   "approval": "auto_owner_decision_2026-11-27",
   "posts": [
     {
@@ -51,7 +51,7 @@
     },
     {
       "id": "cc-1231-pm-extra-icing",
-      "status": "rejected",
+      "status": "pending",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-31/cc-1231-pm-extra-icing.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2026-12-31/cc-1231-pm-extra-icing.jpg",
@@ -74,12 +74,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5930368.mp4",
-        "pexels_id": 5930368,
-        "pexels_page": "https://www.pexels.com/video/preparation-of-a-chocolate-cake-5930368/",
-        "credit_name": "Anna Shvets",
-        "credit_url": "https://www.pexels.com/@shvetsa",
-        "duration": 19,
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5897812.mp4",
+        "pexels_id": 5897812,
+        "pexels_page": "https://www.pexels.com/video/letter-biscuits-arranged-to-form-the-word-cookie-5897812/",
+        "credit_name": "Henri Mathieu-Saint-Laurent",
+        "credit_url": "https://www.pexels.com/@henri-mathieu",
+        "duration": 16,
         "face_check": "passed"
       },
       "music": {
@@ -92,9 +92,7 @@
         "volume": 0.55
       },
       "slot": "2026-12-31T19:30",
-      "suggested_day": "Thu Dec 31",
-      "rejected_at": "2026-12-29T10:31:18",
-      "note": "2026-12-29 by eye: masked baker's face visible in every frame (Pexels 5930368); faceless brand"
+      "suggested_day": "Thu Dec 31"
     }
   ]
 }
