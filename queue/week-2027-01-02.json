@@ -1,0 +1,97 @@
+{
+  "batch_id": "week-2027-01-02",
+  "created": "2026-12-30T10:35:14",
+  "approval": "auto_owner_decision_2026-11-27",
+  "posts": [
+    {
+      "id": "cc-0102-am-rush-replies",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-02/cc-0102-am-rush-replies.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-02/cc-0102-am-rush-replies.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "\"Can you have them by tomorrow?\" usually means they forgot, or plans changed, and they thought of you first. That's a compliment. You can help without giving your evening away for free. Five replies to keep ready:\n\n1. Thank them first. \"So glad you thought of me!\" Warm before practical, they're a little stressed already.\n\n2. Check before you promise. \"Let me look at my oven schedule and come back to you in 10 minutes.\" A short pause stops you saying yes to a night you don't have.\n\n3. Name the rush fee. \"Next-day orders have a rush fee of [your rush fee], because it means baking tonight.\" One calm line, no apology.\n\n4. Offer the easy option. \"Or I can have a box of 6 ready on Friday at my regular price.\" Two clear choices, and they pick.\n\n5. Help them next time. \"My order days are listed on my menu, so you can book ahead for the next party.\" Booking ahead becomes the normal way to order.\n\nSave these in your phone notes for the next last-minute message.\n\nFree cookie pricing cheat sheet at the link in my bio\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
+      "tiktok_caption": "Thank them, check first, name the rush fee, offer a later box, share order days. Free cheat sheet at the link in my bio #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "Customer Needs Cookies by Tomorrow? 5 Kind Replies for Rush Orders",
+        "description": "What to say when a customer asks for cookies by tomorrow: thank them, check your oven schedule before you promise, name a rush order fee, offer a box at your regular price on your next bake day and share your order days so they book ahead. Rush order wording for home bakers in 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_13863374.mp4",
+        "pexels_id": 13863374,
+        "pexels_page": "https://www.pexels.com/video/crispy-cookies-with-chocolate-13863374/",
+        "credit_name": "Towfiqu barbhuiya",
+        "credit_url": "https://www.pexels.com/@towfiqu-barbhuiya-3440682",
+        "duration": 9,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "a-happy-child.mp3",
+        "title": "A Happy Child",
+        "artist": "Diego Nava",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 36.0,
+        "volume": 0.55
+      },
+      "slot": "2027-01-02T09:00",
+      "suggested_day": "Sat Jan 2"
+    },
+    {
+      "id": "cc-0102-pm-pay-next-week",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-02/cc-0102-pm-pay-next-week.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-02/cc-0102-pm-pay-next-week.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "\"Can I pay you next week?\" usually comes from someone kind who means it. But by the time you hand over the box, you've already paid: the butter, the chocolate, the boxes and labels, and the evening you spent baking. Paying later means you're the one lending the money.\n\nYou can be flexible and still be paid on time. Ask for payment when the order is placed, or a deposit before you bake, and say it the same way to everyone. A clear rule is easier to keep than a favour you have to chase.\n\n#cookiepricing #homebakery #cookiebusiness #smallbusinesstips",
+      "tiktok_caption": "\"Can I pay you next week?\" The butter was paid for this week. Ask for payment or a deposit before you bake. #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "Customer Wants to Pay Later? Why Home Bakers Ask for Payment Before Baking",
+        "description": "Late payment at your home bakery: by pickup day you've already paid for butter, chocolate, boxes, labels and your time. Why to take payment when the order is placed or a deposit before you bake, and how to say it the same way to every customer in 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_11916598.mp4",
+        "pexels_id": 11916598,
+        "pexels_page": "https://www.pexels.com/video/hand-patting-dough-with-flour-11916598/",
+        "credit_name": "fatiha maarouf",
+        "credit_url": "https://www.pexels.com/@caramel",
+        "duration": 22,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "walking-in-the-park.mp3",
+        "title": "Walking in the Park",
+        "artist": "Diego Nava",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 51.0,
+        "volume": 0.55
+      },
+      "slot": "2027-01-02T19:30",
+      "suggested_day": "Sat Jan 2"
+    }
+  ]
+}
