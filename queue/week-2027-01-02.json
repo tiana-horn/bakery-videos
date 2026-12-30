@@ -5,7 +5,7 @@
   "posts": [
     {
       "id": "cc-0102-am-rush-replies",
-      "status": "pending",
+      "status": "rejected",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-02/cc-0102-am-rush-replies.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-02/cc-0102-am-rush-replies.jpg",
@@ -46,11 +46,13 @@
         "volume": 0.55
       },
       "slot": "2027-01-02T09:00",
-      "suggested_day": "Sat Jan 2"
+      "suggested_day": "Sat Jan 2",
+      "rejected_at": "2026-12-30T10:37:38",
+      "note": "sandwich-cookie brand topping (Oreo-style), Pexels 13863374"
     },
     {
       "id": "cc-0102-pm-pay-next-week",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-02/cc-0102-pm-pay-next-week.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-02/cc-0102-pm-pay-next-week.jpg",
@@ -91,7 +93,8 @@
         "volume": 0.55
       },
       "slot": "2027-01-02T19:30",
-      "suggested_day": "Sat Jan 2"
+      "suggested_day": "Sat Jan 2",
+      "approved_at": "2026-12-30T10:37:38"
     }
   ]
 }
