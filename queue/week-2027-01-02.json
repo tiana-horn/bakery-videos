@@ -1,11 +1,11 @@
 {
   "batch_id": "week-2027-01-02",
-  "created": "2026-12-30T10:35:14",
+  "created": "2026-12-30T10:40:01",
   "approval": "auto_owner_decision_2026-11-27",
   "posts": [
     {
       "id": "cc-0102-am-rush-replies",
-      "status": "rejected",
+      "status": "pending",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-02/cc-0102-am-rush-replies.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-02/cc-0102-am-rush-replies.jpg",
@@ -28,12 +28,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_13863374.mp4",
-        "pexels_id": 13863374,
-        "pexels_page": "https://www.pexels.com/video/crispy-cookies-with-chocolate-13863374/",
-        "credit_name": "Towfiqu barbhuiya",
-        "credit_url": "https://www.pexels.com/@towfiqu-barbhuiya-3440682",
-        "duration": 9,
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5930354.mp4",
+        "pexels_id": 5930354,
+        "pexels_page": "https://www.pexels.com/video/rack-of-fresh-cinnamon-rolls-5930354/",
+        "credit_name": "Anna Shvets",
+        "credit_url": "https://www.pexels.com/@shvetsa",
+        "duration": 17,
         "face_check": "passed"
       },
       "music": {
@@ -46,9 +46,7 @@
         "volume": 0.55
       },
       "slot": "2027-01-02T09:00",
-      "suggested_day": "Sat Jan 2",
-      "rejected_at": "2026-12-30T10:37:38",
-      "note": "sandwich-cookie brand topping (Oreo-style), Pexels 13863374"
+      "suggested_day": "Sat Jan 2"
     },
     {
       "id": "cc-0102-pm-pay-next-week",
