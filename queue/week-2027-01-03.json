@@ -98,7 +98,7 @@
     },
     {
       "id": "cc-0103-pm-just-two",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-03/cc-0103-pm-just-two.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-03/cc-0103-pm-just-two.jpg",
@@ -139,7 +139,8 @@
         "volume": 0.55
       },
       "slot": "2027-01-03T19:30",
-      "suggested_day": "Sun Jan 3"
+      "suggested_day": "Sun Jan 3",
+      "approved_at": "2026-12-31T10:35:45"
     }
   ]
 }
