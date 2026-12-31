@@ -1,6 +1,6 @@
 {
   "batch_id": "week-2027-01-03",
-  "created": "2026-12-31T10:31:02",
+  "created": "2026-12-31T10:34:38",
   "approval": "auto_owner_decision_2026-11-27",
   "posts": [
     {
@@ -95,6 +95,51 @@
       "suggested_day": "Sun Jan 3",
       "rejected_at": "2026-12-31T10:32:34",
       "note": "topic changed to minimum order (samples pin ran Dec 24); replaced by cc-0103-pm-just-two"
+    },
+    {
+      "id": "cc-0103-pm-just-two",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-03/cc-0103-pm-just-two.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-03/cc-0103-pm-just-two.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "\"Can I order just two cookies?\" is a sweet ask, and it usually means someone loves your baking. But two cookies need the same mixing bowl, the same preheated oven, the same washing up and nearly the same hour as a dozen. The smaller the order, the more each cookie costs you to make.\n\nYou can still welcome small orders. Set a minimum, like a box of 4 or 6, or offer singles only on a set bake day when the oven is on anyway. A minimum isn't unfriendly. It's how your oven, your bowl and your hour get paid for.\n\n#cookiepricing #homebakery #cookiebusiness #smallbusinesstips",
+      "tiktok_caption": "\"Can I order just two?\" The oven takes the same hour for two. Set a minimum box. #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "Minimum Order for Home Bakers: Why Two Cookies Cost More Than You Think",
+        "description": "Should your home bakery have a minimum order? Two cookies need the same mixing, preheated oven, washing up and almost the same hour as a dozen. How to set a minimum box of 4 or 6, or offer singles on a set bake day, so small cookie orders still pay in 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_37294884.mp4",
+        "pexels_id": 37294884,
+        "pexels_page": "https://www.pexels.com/video/rustic-baking-in-wood-fired-oven-37294884/",
+        "credit_name": "Yasin Onuş",
+        "credit_url": "https://www.pexels.com/@yasin-onus-520099596",
+        "duration": 11,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "a-very-happy-christmas.mp3",
+        "title": "A Very Happy Christmas",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 50.0,
+        "volume": 0.55
+      },
+      "slot": "2027-01-03T19:30",
+      "suggested_day": "Sun Jan 3"
     }
   ]
 }
