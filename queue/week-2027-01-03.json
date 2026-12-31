@@ -1,0 +1,97 @@
+{
+  "batch_id": "week-2027-01-03",
+  "created": "2026-12-31T10:31:02",
+  "approval": "auto_owner_decision_2026-11-27",
+  "posts": [
+    {
+      "id": "cc-0103-am-pay-later-replies",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-03/cc-0103-am-pay-later-replies.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-03/cc-0103-am-pay-later-replies.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "\"Can I pay you next week?\" is usually asked kindly, by someone who really does mean to pay. You can stay warm and still be paid before you bake. Five replies to keep ready:\n\n1. Thank them for the order. \"I'd love to bake these for you!\" Start with the yes, so the rule doesn't feel like a no.\n\n2. Share your rule as a rule. \"I take payment when the order is placed, so your spot on my bake day is held.\" Same words for everyone, no story needed.\n\n3. Offer a deposit. \"If that's easier, a deposit holds the date and the rest is due at pickup.\" A smaller first step still covers your butter and boxes.\n\n4. Move the date, not the rule. \"No problem, I can book you for next week's bake day instead.\" They pay when they're ready, and you bake when you're paid.\n\n5. Make paying easy. \"Here's my payment link, it takes a minute.\" Fewer steps means fewer reminders to send later.\n\nWrite your payment rule on your menu so the question gets answered before it's asked.\n\nFree cookie pricing cheat sheet at the link in my bio\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
+      "tiktok_caption": "Thank them, share your rule, offer a deposit, move the date, send a payment link. Free cheat sheet at the link in my bio #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "Customer Wants to Pay Later? 5 Kind Replies for Home Bakers",
+        "description": "What to say when a bakery customer asks to pay next week: thank them for the order, share your payment rule the same way to everyone, offer a deposit to hold the date, move the order to a later bake day and send an easy payment link. Bakery payment and deposit policy wording for 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_6138530.mp4",
+        "pexels_id": 6138530,
+        "pexels_page": "https://www.pexels.com/video/flattening-a-dough-with-rolling-pin-6138530/",
+        "credit_name": "Nicole Michalou",
+        "credit_url": "https://www.pexels.com/@nicole-michalou",
+        "duration": 10,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "a-happy-child.mp3",
+        "title": "A Happy Child",
+        "artist": "Diego Nava",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 36.0,
+        "volume": 0.55
+      },
+      "slot": "2027-01-03T09:00",
+      "suggested_day": "Sun Jan 3"
+    },
+    {
+      "id": "cc-0103-pm-free-sample",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-03/cc-0103-pm-free-sample.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-03/cc-0103-pm-free-sample.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "\"Can I try one for free first?\" sounds like the smallest ask there is. But a free cookie isn't free to you. Someone bought the butter and the chocolate, someone mixed the dough, and someone stood by the oven. Every free taste is a small order you paid for yourself.\n\nYou can still let people taste your baking. Choose it on purpose: a small tasting box at a small price, a set number of samples at a market, or a taste for regulars who already order. A sample you plan is a choice. A sample you're talked into is a discount.\n\n#cookiepricing #homebakery #cookiebusiness #smallbusinesstips",
+      "tiktok_caption": "\"Can I try one for free first?\" That cookie cost butter and an hour. Plan samples on purpose. #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "Free Samples at Your Home Bakery: Why a Free Cookie Still Costs You",
+        "description": "Should home bakers give free samples? A free cookie still costs butter, chocolate and your time. How to plan samples on purpose in 2027: a small paid tasting box, a set number of market samples or tastes for regular customers, instead of giving cookies away when asked.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5309774.mp4",
+        "pexels_id": 5309774,
+        "pexels_page": "https://www.pexels.com/video/cookies-in-the-oven-5309774/",
+        "credit_name": "Pavel Danilyuk",
+        "credit_url": "https://www.pexels.com/@pavel-danilyuk",
+        "duration": 9,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "walking-in-the-park.mp3",
+        "title": "Walking in the Park",
+        "artist": "Diego Nava",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 51.0,
+        "volume": 0.55
+      },
+      "slot": "2027-01-03T19:30",
+      "suggested_day": "Sun Jan 3"
+    }
+  ]
+}
