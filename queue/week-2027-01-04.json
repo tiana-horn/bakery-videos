@@ -1,0 +1,97 @@
+{
+  "batch_id": "week-2027-01-04",
+  "created": "2027-01-01T10:31:13",
+  "approval": "auto_owner_decision_2026-11-27",
+  "posts": [
+    {
+      "id": "cc-0104-am-just-two-replies",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-04/cc-0104-am-just-two-replies.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-04/cc-0104-am-just-two-replies.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "\"Can I order just two?\" usually comes from someone who loves your cookies and only needs a few. You can say yes to the person and still keep a minimum that pays for your oven and your hour. Five replies to keep ready:\n\n1. Thank them first. \"So glad you asked, that's lovely!\" A small order is still a compliment, so start warm.\n\n2. Share your minimum as a rule. \"My smallest box is 4 cookies, so every bake day is worth switching the oven on.\" Same words for everyone, no apology needed.\n\n3. Offer the small box. \"A box of 4 is perfect for two people, and they keep well for a few days.\" A clear next step makes yes easy.\n\n4. Point to your bake day. \"If you only want two, I sell singles on my Friday bake day while the oven is already on.\" They get their two, and you don't bake a batch for them alone.\n\n5. Suggest sharing. \"Many customers split a box of 6 with a friend or a neighbour.\" It turns two into six without a hard sell.\n\nWrite your minimum order on your menu so the answer is there before the question.\n\nFree cookie pricing cheat sheet at the link in my bio\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
+      "tiktok_caption": "Thank them, share your minimum, offer a box of 4, sell singles on bake day. Free cheat sheet at the link in my bio #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "Minimum Order Wording for Home Bakers: 5 Kind Replies to “Just Two?”",
+        "description": "What to say when a customer wants to order just two cookies: thank them, share your minimum order as a rule, offer a small box of 4, sell singles on a set bake day and suggest sharing a box of 6. Home bakery minimum order policy wording for 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_4520154.mp4",
+        "pexels_id": 4520154,
+        "pexels_page": "https://www.pexels.com/video/putting-books-inside-the-box-4520154/",
+        "credit_name": "kaboompics",
+        "credit_url": "https://www.pexels.com/@karola-g",
+        "duration": 13,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "feeling-happy.mp3",
+        "title": "Feeling Happy",
+        "artist": "Ahjay Stelino",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 44.0,
+        "volume": 0.55
+      },
+      "slot": "2027-01-04T09:00",
+      "suggested_day": "Mon Jan 4"
+    },
+    {
+      "id": "cc-0104-pm-drop-off",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-04/cc-0104-pm-drop-off.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-04/cc-0104-pm-drop-off.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "\"Could you just drop them off on your way?\" sounds tiny. But it's rarely on your way. It's the gas, the 20 minutes there and back, waiting at the door, and an hour out of your bake day that you could have spent on the next order.\n\nYou can still deliver. Make porch pickup the free option and add drop-off as its own line on your order form: a flat fee by distance and a minimum order, so the drive pays for itself. Customers who want it will pay for it, and customers who don't will happily pick up.\n\n#cookiepricing #homebakery #cookiebusiness #smallbusinesstips",
+      "tiktok_caption": "\"Could you drop them off?\" The drive has a price too. Make delivery its own line. #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "Delivery Fee for Home Bakers: Why “Just Drop Them Off” Has a Price",
+        "description": "Should a home bakery charge for delivery? The gas, the drive there and back and the waiting all come out of your bake day. Make porch pickup free and add cookie delivery as its own line with a flat fee by distance and a minimum order. Home bakery delivery policy for 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5889462.mp4",
+        "pexels_id": 5889462,
+        "pexels_page": "https://www.pexels.com/video/a-gift-box-with-black-ribbon-5889462/",
+        "credit_name": "Max Fischer",
+        "credit_url": "https://www.pexels.com/@max-fischer",
+        "duration": 12,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "summers-here.mp3",
+        "title": "Summer's Here",
+        "artist": "Ahjay Stelino",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 43.0,
+        "volume": 0.55
+      },
+      "slot": "2027-01-04T19:30",
+      "suggested_day": "Mon Jan 4"
+    }
+  ]
+}
