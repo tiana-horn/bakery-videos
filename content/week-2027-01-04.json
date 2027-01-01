@@ -1,7 +1,7 @@
 {
  "batch_id": "week-2027-01-04",
  "approval": "auto_owner_decision_2026-11-27",
- "notes": "Content Creator run 2027-01-01: Mon Jan 4 09:00 Objection->Answer tip answering Sun's 'just two' statement; 19:30 statement 'Could you drop them off? The drive has a price too.' (cost + time shape, new objection: delivery; answer due Tue 9 AM). Link in bio, no Pexels credit (owner 12-14). 8 s. Re-render 1: first clips rejected by eye (AM books in a moving box, PM gift box with letter cards, no food); cookie-only searches. Re-render 2 (AM only): AM clip showed a small child's hands and arms; rejected. PM approved (hand taking a cookie from a plate, no face).",
+ "notes": "Content Creator run 2027-01-01: Mon Jan 4 09:00 Objection->Answer tip answering Sun's 'just two' statement; 19:30 statement 'Could you drop them off? The drive has a price too.' (cost + time shape, new objection: delivery; answer due Tue 9 AM). Link in bio, no Pexels credit (owner 12-14). 8 s. Re-render 1: first clips rejected by eye (AM books in a moving box, PM gift box with letter cards, no food); cookie-only searches. Re-render 2 (AM only): AM clip showed a small child's hands and arms; rejected. PM approved (hand taking a cookie from a plate, no face). Try 3 (AM) rejected: chopped sandwich cookies, teal board, blurry end. Stopped retrying this run; next run re-renders AM (new_clip true).",
  "schedule": {
   "start": "2027-01-04",
   "times_et": [
@@ -49,12 +49,14 @@
     "chef",
     "child",
     "children",
+    "chopping",
     "christmas",
     "claus",
     "cocktail",
     "colorful",
     "colourful",
     "credit",
+    "crushed",
     "cutter",
     "cutters",
     "dad",
@@ -97,6 +99,7 @@
     "jewish",
     "kid",
     "kids",
+    "knife",
     "kunefe",
     "letters",
     "lettuce",
