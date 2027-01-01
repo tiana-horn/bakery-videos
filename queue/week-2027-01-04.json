@@ -1,6 +1,6 @@
 {
   "batch_id": "week-2027-01-04",
-  "created": "2027-01-01T10:31:13",
+  "created": "2027-01-01T10:35:22",
   "approval": "auto_owner_decision_2026-11-27",
   "posts": [
     {
@@ -28,12 +28,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_4520154.mp4",
-        "pexels_id": 4520154,
-        "pexels_page": "https://www.pexels.com/video/putting-books-inside-the-box-4520154/",
-        "credit_name": "kaboompics",
-        "credit_url": "https://www.pexels.com/@karola-g",
-        "duration": 13,
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5309775.mp4",
+        "pexels_id": 5309775,
+        "pexels_page": "https://www.pexels.com/video/close-up-view-of-a-baby-baking-5309775/",
+        "credit_name": "Pavel Danilyuk",
+        "credit_url": "https://www.pexels.com/@pavel-danilyuk",
+        "duration": 21,
         "face_check": "passed"
       },
       "music": {
@@ -73,12 +73,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5889462.mp4",
-        "pexels_id": 5889462,
-        "pexels_page": "https://www.pexels.com/video/a-gift-box-with-black-ribbon-5889462/",
-        "credit_name": "Max Fischer",
-        "credit_url": "https://www.pexels.com/@max-fischer",
-        "duration": 12,
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_15641698.mp4",
+        "pexels_id": 15641698,
+        "pexels_page": "https://www.pexels.com/video/a-hand-is-reaching-for-a-piece-of-cookie-15641698/",
+        "credit_name": "Bekir Umut  Vural",
+        "credit_url": "https://www.pexels.com/@megastasyon",
+        "duration": 17,
         "face_check": "passed"
       },
       "music": {
