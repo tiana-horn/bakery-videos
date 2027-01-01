@@ -5,7 +5,7 @@
   "posts": [
     {
       "id": "cc-0104-am-just-two-replies",
-      "status": "pending",
+      "status": "rejected",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-04/cc-0104-am-just-two-replies.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-04/cc-0104-am-just-two-replies.jpg",
@@ -46,11 +46,13 @@
         "volume": 0.55
       },
       "slot": "2027-01-04T09:00",
-      "suggested_day": "Mon Jan 4"
+      "suggested_day": "Mon Jan 4",
+      "rejected_at": "2027-01-01T10:36:02",
+      "note": "checked by eye 2027-01-01: PM hand + cookies on plate, no face; AM child's hands rejected"
     },
     {
       "id": "cc-0104-pm-drop-off",
-      "status": "pending",
+      "status": "approved",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-04/cc-0104-pm-drop-off.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-04/cc-0104-pm-drop-off.jpg",
@@ -91,7 +93,8 @@
         "volume": 0.55
       },
       "slot": "2027-01-04T19:30",
-      "suggested_day": "Mon Jan 4"
+      "suggested_day": "Mon Jan 4",
+      "approved_at": "2027-01-01T10:36:02"
     }
   ]
 }
