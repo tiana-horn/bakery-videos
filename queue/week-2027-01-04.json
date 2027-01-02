@@ -1,11 +1,11 @@
 {
   "batch_id": "week-2027-01-04",
-  "created": "2027-01-01T10:37:48",
+  "created": "2027-01-02T10:28:37",
   "approval": "auto_owner_decision_2026-11-27",
   "posts": [
     {
       "id": "cc-0104-am-just-two-replies",
-      "status": "rejected",
+      "status": "pending",
       "preview_only": false,
       "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-04/cc-0104-am-just-two-replies.mp4",
       "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-04/cc-0104-am-just-two-replies.jpg",
@@ -28,12 +28,12 @@
       "product_url": null,
       "clip_source": {
         "type": "pexels",
-        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_34556316.mp4",
-        "pexels_id": 34556316,
-        "pexels_page": "https://www.pexels.com/video/chopping-cookies-for-dessert-preparation-34556316/",
-        "credit_name": "Caleb Oquendo",
-        "credit_url": "https://www.pexels.com/@caleboquendo",
-        "duration": 17,
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5897415.mp4",
+        "pexels_id": 5897415,
+        "pexels_page": "https://www.pexels.com/video/letter-cookies-spelling-out-the-word-food-5897415/",
+        "credit_name": "Henri Mathieu-Saint-Laurent",
+        "credit_url": "https://www.pexels.com/@henri-mathieu",
+        "duration": 10,
         "face_check": "passed"
       },
       "music": {
@@ -46,9 +46,7 @@
         "volume": 0.55
       },
       "slot": "2027-01-04T09:00",
-      "suggested_day": "Mon Jan 4",
-      "rejected_at": "2027-01-01T10:38:17",
-      "note": "2027-01-01 try 3 rejected by eye: chopped branded-style sandwich cookies on a teal board, last second blurry; left for next run"
+      "suggested_day": "Mon Jan 4"
     },
     {
       "id": "cc-0104-pm-drop-off",
