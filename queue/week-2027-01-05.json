@@ -1,0 +1,97 @@
+{
+  "batch_id": "week-2027-01-05",
+  "created": "2027-01-02T10:29:44",
+  "approval": "auto_owner_decision_2026-11-27",
+  "posts": [
+    {
+      "id": "cc-0105-am-drop-off-replies",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-05/cc-0105-am-drop-off-replies.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-05/cc-0105-am-drop-off-replies.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "\"Could you drop them off?\" is usually asked by someone busy who really wants your cookies. You can say yes to the order and still keep your bake day. Five replies to keep ready:\n\n1. Start with the yes. \"I'd love to bake these for you!\" Lead with the order, then the logistics.\n\n2. Offer pickup as the easy, free option. \"Pickup is free from my porch on Saturday between 10 and 2.\" A clear window is often all they needed.\n\n3. Name delivery as its own line. \"Drop-off is 8 within 5 miles.\" Say the fee plainly, the same for everyone. (Example numbers: set your own by distance.)\n\n4. Set a delivery minimum. \"Drop-off is available on orders of a dozen or more.\" One drive for two cookies doesn't pay for the gas or the hour.\n\n5. Give delivery its own day. \"I deliver on Fridays after 4.\" Grouping drop-offs into one route turns five trips into one.\n\nPut pickup, delivery fee and delivery minimum on your order form, so the answer is there before the question.\n\nFree cookie pricing cheat sheet at the link in my bio\n\n#cookiepricing #homebakery #cookiebusiness #bakingbusiness",
+      "tiktok_caption": "Say yes, offer free pickup, name a delivery fee, set a minimum, one delivery day. Free cheat sheet at the link in my bio #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "Cookie Delivery Fee Wording: 5 Kind Replies to “Could You Drop Them Off?”",
+        "description": "What to say when a bakery customer asks you to drop off their order: say yes to the order, offer free porch pickup with a time window, name a flat delivery fee by distance, set a delivery minimum and pick one delivery day. Home bakery delivery policy wording for 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5692170.mp4",
+        "pexels_id": 5692170,
+        "pexels_page": "https://www.pexels.com/video/taking-the-chocolate-drink-with-marshmallows-from-the-table-5692170/",
+        "credit_name": "Monstera Production",
+        "credit_url": "https://www.pexels.com/@gabby-k",
+        "duration": 8,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "a-happy-child.mp3",
+        "title": "A Happy Child",
+        "artist": "Diego Nava",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 36.0,
+        "volume": 0.55
+      },
+      "slot": "2027-01-05T09:00",
+      "suggested_day": "Tue Jan 5"
+    },
+    {
+      "id": "cc-0105-pm-names",
+      "status": "pending",
+      "preview_only": false,
+      "video": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-05/cc-0105-pm-names.mp4",
+      "cover": "/home/runner/work/bakery-videos/bakery-videos/output/week-2027-01-05/cc-0105-pm-names.jpg",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "pinterest"
+      ],
+      "instagram_caption": "\"Can you just pipe their names on?\" sounds like a small extra. But a name on a cookie is not one more swirl. It's a second colour of icing, a steady hand for every letter, drying time before you can box them, and the cookie you redo when a letter smudges. Twelve names can be another hour at the counter.\n\nYou can still say yes. Make personalisation its own line on your menu: a price per name or per cookie, a cutoff date so you have time to dry them, and a limit on how many letters fit. Customers who want the names will gladly pay for them, and your hour gets paid too.\n\n#cookiepricing #homebakery #cookiebusiness #smallbusinesstips",
+      "tiktok_caption": "\"Can you add their names?\" Twelve names is another hour. Price personalisation as its own line. #cookiepricing #homebakery",
+      "pinterest": {
+        "title": "How to Price Personalised Cookies: Why Names Cost Extra",
+        "description": "Should a home bakery charge extra for names on cookies? A second icing colour, piping every letter, drying time and redoing smudges can add an hour to a dozen. Price personalisation per name, set a cutoff date and a letter limit. Custom cookie pricing for home bakers in 2027.",
+        "link": null,
+        "board": "Cookie Pricing & Profit",
+        "board_service_id": "264727353035915489"
+      },
+      "kind": "value",
+      "product": null,
+      "product_url": null,
+      "clip_source": {
+        "type": "pexels",
+        "path": "/home/runner/work/bakery-videos/bakery-videos/clips/pexels_5874149.mp4",
+        "pexels_id": 5874149,
+        "pexels_page": "https://www.pexels.com/video/cookies-on-a-flat-surface-5874149/",
+        "credit_name": "Monstera Production",
+        "credit_url": "https://www.pexels.com/@gabby-k",
+        "duration": 11,
+        "face_check": "passed"
+      },
+      "music": {
+        "file": "magical-moment.mp3",
+        "title": "Magical moment",
+        "artist": "Michael Ramir C.",
+        "source": "Mixkit",
+        "licence": "Mixkit Stock Music Free License",
+        "start": 40.0,
+        "volume": 0.55
+      },
+      "slot": "2027-01-05T19:30",
+      "suggested_day": "Tue Jan 5"
+    }
+  ]
+}
